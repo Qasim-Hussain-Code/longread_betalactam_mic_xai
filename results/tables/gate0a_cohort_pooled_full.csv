@@ -1,0 +1,7 @@
+drug,n,n_susceptible,n_nonsusceptible,meets_25_25
+AMC,99,11,88,False
+CAZ,212,52,160,True
+ETP,136,29,107,True
+FEP,166,11,155,False
+MEM,151,42,109,True
+TZP,202,54,148,True

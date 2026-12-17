@@ -1,0 +1,47 @@
+species,drug,biosample,assembly,mic,sir,rule_call,truth,model_prob,alleles,n_bla_total,max_family_copies,min_is_distance_bp,n_porins_lost,n_bla_truncated
+Escherichia coli,piperacillin-tazobactam,SAMN04014854,GCF_003571685.1,4.0,S,1,0,0.2693436012379218,CTX-M-14;TEM-1;blaEC,3,1,250.0,0,0
+Escherichia coli,piperacillin-tazobactam,SAMN04014858,GCF_002796585.1,4.0,S,1,0,0.17979385214162227,BlaEC family class C beta-lactamase,1,1,,1,0
+Escherichia coli,piperacillin-tazobactam,SAMN04014918,GCF_002948655.1,4.0,S,1,0,0.2524129108852447,BlaEC family class C beta-lactamase,1,1,,2,0
+Escherichia coli,piperacillin-tazobactam,SAMN07291517,GCF_002999075.1,128.0,R,0,1,0.5552816802615834,beta-lactamase;beta-lactamase TEM;beta-lactamase family protein;beta-lactamase superfamily domain protein;metallo-beta-lactamase superfamily protein,8,0,,0,0
+Escherichia coli,piperacillin-tazobactam,SAMN07291529,GCF_003073875.1,64.0,R,0,1,0.5552816802615834,beta-lactamase;beta-lactamase TEM;beta-lactamase family protein;beta-lactamase superfamily domain protein;metallo-beta-lactamase superfamily protein,8,0,,0,0
+Klebsiella pneumoniae,ceftazidime,SAMN02141972,GCF_000417265.2,16.0,R,0,1,0.7259782269115176,beta-lactamase;class A beta-lactamase;metallo-beta-lactamase domain protein,9,0,131.0,2,0
+Klebsiella pneumoniae,ceftazidime,SAMN02141981,GCF_000417225.2,16.0,R,0,1,0.7882052986490087,beta-lactamase;class A beta-lactamase;metallo-beta-lactamase domain protein,11,0,131.0,2,0
+Klebsiella pneumoniae,ceftazidime,SAMN02141993,GCF_000406765.2,16.0,R,0,1,0.7181700051808083,beta-lactamase;class A beta-lactamase;metallo-beta-lactamase domain protein,9,0,131.0,2,0
+Klebsiella pneumoniae,ceftazidime,SAMN02142014,GCF_000417085.2,16.0,R,0,1,0.7786903370923584,beta-lactamase;class A beta-lactamase;metallo-beta-lactamase domain protein,10,0,131.0,2,0
+Klebsiella pneumoniae,ceftazidime,SAMN04448219,GCF_001704235.1,32.0,R,0,1,0.8077187529031797,class A beta-lactamase;class D beta-lactamase,5,0,256.0,1,0
+Klebsiella pneumoniae,ceftazidime,SAMN04448241,GCF_001709295.1,128.0,R,0,1,0.7679410836318568,class A beta-lactamase;class D beta-lactamase,5,0,219.0,1,0
+Klebsiella pneumoniae,ceftazidime,SAMN07291531,GCF_003073675.1,128.0,R,0,1,0.8524118398895468,OXA-18;SHV-1;beta-lactamase TEM;beta-lactamase family protein;beta-lactamase superfamily domain protein;carbapenem-hydrolyzing beta-lactamase Sme-1;metallo-beta-lactamase superfamily protein,17,2,137.0,0,0
+Klebsiella pneumoniae,ceftazidime,SAMN18874714,GCF_019928545.2,1.0,S,1,0,0.06453334987433702,SHV-27,1,1,,0,0
+Klebsiella pneumoniae,ceftazidime,SAMN18874718,GCF_019928465.2,1.0,S,1,0,0.3411268210786635,SHV-2;SHV-28,2,2,,1,0
+Klebsiella pneumoniae,ceftazidime,SAMN18874766,GCF_019927535.2,1.0,S,1,0,0.08545495668941466,SHV-27,1,1,,0,0
+Klebsiella pneumoniae,ceftazidime,SAMN18874779,GCF_019927285.2,1.0,S,1,0,0.1501781141558041,SHV-27,1,1,,0,0
+Klebsiella pneumoniae,meropenem,SAMN04014907,GCF_002948565.1,8.0,R,0,1,0.7104148777886108,CTX-M-15;OXA-1;OXA-9;SHV-11;SHV-28;TEM-1,6,2,96.0,1,0
+Klebsiella pneumoniae,meropenem,SAMN04014916,GCF_003571605.1,8.0,R,0,1,0.8174948726449892,CTX-M-15;OXA-1;SHV-1,4,2,233.0,1,0
+Klebsiella pneumoniae,meropenem,SAMN04014920,GCF_003073335.1,8.0,I,0,1,0.9201734775206306,CTX-M-14;DHA-1;SHV-11;TEM-1,9,4,,2,0
+Klebsiella pneumoniae,meropenem,SAMN04014948,GCF_002202275.1,8.0,R,0,1,0.6306851829388641,CTX-M-2;OXA-10;OXA-9;SHV-187;TEM-1,6,3,183.0,2,0
+Klebsiella pneumoniae,meropenem,SAMN04014950,GCF_003571705.1,8.0,R,0,1,0.836107084908625,CTX-M-15;OXA-1;SHV-11;TEM-1,5,2,256.0,1,0
+Klebsiella pneumoniae,meropenem,SAMN04448219,GCF_001704235.1,4.0,I,0,1,0.91656110974785,class A beta-lactamase;class D beta-lactamase,5,0,256.0,1,0
+Klebsiella pneumoniae,meropenem,SAMN04448241,GCF_001709295.1,4.0,I,0,1,0.6842552945092322,class A beta-lactamase;class D beta-lactamase,5,0,219.0,1,0
+Klebsiella pneumoniae,meropenem,SAMN07291531,GCF_003073675.1,8.0,R,0,1,0.7767705228082608,OXA-18;SHV-1;beta-lactamase TEM;beta-lactamase family protein;beta-lactamase superfamily domain protein;carbapenem-hydrolyzing beta-lactamase Sme-1;metallo-beta-lactamase superfamily protein,17,2,137.0,0,0
+Klebsiella pneumoniae,meropenem,SAMN18874697,GCF_020407035.2,16.0,R,0,1,0.8580334183033631,SHV-12;SHV-36;TEM-1,3,2,137.0,1,0
+Klebsiella pneumoniae,piperacillin-tazobactam,SAMN02141972,GCF_000417265.2,64.0,R,0,1,0.8565983286060717,beta-lactamase;class A beta-lactamase;metallo-beta-lactamase domain protein,9,0,131.0,2,0
+Klebsiella pneumoniae,piperacillin-tazobactam,SAMN02141981,GCF_000417225.2,64.0,R,0,1,0.8712769539133072,beta-lactamase;class A beta-lactamase;metallo-beta-lactamase domain protein,11,0,131.0,2,0
+Klebsiella pneumoniae,piperacillin-tazobactam,SAMN02141993,GCF_000406765.2,64.0,R,0,1,0.854411028907284,beta-lactamase;class A beta-lactamase;metallo-beta-lactamase domain protein,9,0,131.0,2,0
+Klebsiella pneumoniae,piperacillin-tazobactam,SAMN02142014,GCF_000417085.2,64.0,R,0,1,0.8455090274227135,beta-lactamase;class A beta-lactamase;metallo-beta-lactamase domain protein,10,0,131.0,2,0
+Klebsiella pneumoniae,piperacillin-tazobactam,SAMN04448219,GCF_001704235.1,128.0,R,0,1,0.7836789470522773,class A beta-lactamase;class D beta-lactamase,5,0,256.0,1,0
+Klebsiella pneumoniae,piperacillin-tazobactam,SAMN04448241,GCF_001709295.1,128.0,R,0,1,0.8676380653957625,class A beta-lactamase;class D beta-lactamase,5,0,219.0,1,0
+Klebsiella pneumoniae,piperacillin-tazobactam,SAMN07291505,GCF_003288375.1,128.0,R,0,1,0.5302229070304656,SHV-1;beta-lactamase family protein;beta-lactamase superfamily domain protein;blaT-6;metallo-beta-lactamase superfamily protein;smeA,12,1,,0,0
+Klebsiella pneumoniae,piperacillin-tazobactam,SAMN07291506,GCF_002968475.1,128.0,R,0,1,0.5436793779953626,SHV-1;beta-lactamase family protein;beta-lactamase superfamily domain protein;metallo-beta-lactamase superfamily protein;smeA,13,1,,0,0
+Klebsiella pneumoniae,piperacillin-tazobactam,SAMN07291531,GCF_003073675.1,128.0,R,0,1,0.9100872191694473,OXA-18;SHV-1;beta-lactamase TEM;beta-lactamase family protein;beta-lactamase superfamily domain protein;carbapenem-hydrolyzing beta-lactamase Sme-1;metallo-beta-lactamase superfamily protein,17,2,137.0,0,0
+Klebsiella pneumoniae,piperacillin-tazobactam,SAMN18874704,GCF_019930085.2,4.0,S,1,0,0.31991364853302157,CTX-M-15;SHV-202;TEM-1,3,1,256.0,0,0
+Klebsiella pneumoniae,piperacillin-tazobactam,SAMN18874706,GCF_019928685.2,64.0,R,0,1,0.5903287174202894,SHV-1;blaSHV,2,2,,0,0
+Klebsiella pneumoniae,piperacillin-tazobactam,SAMN18874710,GCF_019928635.2,64.0,R,0,1,0.5788633173418206,SHV-1;SHV-187,2,2,,0,0
+Klebsiella pneumoniae,piperacillin-tazobactam,SAMN18874711,GCF_019928595.2,32.0,R,0,1,0.7391475711176575,SHV-1,2,2,,0,0
+Klebsiella pneumoniae,piperacillin-tazobactam,SAMN18874712,GCF_019928585.2,128.0,R,0,1,0.6637473230207257,SHV-1,3,3,,0,0
+Klebsiella pneumoniae,piperacillin-tazobactam,SAMN18874714,GCF_019928545.2,4.0,S,1,0,0.06688943933467592,SHV-27,1,1,,0,0
+Klebsiella pneumoniae,piperacillin-tazobactam,SAMN18874736,GCF_019928145.2,4.0,S,1,0,0.3236210290453731,CTX-M-15;SHV-11;TEM-1,3,1,256.0,0,0
+Klebsiella pneumoniae,piperacillin-tazobactam,SAMN18874745,GCF_019927965.2,4.0,S,1,0,0.3321474357585899,CTX-M-15;SHV-11;TEM-1,3,1,256.0,0,0
+Klebsiella pneumoniae,piperacillin-tazobactam,SAMN18874757,GCF_019927725.2,128.0,R,0,1,0.5947661740024017,SHV-1,2,2,,0,0
+Klebsiella pneumoniae,piperacillin-tazobactam,SAMN18874766,GCF_019927535.2,4.0,S,1,0,0.11371165007776121,SHV-27,1,1,,0,0
+Klebsiella pneumoniae,piperacillin-tazobactam,SAMN18874772,GCF_019927465.2,4.0,S,1,0,0.3833964035513343,CTX-M-55;SHV-32;TEM-1,3,1,256.0,0,0
+Klebsiella pneumoniae,piperacillin-tazobactam,SAMN18874779,GCF_019927285.2,4.0,S,1,0,0.07740627843479372,SHV-27,1,1,,0,0

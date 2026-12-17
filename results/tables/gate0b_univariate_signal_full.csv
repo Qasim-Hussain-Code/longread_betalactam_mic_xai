@@ -1,0 +1,139 @@
+species,drug,test,feature,label,n,stat,p,is_control,note
+Escherichia coli,AMC,spearman,max_family_copies,highest copy count of any bla family,46,0.246,0.0994665957884449,False,
+Escherichia coli,AMC,spearman,n_bla_total,total beta-lactamase genes,46,0.555,6.171059233827126e-05,False,
+Escherichia coli,AMC,spearman,n_bla_plasmid,plasmid-borne beta-lactamase genes,46,0.689,1.1996663270011097e-07,False,
+Escherichia coli,AMC,spearman,n_isecp1_upstream,bla genes with ISEcp1 within 500 bp,46,0.127,0.40120810803158224,False,
+Escherichia coli,AMC,spearman,n_bla_with_is_upstream,bla genes with any IS within 500 bp,46,0.631,2.6248089289474814e-06,False,
+Escherichia coli,AMC,spearman,n_porins_lost,major porins not intact,46,0.287,0.05283321361619951,False,
+Escherichia coli,AMC,spearman,n_bla_truncated,truncated bla ORFs,46,0.064,0.6709454806180004,False,
+Escherichia coli,AMC,spearman,control_copies_rpoB,CONTROL: rpoB copy number,46,-0.37,0.011476488000101903,True,
+Escherichia coli,AMC,spearman,control_copies_gyrB,CONTROL: gyrB copy number,46,-0.198,0.1880322533218798,True,
+Escherichia coli,AMC,mannwhitney,n_porins_lost,porin loss (>=1 not intact),46,0.5,0.03832905248264194,False,"median log2MIC diff, n_with=30"
+Escherichia coli,AMC,mannwhitney,n_isecp1_upstream,ISEcp1 upstream of a bla,46,0.0,0.44917628141879073,False,"median log2MIC diff, n_with=23"
+Escherichia coli,CAZ,spearman,max_family_copies,highest copy count of any bla family,46,0.015,0.9235430676082222,False,
+Escherichia coli,CAZ,spearman,n_bla_total,total beta-lactamase genes,46,0.527,0.00016875959173620373,False,
+Escherichia coli,CAZ,spearman,n_bla_plasmid,plasmid-borne beta-lactamase genes,46,0.343,0.01950934186739311,False,
+Escherichia coli,CAZ,spearman,n_isecp1_upstream,bla genes with ISEcp1 within 500 bp,46,0.135,0.37195014942204263,False,
+Escherichia coli,CAZ,spearman,n_bla_with_is_upstream,bla genes with any IS within 500 bp,46,0.379,0.009396284932944175,False,
+Escherichia coli,CAZ,spearman,n_porins_lost,major porins not intact,46,0.11,0.46528882620387413,False,
+Escherichia coli,CAZ,spearman,n_bla_truncated,truncated bla ORFs,46,0.05,0.7393384440075194,False,
+Escherichia coli,CAZ,spearman,control_copies_rpoB,CONTROL: rpoB copy number,46,-0.461,0.0012781565775683878,True,
+Escherichia coli,CAZ,spearman,control_copies_gyrB,CONTROL: gyrB copy number,46,-0.318,0.03140872834429304,True,
+Escherichia coli,CAZ,mannwhitney,n_porins_lost,porin loss (>=1 not intact),46,0.0,0.32241923037763864,False,"median log2MIC diff, n_with=30"
+Escherichia coli,CAZ,mannwhitney,n_isecp1_upstream,ISEcp1 upstream of a bla,46,0.5,0.3771184367633398,False,"median log2MIC diff, n_with=18"
+Escherichia coli,ETP,spearman,max_family_copies,highest copy count of any bla family,45,0.136,0.37135937247522277,False,
+Escherichia coli,ETP,spearman,n_bla_total,total beta-lactamase genes,45,0.256,0.08985059016672507,False,
+Escherichia coli,ETP,spearman,n_bla_plasmid,plasmid-borne beta-lactamase genes,45,0.543,0.00011451307959252381,False,
+Escherichia coli,ETP,spearman,n_isecp1_upstream,bla genes with ISEcp1 within 500 bp,45,0.13,0.39423813571274735,False,
+Escherichia coli,ETP,spearman,n_bla_with_is_upstream,bla genes with any IS within 500 bp,45,0.542,0.00012001843766834822,False,
+Escherichia coli,ETP,spearman,n_porins_lost,major porins not intact,45,0.392,0.007826339417792736,False,
+Escherichia coli,ETP,spearman,n_bla_truncated,truncated bla ORFs,45,0.166,0.27679034085542825,False,
+Escherichia coli,ETP,spearman,control_copies_rpoB,CONTROL: rpoB copy number,45,-0.602,1.2346012347225393e-05,True,
+Escherichia coli,ETP,spearman,control_copies_gyrB,CONTROL: gyrB copy number,45,-0.459,0.0015079822559053136,True,
+Escherichia coli,ETP,mannwhitney,n_porins_lost,porin loss (>=1 not intact),45,5.0,0.00812555387184077,False,"median log2MIC diff, n_with=28"
+Escherichia coli,ETP,mannwhitney,n_isecp1_upstream,ISEcp1 upstream of a bla,45,1.5,0.38909630543465346,False,"median log2MIC diff, n_with=16"
+Escherichia coli,FEP,spearman,max_family_copies,highest copy count of any bla family,43,-0.002,0.9890611455775107,False,
+Escherichia coli,FEP,spearman,n_bla_total,total beta-lactamase genes,43,0.439,0.0032362812832241084,False,
+Escherichia coli,FEP,spearman,n_bla_plasmid,plasmid-borne beta-lactamase genes,43,0.528,0.0002705151306785502,False,
+Escherichia coli,FEP,spearman,n_isecp1_upstream,bla genes with ISEcp1 within 500 bp,43,0.079,0.6149607655037179,False,
+Escherichia coli,FEP,spearman,n_bla_with_is_upstream,bla genes with any IS within 500 bp,43,0.466,0.0016193306567211967,False,
+Escherichia coli,FEP,spearman,n_porins_lost,major porins not intact,43,0.206,0.18523727837034332,False,
+Escherichia coli,FEP,spearman,n_bla_truncated,truncated bla ORFs,43,0.108,0.4905629253889364,False,
+Escherichia coli,FEP,spearman,control_copies_rpoB,CONTROL: rpoB copy number,43,-0.106,0.49750874624997965,True,
+Escherichia coli,FEP,spearman,control_copies_gyrB,CONTROL: gyrB copy number,43,0.029,0.8518419443523292,True,
+Escherichia coli,FEP,mannwhitney,n_porins_lost,porin loss (>=1 not intact),43,0.0,0.4837458560956377,False,"median log2MIC diff, n_with=30"
+Escherichia coli,FEP,mannwhitney,n_isecp1_upstream,ISEcp1 upstream of a bla,43,0.0,0.815781729278172,False,"median log2MIC diff, n_with=17"
+Escherichia coli,MEM,spearman,max_family_copies,highest copy count of any bla family,55,-0.063,0.6501412141121784,False,
+Escherichia coli,MEM,spearman,n_bla_total,total beta-lactamase genes,55,0.18,0.18949592273633434,False,
+Escherichia coli,MEM,spearman,n_bla_plasmid,plasmid-borne beta-lactamase genes,55,0.391,0.003202543968435625,False,
+Escherichia coli,MEM,spearman,n_isecp1_upstream,bla genes with ISEcp1 within 500 bp,55,0.167,0.22389511169204238,False,
+Escherichia coli,MEM,spearman,n_bla_with_is_upstream,bla genes with any IS within 500 bp,55,0.48,0.00020558743064522274,False,
+Escherichia coli,MEM,spearman,n_porins_lost,major porins not intact,55,0.399,0.0025820470680959855,False,
+Escherichia coli,MEM,spearman,n_bla_truncated,truncated bla ORFs,55,-0.098,0.47679352005467035,False,
+Escherichia coli,MEM,spearman,control_copies_rpoB,CONTROL: rpoB copy number,55,-0.404,0.0022516827875239415,True,
+Escherichia coli,MEM,spearman,control_copies_gyrB,CONTROL: gyrB copy number,55,-0.088,0.5231060540273329,True,
+Escherichia coli,MEM,mannwhitney,n_porins_lost,porin loss (>=1 not intact),55,6.059,0.002016008644271372,False,"median log2MIC diff, n_with=31"
+Escherichia coli,MEM,mannwhitney,n_isecp1_upstream,ISEcp1 upstream of a bla,55,4.0,0.22054327418722663,False,"median log2MIC diff, n_with=20"
+Escherichia coli,TZP,spearman,max_family_copies,highest copy count of any bla family,43,0.004,0.9811798981723092,False,
+Escherichia coli,TZP,spearman,n_bla_total,total beta-lactamase genes,43,0.5,0.0006374435821531896,False,
+Escherichia coli,TZP,spearman,n_bla_plasmid,plasmid-borne beta-lactamase genes,43,0.653,2.0450139346661565e-06,False,
+Escherichia coli,TZP,spearman,n_isecp1_upstream,bla genes with ISEcp1 within 500 bp,43,-0.06,0.703305954232994,False,
+Escherichia coli,TZP,spearman,n_bla_with_is_upstream,bla genes with any IS within 500 bp,43,0.46,0.0019073776345908153,False,
+Escherichia coli,TZP,spearman,n_porins_lost,major porins not intact,43,0.335,0.027877624761469714,False,
+Escherichia coli,TZP,spearman,n_bla_truncated,truncated bla ORFs,43,-0.095,0.5446368856764825,False,
+Escherichia coli,TZP,spearman,control_copies_rpoB,CONTROL: rpoB copy number,43,-0.483,0.0010286868153948539,True,
+Escherichia coli,TZP,spearman,control_copies_gyrB,CONTROL: gyrB copy number,43,-0.333,0.029359281617892443,True,
+Escherichia coli,TZP,mannwhitney,n_porins_lost,porin loss (>=1 not intact),43,1.5,0.06621821615020838,False,"median log2MIC diff, n_with=27"
+Escherichia coli,TZP,mannwhitney,n_isecp1_upstream,ISEcp1 upstream of a bla,43,-1.0,0.6664736489267264,False,"median log2MIC diff, n_with=15"
+Klebsiella pneumoniae,AMC,spearman,max_family_copies,highest copy count of any bla family,52,0.102,0.47288490092628854,False,
+Klebsiella pneumoniae,AMC,spearman,n_bla_total,total beta-lactamase genes,52,0.369,0.007037521262841052,False,
+Klebsiella pneumoniae,AMC,spearman,n_bla_plasmid,plasmid-borne beta-lactamase genes,52,0.335,0.015095677625174097,False,
+Klebsiella pneumoniae,AMC,spearman,n_isecp1_upstream,bla genes with ISEcp1 within 500 bp,52,0.21,0.1348029202658943,False,
+Klebsiella pneumoniae,AMC,spearman,n_bla_with_is_upstream,bla genes with any IS within 500 bp,52,0.419,0.002007436195134998,False,
+Klebsiella pneumoniae,AMC,spearman,n_porins_lost,major porins not intact,52,0.342,0.013074655797676794,False,
+Klebsiella pneumoniae,AMC,spearman,n_bla_truncated,truncated bla ORFs,52,0.126,0.3751972640437049,False,
+Klebsiella pneumoniae,AMC,spearman,control_copies_rpoB,CONTROL: rpoB copy number,52,-0.307,0.027015752870573354,True,
+Klebsiella pneumoniae,AMC,spearman,control_copies_gyrB,CONTROL: gyrB copy number,52,-0.307,0.027015752870573354,True,
+Klebsiella pneumoniae,AMC,mannwhitney,n_porins_lost,porin loss (>=1 not intact),52,0.0,0.0106401617187333,False,"median log2MIC diff, n_with=41"
+Klebsiella pneumoniae,AMC,mannwhitney,n_isecp1_upstream,ISEcp1 upstream of a bla,52,0.0,0.13143368738404276,False,"median log2MIC diff, n_with=17"
+Klebsiella pneumoniae,AMC,mannwhitney,n_bla_truncated,a truncated bla ORF,52,0.0,0.3808671181594785,False,"median log2MIC diff, n_with=7"
+Klebsiella pneumoniae,CAZ,spearman,max_family_copies,highest copy count of any bla family,163,0.409,6.055540977867857e-08,False,
+Klebsiella pneumoniae,CAZ,spearman,n_bla_total,total beta-lactamase genes,163,0.659,1.1969936189760495e-21,False,
+Klebsiella pneumoniae,CAZ,spearman,n_bla_plasmid,plasmid-borne beta-lactamase genes,163,0.565,3.8891099718308466e-15,False,
+Klebsiella pneumoniae,CAZ,spearman,n_isecp1_upstream,bla genes with ISEcp1 within 500 bp,163,0.109,0.16667694209964218,False,
+Klebsiella pneumoniae,CAZ,spearman,n_bla_with_is_upstream,bla genes with any IS within 500 bp,163,0.587,1.8537507975974777e-16,False,
+Klebsiella pneumoniae,CAZ,spearman,n_porins_lost,major porins not intact,163,0.537,1.3998798599603236e-13,False,
+Klebsiella pneumoniae,CAZ,spearman,n_bla_truncated,truncated bla ORFs,163,0.219,0.005071108986341799,False,
+Klebsiella pneumoniae,CAZ,spearman,control_copies_rpoB,CONTROL: rpoB copy number,163,-0.442,3.563090947833414e-09,True,
+Klebsiella pneumoniae,CAZ,spearman,control_copies_gyrB,CONTROL: gyrB copy number,163,-0.442,3.563090947833414e-09,True,
+Klebsiella pneumoniae,CAZ,mannwhitney,n_porins_lost,porin loss (>=1 not intact),163,3.0,6.245336913451062e-12,False,"median log2MIC diff, n_with=61"
+Klebsiella pneumoniae,CAZ,mannwhitney,n_isecp1_upstream,ISEcp1 upstream of a bla,163,-1.0,0.32457004346723495,False,"median log2MIC diff, n_with=62"
+Klebsiella pneumoniae,CAZ,mannwhitney,n_bla_truncated,a truncated bla ORF,163,2.5,0.005876787697149242,False,"median log2MIC diff, n_with=14"
+Klebsiella pneumoniae,ETP,spearman,max_family_copies,highest copy count of any bla family,88,0.254,0.01697337788042391,False,
+Klebsiella pneumoniae,ETP,spearman,n_bla_total,total beta-lactamase genes,88,0.137,0.2037397013564384,False,
+Klebsiella pneumoniae,ETP,spearman,n_bla_plasmid,plasmid-borne beta-lactamase genes,88,0.359,0.0005914675019234113,False,
+Klebsiella pneumoniae,ETP,spearman,n_isecp1_upstream,bla genes with ISEcp1 within 500 bp,88,0.112,0.29752609101306754,False,
+Klebsiella pneumoniae,ETP,spearman,n_bla_with_is_upstream,bla genes with any IS within 500 bp,88,0.346,0.0009435918714512468,False,
+Klebsiella pneumoniae,ETP,spearman,n_porins_lost,major porins not intact,88,0.258,0.01506470517388775,False,
+Klebsiella pneumoniae,ETP,spearman,n_bla_truncated,truncated bla ORFs,88,0.147,0.17064687280387444,False,
+Klebsiella pneumoniae,ETP,spearman,control_copies_rpoB,CONTROL: rpoB copy number,88,-0.328,0.0018121026592052528,True,
+Klebsiella pneumoniae,ETP,spearman,control_copies_gyrB,CONTROL: gyrB copy number,88,-0.328,0.0018121026592052528,True,
+Klebsiella pneumoniae,ETP,mannwhitney,n_porins_lost,porin loss (>=1 not intact),88,0.0,0.010423056487768636,False,"median log2MIC diff, n_with=57"
+Klebsiella pneumoniae,ETP,mannwhitney,n_isecp1_upstream,ISEcp1 upstream of a bla,88,0.0,0.3816504662138278,False,"median log2MIC diff, n_with=33"
+Klebsiella pneumoniae,ETP,mannwhitney,n_bla_truncated,a truncated bla ORF,88,0.0,0.19587166862394123,False,"median log2MIC diff, n_with=14"
+Klebsiella pneumoniae,FEP,spearman,max_family_copies,highest copy count of any bla family,120,0.199,0.029302815112533513,False,
+Klebsiella pneumoniae,FEP,spearman,n_bla_total,total beta-lactamase genes,120,0.149,0.10450097245801855,False,
+Klebsiella pneumoniae,FEP,spearman,n_bla_plasmid,plasmid-borne beta-lactamase genes,120,0.205,0.024425268897225755,False,
+Klebsiella pneumoniae,FEP,spearman,n_isecp1_upstream,bla genes with ISEcp1 within 500 bp,120,0.105,0.25383025681400595,False,
+Klebsiella pneumoniae,FEP,spearman,n_bla_with_is_upstream,bla genes with any IS within 500 bp,120,0.2,0.028157916404327247,False,
+Klebsiella pneumoniae,FEP,spearman,n_porins_lost,major porins not intact,120,0.079,0.39123437550365037,False,
+Klebsiella pneumoniae,FEP,spearman,n_bla_truncated,truncated bla ORFs,120,0.088,0.33724325556485835,False,
+Klebsiella pneumoniae,FEP,spearman,control_copies_rpoB,CONTROL: rpoB copy number,120,-0.17,0.06368870841550411,True,
+Klebsiella pneumoniae,FEP,spearman,control_copies_gyrB,CONTROL: gyrB copy number,120,-0.17,0.06368870841550411,True,
+Klebsiella pneumoniae,FEP,mannwhitney,n_porins_lost,porin loss (>=1 not intact),120,0.0,0.1809609249234847,False,"median log2MIC diff, n_with=56"
+Klebsiella pneumoniae,FEP,mannwhitney,n_isecp1_upstream,ISEcp1 upstream of a bla,120,0.0,0.20092955564176485,False,"median log2MIC diff, n_with=58"
+Klebsiella pneumoniae,FEP,mannwhitney,n_bla_truncated,a truncated bla ORF,120,0.0,0.34144714228781226,False,"median log2MIC diff, n_with=14"
+Klebsiella pneumoniae,MEM,spearman,max_family_copies,highest copy count of any bla family,94,-0.057,0.5855741323999486,False,
+Klebsiella pneumoniae,MEM,spearman,n_bla_total,total beta-lactamase genes,94,-0.034,0.7453591922483691,False,
+Klebsiella pneumoniae,MEM,spearman,n_bla_plasmid,plasmid-borne beta-lactamase genes,94,0.222,0.03179708662059105,False,
+Klebsiella pneumoniae,MEM,spearman,n_isecp1_upstream,bla genes with ISEcp1 within 500 bp,94,0.007,0.9430776168676485,False,
+Klebsiella pneumoniae,MEM,spearman,n_bla_with_is_upstream,bla genes with any IS within 500 bp,94,0.162,0.11770936610125593,False,
+Klebsiella pneumoniae,MEM,spearman,n_porins_lost,major porins not intact,94,-0.048,0.6431226448562946,False,
+Klebsiella pneumoniae,MEM,spearman,n_bla_truncated,truncated bla ORFs,94,0.193,0.061691555643488556,False,
+Klebsiella pneumoniae,MEM,spearman,control_copies_rpoB,CONTROL: rpoB copy number,94,0.092,0.37657016484802475,True,
+Klebsiella pneumoniae,MEM,spearman,control_copies_gyrB,CONTROL: gyrB copy number,94,0.092,0.37657016484802475,True,
+Klebsiella pneumoniae,MEM,mannwhitney,n_porins_lost,porin loss (>=1 not intact),94,0.0,0.784965950590754,False,"median log2MIC diff, n_with=62"
+Klebsiella pneumoniae,MEM,mannwhitney,n_isecp1_upstream,ISEcp1 upstream of a bla,94,0.0,1.0,False,"median log2MIC diff, n_with=33"
+Klebsiella pneumoniae,MEM,mannwhitney,n_bla_truncated,a truncated bla ORF,94,1.0,0.06637540897567656,False,"median log2MIC diff, n_with=15"
+Klebsiella pneumoniae,TZP,spearman,max_family_copies,highest copy count of any bla family,156,0.478,2.6647870991878507e-10,False,
+Klebsiella pneumoniae,TZP,spearman,n_bla_total,total beta-lactamase genes,156,0.683,9.23146640618021e-23,False,
+Klebsiella pneumoniae,TZP,spearman,n_bla_plasmid,plasmid-borne beta-lactamase genes,156,0.59,5.338942119772143e-16,False,
+Klebsiella pneumoniae,TZP,spearman,n_isecp1_upstream,bla genes with ISEcp1 within 500 bp,156,0.145,0.07090948140199795,False,
+Klebsiella pneumoniae,TZP,spearman,n_bla_with_is_upstream,bla genes with any IS within 500 bp,156,0.614,1.4498988962989522e-17,False,
+Klebsiella pneumoniae,TZP,spearman,n_porins_lost,major porins not intact,156,0.534,6.838587941509255e-13,False,
+Klebsiella pneumoniae,TZP,spearman,n_bla_truncated,truncated bla ORFs,156,0.26,0.0010364601055627106,False,
+Klebsiella pneumoniae,TZP,spearman,control_copies_rpoB,CONTROL: rpoB copy number,156,-0.341,1.3032351700450448e-05,True,
+Klebsiella pneumoniae,TZP,spearman,control_copies_gyrB,CONTROL: gyrB copy number,156,-0.341,1.3032351700450448e-05,True,
+Klebsiella pneumoniae,TZP,mannwhitney,n_porins_lost,porin loss (>=1 not intact),156,3.0,4.546802558694775e-12,False,"median log2MIC diff, n_with=56"
+Klebsiella pneumoniae,TZP,mannwhitney,n_isecp1_upstream,ISEcp1 upstream of a bla,156,1.0,0.2322523284801824,False,"median log2MIC diff, n_with=60"
+Klebsiella pneumoniae,TZP,mannwhitney,n_bla_truncated,a truncated bla ORF,156,1.0,0.0012120213862075093,False,"median log2MIC diff, n_with=13"

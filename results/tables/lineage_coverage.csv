@@ -1,0 +1,5 @@
+species,lineage_source,n
+Escherichia coli,mlst_bvbrc,56
+Escherichia coli,singleton_fallback,6
+Klebsiella pneumoniae,mlst_bvbrc,172
+Klebsiella pneumoniae,singleton_fallback,4

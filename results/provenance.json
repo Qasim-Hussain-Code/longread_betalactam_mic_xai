@@ -1,0 +1,188 @@
+{
+  "generated_utc": "2026-12-14T04:29:31+00:00",
+  "sources": {
+    "NCBI Datasets v2alpha": "https://api.ncbi.nlm.nih.gov/datasets/v2alpha  (complete-genome inventory, GFF3 annotation, sequence reports)",
+    "NCBI BioSample (Entrez efetch)": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils  (quantitative antibiogram tables, mg/L)",
+    "NCBI SRA (Entrez esearch)": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils  (paired-read subset sizing)",
+    "BV-BRC": "https://www.bv-brc.org/api  (MLST sequence types; independent MIC cross-check)",
+    "EUCAST breakpoints": "configs/breakpoints.json, v14.0 (2024), Enterobacterales",
+    "CLSI breakpoints": "configs/breakpoints.json, M100-Ed34 (2024), kept for sensitivity analysis"
+  },
+  "software": {
+    "python": "3.13.11",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "pandas": "2.3.3",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "sklearn": "1.7.1",
+    "shap": "0.50.0",
+    "matplotlib": "3.10.8",
+    "statsmodels": "0.14.6",
+    "requests": "2.32.5"
+  },
+  "genome_annotation": {
+    "annotation_source": {
+      "NCBI": 218,
+      "IGS, University of Maryland, Baltimore": 14
+    },
+    "annotation_year": {
+      "2015": 4,
+      "2016": 4,
+      "2017": 51,
+      "2018": 23,
+      "2019": 7,
+      "2020": 3,
+      "2021": 2,
+      "2022": 6,
+      "2023": 4,
+      "2025": 15,
+      "2026": 99
+    }
+  },
+  "amr_calling": {
+    "method": "rule-based classifier over PGAP/RefSeq beta-lactamase annotations (configs/resistance_rules.json)",
+    "note": "ResFinder 4 CLI and AMRFinderPlus were not installed in this environment. The baseline reproduces ResFinder's decision procedure (enzyme class -> drugs covered), not its database. Allele identity comes from the NCBI PGAP annotation of each closed assembly. Absolute baseline error rates are therefore not interchangeable with published ResFinder 4 benchmarks."
+  },
+  "not_run": {
+    "work_package_1_paired_short_read_audit": "requires SPAdes/Shovill, BLAST+ and sra-tools; none installed. See scripts/02b_paired_sr_lr_audit.py --check."
+  },
+  "tables": {
+    "data/raw/annotation_completeness.csv": {
+      "rows": 233,
+      "cols": 6
+    },
+    "data/raw/antibiograms_raw.csv": {
+      "rows": 6302,
+      "cols": 11
+    },
+    "data/raw/bvbrc_genome_meta.csv": {
+      "rows": 6714,
+      "cols": 17
+    },
+    "data/raw/bvbrc_mic_raw.csv": {
+      "rows": 20545,
+      "cols": 12
+    },
+    "data/raw/cohort_mic_long.csv": {
+      "rows": 966,
+      "cols": 25
+    },
+    "data/raw/complete_assembly_inventory.csv": {
+      "rows": 16198,
+      "cols": 14
+    },
+    "data/raw/features_failed.csv": {
+      "rows": 5,
+      "cols": 2
+    },
+    "data/raw/features_isolate.csv": {
+      "rows": 233,
+      "cols": 62
+    },
+    "data/raw/gate0a_complete_genome_meta.csv": {
+      "rows": 27,
+      "cols": 17
+    },
+    "data/raw/gate0a_mic_complete_genomes.csv": {
+      "rows": 72,
+      "cols": 18
+    },
+    "data/raw/lineage_groups.csv": {
+      "rows": 238,
+      "cols": 7
+    },
+    "results/tables/ablation_metrics.csv": {
+      "rows": 54,
+      "cols": 13
+    },
+    "results/tables/betalactamase_inventory.csv": {
+      "rows": 1368,
+      "cols": 9
+    },
+    "results/tables/cohort_summary.csv": {
+      "rows": 12,
+      "cols": 8
+    },
+    "results/tables/controlomics.csv": {
+      "rows": 12,
+      "cols": 16
+    },
+    "results/tables/gate0_annotation_confound_full.csv": {
+      "rows": 36,
+      "cols": 6
+    },
+    "results/tables/gate0_annotation_confound_restricted.csv": {
+      "rows": 15,
+      "cols": 6
+    },
+    "results/tables/gate0a_cohort_full.csv": {
+      "rows": 12,
+      "cols": 8
+    },
+    "results/tables/gate0a_cohort_pooled_full.csv": {
+      "rows": 6,
+      "cols": 5
+    },
+    "results/tables/gate0a_cohort_pooled_restricted.csv": {
+      "rows": 6,
+      "cols": 5
+    },
+    "results/tables/gate0a_cohort_restricted.csv": {
+      "rows": 12,
+      "cols": 8
+    },
+    "results/tables/gate0b_baseline_discordance_full.csv": {
+      "rows": 12,
+      "cols": 12
+    },
+    "results/tables/gate0b_baseline_discordance_restricted.csv": {
+      "rows": 12,
+      "cols": 12
+    },
+    "results/tables/gate0b_univariate_signal_full.csv": {
+      "rows": 138,
+      "cols": 10
+    },
+    "results/tables/gate0b_univariate_signal_restricted.csv": {
+      "rows": 50,
+      "cols": 10
+    },
+    "results/tables/lineage_coverage.csv": {
+      "rows": 4,
+      "cols": 3
+    },
+    "results/tables/model_vs_rules.csv": {
+      "rows": 6,
+      "cols": 14
+    },
+    "results/tables/paired_read_subset.csv": {
+      "rows": 238,
+      "cols": 8
+    },
+    "results/tables/qc_annotation_confound.csv": {
+      "rows": 36,
+      "cols": 6
+    },
+    "results/tables/qc_annotation_era_features.csv": {
+      "rows": 2,
+      "cols": 7
+    },
+    "results/tables/qc_annotation_vintage.csv": {
+      "rows": 11,
+      "cols": 4
+    },
+    "results/tables/rescued_discordances.csv": {
+      "rows": 46,
+      "cols": 15
+    },
+    "results/tables/shap_top_features.csv": {
+      "rows": 252,
+      "cols": 4
+    },
+    "results/tables/shap_values_oof.csv": {
+      "rows": 22176,
+      "cols": 6
+    }
+  },
+  "gff_cached": 233
+}

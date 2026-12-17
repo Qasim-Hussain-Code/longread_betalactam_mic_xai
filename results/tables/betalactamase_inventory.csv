@@ -1,0 +1,1369 @@
+assembly,allele,family,replicon,seqid,start,truncated,is_upstream_bp,is_name
+GCA_000417265.2,beta-lactamase,,chromosome,CP011985.1,1586766.0,False,,
+GCA_000417265.2,beta-lactamase,,chromosome,CP011985.1,2277442.0,False,,
+GCA_000417265.2,beta-lactamase,,chromosome,CP011985.1,2547080.0,False,,
+GCA_000417265.2,class A beta-lactamase,,chromosome,CP011985.1,2690963.0,False,,
+GCA_000417265.2,metallo-beta-lactamase domain protein,,chromosome,CP011985.1,2881586.0,False,,
+GCA_000417265.2,beta-lactamase,,chromosome,CP011985.1,3847899.0,False,,
+GCA_000417265.2,beta-lactamase,,plasmid,CP011986.1,12173.0,False,,
+GCA_000417265.2,class A beta-lactamase,,plasmid,CP011986.1,24240.0,False,,
+GCA_000417265.2,class A beta-lactamase,,plasmid,CP011987.1,37154.0,False,131.0,transposase
+GCA_000417265.2,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_000417265.2,,porin,,,,True,,ompK36 id=None no full-length porin protein in the annotation
+GCA_000417225.2,beta-lactamase,,chromosome,CP011976.1,1634065.0,False,,
+GCA_000417225.2,beta-lactamase,,chromosome,CP011976.1,2330987.0,False,,
+GCA_000417225.2,beta-lactamase,,chromosome,CP011976.1,2498239.0,False,,
+GCA_000417225.2,beta-lactamase,,chromosome,CP011976.1,2613547.0,False,,
+GCA_000417225.2,class A beta-lactamase,,chromosome,CP011976.1,2757431.0,False,,
+GCA_000417225.2,metallo-beta-lactamase domain protein,,chromosome,CP011976.1,2942284.0,False,,
+GCA_000417225.2,beta-lactamase,,chromosome,CP011976.1,3970177.0,False,,
+GCA_000417225.2,class A beta-lactamase,,plasmid,CP011977.1,33478.0,False,131.0,transposase
+GCA_000417225.2,beta-lactamase,,plasmid,CP011978.1,61052.0,False,,
+GCA_000417225.2,beta-lactamase,,plasmid,CP011978.1,72460.0,False,,
+GCA_000417225.2,class A beta-lactamase,,plasmid,CP011978.1,73984.0,False,,
+GCA_000417225.2,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_000417225.2,,porin,,,,True,,ompK36 id=None no full-length porin protein in the annotation
+GCA_000406765.2,beta-lactamase,,chromosome,CP011980.1,1566483.0,False,,
+GCA_000406765.2,beta-lactamase,,chromosome,CP011980.1,2258592.0,False,,
+GCA_000406765.2,beta-lactamase,,chromosome,CP011980.1,2425844.0,False,,
+GCA_000406765.2,beta-lactamase,,chromosome,CP011980.1,2534348.0,False,,
+GCA_000406765.2,class A beta-lactamase,,chromosome,CP011980.1,2678231.0,False,,
+GCA_000406765.2,metallo-beta-lactamase domain protein,,chromosome,CP011980.1,2867633.0,False,,
+GCA_000406765.2,beta-lactamase,,chromosome,CP011980.1,3835145.0,False,,
+GCA_000406765.2,beta-lactamase,,plasmid,CP011981.1,12173.0,False,,
+GCA_000406765.2,class A beta-lactamase,,plasmid,CP011983.1,6508.0,False,131.0,transposase
+GCA_000406765.2,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_000406765.2,,porin,,,,True,,ompK36 id=None no full-length porin protein in the annotation
+GCA_000417085.2,beta-lactamase,,chromosome,CP011989.1,1585543.0,False,,
+GCA_000417085.2,beta-lactamase,,chromosome,CP011989.1,2278913.0,False,,
+GCA_000417085.2,beta-lactamase,,chromosome,CP011989.1,2446164.0,False,,
+GCA_000417085.2,beta-lactamase,,chromosome,CP011989.1,2554668.0,False,,
+GCA_000417085.2,class A beta-lactamase,,chromosome,CP011989.1,2698549.0,False,,
+GCA_000417085.2,metallo-beta-lactamase domain protein,,chromosome,CP011989.1,2889169.0,False,,
+GCA_000417085.2,beta-lactamase,,chromosome,CP011989.1,3856675.0,False,,
+GCA_000417085.2,beta-lactamase,,plasmid,CP011991.1,81054.0,False,,
+GCA_000417085.2,class A beta-lactamase,,plasmid,CP011991.1,93121.0,False,,
+GCA_000417085.2,class A beta-lactamase,,plasmid,CP011992.1,6508.0,False,131.0,transposase
+GCA_000417085.2,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_000417085.2,,porin,,,,True,,ompK36 id=None no full-length porin protein in the annotation
+GCA_004322955.1,SHV-1,SHV,chromosome,CP036442.1,2648624.0,False,,
+GCA_004322955.1,SHV-1,SHV,plasmid,CP036443.1,51829.0,False,,
+GCA_004322955.1,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_004322955.1,,porin,,,,False,,ompK36 id=0.943 full length
+GCA_002918585.2,KPC-3,KPC,chromosome,CP036450.1,2303553.0,False,,
+GCA_002918585.2,SHV-11,SHV,chromosome,CP036450.1,2866650.0,False,,
+GCA_002918585.2,KPC-3,KPC,plasmid,CP036448.1,16795.0,False,,
+GCA_002918585.2,KPC-3,KPC,plasmid,CP036449.1,17686.0,False,,
+GCA_002918585.2,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_002918585.2,,porin,,,,False,,ompK36 id=0.924 full length
+GCA_004322995.1,SHV-33,SHV,chromosome,CP036438.1,4591959.0,False,,
+GCA_004322995.1,KPC-3,KPC,plasmid,CP036440.1,33367.0,False,,
+GCA_004322995.1,KPC-3,KPC,plasmid,CP036441.1,6409.0,False,,
+GCA_004322995.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_004322995.1,,porin,,,,True,,ompK36 id=None no full-length porin protein in the annotation
+GCA_002787215.1,BlaEC family class C beta-lactamase,ampC_chromosomal,chromosome,CP024851.1,1429344.0,False,,
+GCA_002787215.1,CTX-M-14,CTX-M,plasmid,CP024852.1,15124.0,False,250.0,IS1380 family transposase ISEc9
+GCA_002787215.1,TEM-1,TEM,plasmid,CP024852.1,38278.0,False,,
+GCA_002787215.1,CMY-2,CMY,plasmid,CP024854.1,8270.0,False,,
+GCA_002787215.1,,porin,,,,True,,ompF id=None no full-length porin protein in the annotation
+GCA_002787215.1,,porin,,,,True,,ompC id=None no full-length porin protein in the annotation
+GCA_002788295.1,CTX-M-15,CTX-M,chromosome,CP024855.1,433528.0,False,256.0,IS1380 family transposase ISEc9
+GCA_002788295.1,BlaEC family class C beta-lactamase,ampC_chromosomal,chromosome,CP024855.1,3995319.0,False,,
+GCA_002788295.1,OXA-1,OXA,plasmid,CP024856.1,83610.0,False,,
+GCA_002788295.1,CTX-M-15,CTX-M,plasmid,CP024856.1,91897.0,False,256.0,IS1380 family transposase ISEc9
+GCA_002788295.1,,porin,,,,True,,ompF id=None no full-length porin protein in the annotation
+GCA_002788295.1,,porin,,,,True,,ompC id=None no full-length porin protein in the annotation
+GCA_003571685.1,blaEC,ampC_chromosomal,chromosome,CP032204.1,707783.0,False,,
+GCA_003571685.1,TEM-1,TEM,chromosome,CP032204.1,1084864.0,False,,
+GCA_003571685.1,CTX-M-14,CTX-M,plasmid,CP032205.1,12196.0,False,250.0,IS1380 family transposase ISEc9
+GCA_002787315.1,BlaEC family class C beta-lactamase,ampC_chromosomal,chromosome,CP024859.1,2070759.0,False,,
+GCA_002787315.1,CTX-M-15,CTX-M,plasmid,CP024860.1,85699.0,False,256.0,IS1380 family transposase ISEc9
+GCA_002787315.1,OXA-1,OXA,plasmid,CP024860.1,94031.0,False,,
+GCA_002787315.1,,porin,,,,True,,ompF id=None no full-length porin protein in the annotation
+GCA_002787315.1,,porin,,,,True,,ompC id=None no full-length porin protein in the annotation
+GCA_002788115.1,BlaEC family class C beta-lactamase,ampC_chromosomal,chromosome,CP024862.1,3017598.0,False,,
+GCA_002788115.1,OXA-1,OXA,plasmid,CP024863.1,86473.0,False,,
+GCA_002788115.1,CTX-M-15,CTX-M,plasmid,CP024863.1,91340.0,False,310.0,IS6 family transposase IS15DI
+GCA_002788115.1,TEM-1,TEM,plasmid,CP024863.1,93814.0,False,,
+GCA_002788115.1,TEM-1,TEM,plasmid,CP024863.1,111462.0,False,83.0,IS6 family transposase IS15DI
+GCA_002788115.1,class A beta-lactamase,,plasmid,CP024864.1,24402.0,False,,
+GCA_002788115.1,,porin,,,,True,,ompF id=None no full-length porin protein in the annotation
+GCA_002788115.1,,porin,,,,True,,ompC id=None no full-length porin protein in the annotation
+GCA_002796585.1,BlaEC family class C beta-lactamase,ampC_chromosomal,chromosome,CP024886.1,3969228.0,False,,
+GCA_002796585.1,,porin,,,,True,,ompF id=None no full-length porin protein in the annotation
+GCA_002796585.1,,porin,,,,False,,ompC id=0.97 full length
+GCA_002796445.1,BlaEC family class C beta-lactamase,ampC_chromosomal,chromosome,CP024889.1,4008551.0,False,,
+GCA_002796445.1,TEM-1,TEM,plasmid,CP024888.1,36063.0,False,,
+GCA_002796445.1,,porin,,,,True,,ompF id=None no full-length porin protein in the annotation
+GCA_002796445.1,,porin,,,,True,,ompC id=None no full-length porin protein in the annotation
+GCA_003571745.1,SHV-11,SHV,chromosome,CP032222.1,1106661.0,False,,
+GCA_003571745.1,OXA-1,OXA,plasmid,CP032226.1,59855.0,False,,
+GCA_003571745.1,CTX-M-15,CTX-M,plasmid,CP032226.1,68142.0,False,310.0,IS6 family transposase IS15DI
+GCA_003571745.1,VIM-27,VIM,plasmid,CP032227.1,34477.0,False,,
+GCA_003571745.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_003571745.1,,porin,,,,False,,ompK36 id=0.94 full length
+GCA_002180075.1,SHV-11,SHV,chromosome,CP021539.1,3063514.0,False,,
+GCA_002180075.1,TEM-1,TEM,plasmid,CP021541.1,77352.0,False,183.0,transposase
+GCA_002180075.1,SHV-5,SHV,plasmid,CP021541.1,90528.0,False,,
+GCA_002180075.1,SHV-12,SHV,plasmid,CP021542.1,35432.0,False,137.0,IS6 family transposase
+GCA_002180075.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_002180075.1,,porin,,,,True,,ompK36 id=None no full-length porin protein in the annotation
+GCA_001922465.1,class A beta-lactamase,,chromosome,CP018816.1,747564.0,False,256.0,IS1380 family transposase
+GCA_001922465.1,class A beta-lactamase,,chromosome,CP018816.1,3542520.0,False,,
+GCA_001922465.1,NDM-1,NDM,plasmid,CP018817.1,47203.0,False,239.0,transposase
+GCA_001922465.1,class C beta-lactamase,,plasmid,CP018817.1,96858.0,False,327.0,IS1380 family transposase
+GCA_001922465.1,class A beta-lactamase,,plasmid,CP018819.1,17432.0,False,,
+GCA_001922465.1,class A beta-lactamase,,plasmid,CP018819.1,21114.0,False,256.0,IS1380 family transposase
+GCA_001922465.1,class D beta-lactamase,,plasmid,CP018819.1,29446.0,False,,
+GCA_001922465.1,class A beta-lactamase,,plasmid,CP018819.1,31946.0,False,137.0,IS6 family transposase
+GCA_001922465.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_001922465.1,,porin,,,,False,,ompK36 id=0.943 full length
+GCA_002202175.1,BlaEC family class C beta-lactamase,ampC_chromosomal,chromosome,CP021935.1,2817057.0,False,,
+GCA_002202175.1,CMY-6,CMY,plasmid,CP021936.1,8663.0,False,324.0,IS1380 family transposase
+GCA_002202175.1,NDM-1,NDM,plasmid,CP021936.1,58629.0,False,209.0,IS1 family transposase
+GCA_002202175.1,OXA-1,OXA,plasmid,CP021937.1,107898.0,False,,
+GCA_002202175.1,,porin,,,,True,,ompF id=None no full-length porin protein in the annotation
+GCA_002202175.1,,porin,,,,True,,ompC id=None no full-length porin protein in the annotation
+GCA_002180195.1,BlaEC family class C beta-lactamase,ampC_chromosomal,chromosome,CP021689.1,1531239.0,False,,
+GCA_002180195.1,class A beta-lactamase,,plasmid,CP021690.1,114397.0,False,299.0,IS6 family transposase
+GCA_002180195.1,class A beta-lactamase,,plasmid,CP021690.1,117602.0,False,299.0,IS6 family transposase
+GCA_002180195.1,class A beta-lactamase,,plasmid,CP021690.1,120807.0,False,299.0,IS6 family transposase
+GCA_002180195.1,class A beta-lactamase,,plasmid,CP021690.1,124012.0,False,299.0,IS6 family transposase
+GCA_002180195.1,class A beta-lactamase,,plasmid,CP021690.1,127216.0,False,299.0,IS6 family transposase
+GCA_002180195.1,class A beta-lactamase,,plasmid,CP021690.1,130421.0,False,299.0,IS6 family transposase
+GCA_002180195.1,class A beta-lactamase,,plasmid,CP021690.1,133626.0,False,299.0,IS6 family transposase
+GCA_002180195.1,,porin,,,,True,,ompF id=None no full-length porin protein in the annotation
+GCA_002180195.1,,porin,,,,True,,ompC id=None no full-length porin protein in the annotation
+GCA_002056065.1,BlaEC family class C beta-lactamase,ampC_chromosomal,chromosome,CP020058.1,2465898.0,False,,
+GCA_002056065.1,TEM-1,TEM,plasmid,CP020059.1,14063.0,False,,
+GCA_002056065.1,OXA-9,OXA,plasmid,CP020059.1,15623.0,False,,
+GCA_002056065.1,KPC-3,KPC,plasmid,CP020059.1,46823.0,False,,
+GCA_002056065.1,TEM-1,TEM,plasmid,CP020060.1,34459.0,False,183.0,transposase
+GCA_002056065.1,,porin,,,,True,,ompF id=None no full-length porin protein in the annotation
+GCA_002056065.1,,porin,,,,True,,ompC id=None no full-length porin protein in the annotation
+GCA_002948565.1,OXA-1,OXA,chromosome,CP026751.1,104258.0,False,,
+GCA_002948565.1,SHV-28,SHV,chromosome,CP026751.1,569314.0,False,,
+GCA_002948565.1,TEM-1,TEM,plasmid,CP026753.1,40957.0,False,,
+GCA_002948565.1,OXA-9,OXA,plasmid,CP026753.1,42517.0,False,,
+GCA_002948565.1,CTX-M-15,CTX-M,plasmid,CP026753.1,47686.0,False,256.0,IS1380 family transposase ISEc9
+GCA_002948565.1,SHV-11,SHV,plasmid,CP026753.1,58644.0,False,96.0,IS481 family transposase ISKpn28
+GCA_002948565.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_002948565.1,,porin,,,,False,,ompK36 id=0.932 full length
+GCA_003571785.1,blaEC,ampC_chromosomal,chromosome,CP032261.1,4507833.0,False,,
+GCA_003571785.1,TEM-1,TEM,plasmid,CP032258.1,7951.0,False,299.0,IS6 family transposase IS15DI
+GCA_003571785.1,TEM-1,TEM,plasmid,CP032260.1,48260.0,False,,
+GCA_003571785.1,TEM-1,TEM,plasmid,CP032262.1,48737.0,False,,
+GCA_002055855.1,CTX-M-15,CTX-M,chromosome,CP020067.1,2877492.0,False,256.0,IS1380 family transposase
+GCA_002055855.1,OXA-1,OXA,chromosome,CP020067.1,4702596.0,False,,
+GCA_002055855.1,SHV-28,SHV,chromosome,CP020067.1,5168853.0,False,,
+GCA_002055855.1,SHV-11,SHV,plasmid,CP020068.1,232641.0,False,137.0,IS6 family transposase
+GCA_002055855.1,NDM-1,NDM,plasmid,CP020068.1,253474.0,False,215.0,IS630 family transposase ISEc33
+GCA_002055855.1,TEM-1,TEM,plasmid,CP020070.1,19930.0,False,,
+GCA_002055855.1,OXA-9,OXA,plasmid,CP020070.1,21490.0,False,,
+GCA_002055855.1,CTX-M-15,CTX-M,plasmid,CP020070.1,26659.0,False,256.0,IS1380 family transposase
+GCA_002055855.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_002055855.1,,porin,,,,False,,ompK36 id=0.932 full length
+GCA_002056145.1,class C beta-lactamase,,chromosome,CP020055.1,2551215.0,False,,
+GCA_002056145.1,NDM-1,NDM,plasmid,CP020056.1,39784.0,False,209.0,transposase
+GCA_002056145.1,CMY-2,CMY,plasmid,CP020056.1,88831.0,False,327.0,IS1380 family transposase
+GCA_002056145.1,TEM-1,TEM,plasmid,CP020057.1,10138.0,False,134.0,IS6 family transposase
+GCA_002056145.1,TEM-1,TEM,plasmid,CP020057.1,15880.0,False,291.0,IS6 family transposase
+GCA_002056145.1,,porin,,,,True,,ompF id=None no full-length porin protein in the annotation
+GCA_002056145.1,,porin,,,,True,,ompC id=None no full-length porin protein in the annotation
+GCA_003571605.1,SHV-1,SHV,chromosome,CP032185.1,2028707.0,False,,
+GCA_003571605.1,OXA-1,OXA,plasmid,CP032186.1,69909.0,False,,
+GCA_003571605.1,CTX-M-15,CTX-M,plasmid,CP032188.1,35980.0,False,233.0,IS6 family transposase IS15DIV
+GCA_003571605.1,CTX-M-15,CTX-M,plasmid,CP032188.1,41050.0,False,233.0,IS6 family transposase IS15DIV
+GCA_003571605.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_003571605.1,,porin,,,,False,,ompK36 id=0.937 full length
+GCA_003571525.1,SHV-11,SHV,chromosome,CP032167.1,2309312.0,False,,
+GCA_003571525.1,VIM-1,VIM,plasmid,CP032168.1,93101.0,False,,
+GCA_003571525.1,SHV-30,SHV,plasmid,CP032170.1,10445.0,False,166.0,IS5 family transposase
+GCA_002948655.1,BlaEC family class C beta-lactamase,ampC_chromosomal,chromosome,CP026755.1,4473129.0,False,,
+GCA_002948655.1,,porin,,,,True,,ompF id=None no full-length porin protein in the annotation
+GCA_002948655.1,,porin,,,,True,,ompC id=None no full-length porin protein in the annotation
+GCA_003073335.1,SHV-11,SHV,chromosome,CP028994.1,3015215.0,False,,
+GCA_003073335.1,TEM-1,TEM,plasmid,CP029000.1,103663.0,False,,
+GCA_003073335.1,DHA-1,DHA,plasmid,CP029000.1,120938.0,False,,
+GCA_003073335.1,CTX-M-14,CTX-M,plasmid,CP028999.1,22542.0,False,,
+GCA_003073335.1,TEM-1,TEM,plasmid,CP028996.1,11471.0,False,,
+GCA_003073335.1,TEM-1,TEM,plasmid,CP028996.1,31867.0,False,,
+GCA_003073335.1,CTX-M-14,CTX-M,plasmid,CP028996.1,125057.0,False,,
+GCA_003073335.1,DHA-1,DHA,plasmid,CP028995.1,65350.0,False,,
+GCA_003073335.1,TEM-1,TEM,plasmid,CP028995.1,82894.0,False,,
+GCA_003073335.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_003073335.1,,porin,,,,True,,ompK36 id=None no full-length porin protein in the annotation
+GCA_003010595.1,blaOKP,,chromosome,CP027602.1,2844036.0,False,,
+GCA_003010595.1,IMP-4,IMP,plasmid,CP027603.1,23288.0,False,,
+GCA_003010595.1,OXA-1,OXA,plasmid,CP027603.1,437154.0,False,,
+GCA_003010595.1,TEM-1,TEM,plasmid,CP027603.1,444088.0,False,,
+GCA_003010595.1,blaFONA,,plasmid,CP027603.1,457070.0,False,,
+GCA_003010595.1,,porin,,,,False,,ompK35 id=0.953 full length
+GCA_003010595.1,,porin,,,,False,,ompK36 id=0.95 full length
+GCA_002996945.1,BlaEC family class C beta-lactamase,ampC_chromosomal,chromosome,CP027534.1,347996.0,False,,
+GCA_002996945.1,CMY-2,CMY,plasmid,CP027535.1,31336.0,False,324.0,IS1380 family transposase ISEc9
+GCA_002996945.1,TEM-1,TEM,plasmid,CP027537.1,60257.0,False,299.0,IS6 family transposase IS15DI
+GCA_002996945.1,TEM-1,TEM,plasmid,CP027536.1,45405.0,False,,
+GCA_002996945.1,,porin,,,,True,,ompF id=None no full-length porin protein in the annotation
+GCA_002996945.1,,porin,,,,True,,ompC id=None no full-length porin protein in the annotation
+GCA_003204155.1,BlaEC family class C beta-lactamase,ampC_chromosomal,chromosome,CP029741.1,3027865.0,False,,
+GCA_003204155.1,CMY-2,CMY,plasmid,CP029743.1,7739.0,False,324.0,IS1380 family transposase ISEc9
+GCA_003571665.1,CTX-M-14,CTX-M,chromosome,CP032201.1,216324.0,False,250.0,IS1380 family transposase ISEc9
+GCA_003571665.1,blaEC,ampC_chromosomal,chromosome,CP032201.1,363991.0,False,,
+GCA_003571665.1,CTX-M-14,CTX-M,chromosome,CP032201.1,1263300.0,False,250.0,IS1380 family transposase ISEc9
+GCA_003571665.1,CTX-M-14,CTX-M,chromosome,CP032201.1,4435099.0,False,250.0,IS1380 family transposase ISEc9
+GCA_003571665.1,TEM-1,TEM,plasmid,CP032202.1,24612.0,False,299.0,IS6 family transposase IS15DI
+GCA_003571665.1,class A beta-lactamase,,plasmid,CP032202.1,40772.0,True,,
+GCA_003571665.1,,porin,,,,False,,ompF id=0.989 full length
+GCA_003571665.1,,porin,,,,False,,ompC id=0.965 full length
+GCA_003204175.1,SHV-1,SHV,chromosome,CP029738.1,684395.0,False,,
+GCA_003204175.1,SHV-12,SHV,chromosome,CP029738.1,4328923.0,False,137.0,IS6 family transposase IS15DIV
+GCA_003204175.1,SHV-12,SHV,chromosome,CP029738.1,4334204.0,False,137.0,IS6 family transposase IS15DIV
+GCA_003204175.1,SHV-12,SHV,chromosome,CP029738.1,4339484.0,False,137.0,IS6 family transposase IS15DIV
+GCA_003204175.1,SHV-12,SHV,chromosome,CP029738.1,4344764.0,False,137.0,IS6 family transposase IS15DIV
+GCA_003204175.1,SHV-12,SHV,chromosome,CP029738.1,4350045.0,False,137.0,IS6 family transposase IS15DIV
+GCA_003204175.1,SHV-12,SHV,chromosome,CP029738.1,4355326.0,False,137.0,IS6 family transposase IS15DIV
+GCA_003204175.1,SHV-12,SHV,chromosome,CP029738.1,4360607.0,False,137.0,IS6 family transposase IS15DIV
+GCA_003204175.1,SHV-12,SHV,plasmid,CP029740.1,68604.0,False,137.0,IS6 family transposase IS15DIV
+GCA_003204175.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_003204175.1,,porin,,,,False,,ompK36 id=0.935 full length
+GCA_003571825.1,blaEC,ampC_chromosomal,chromosome,CP032265.1,1453042.0,False,,
+GCA_003571825.1,CMY-2,CMY,chromosome,CP032265.1,4016974.0,False,324.0,IS1380-like element ISEc9 family transposase
+GCA_003571825.1,CMY-2,CMY,plasmid,CP032264.1,6761.0,False,324.0,IS1380-like element ISEc9 family transposase
+GCA_003571825.1,,porin,,,,False,,ompF id=0.989 full length
+GCA_003571825.1,,porin,,,,False,,ompC id=0.965 full length
+GCA_003010735.1,SHV-11,SHV,chromosome,CP027612.1,4538529.0,False,,
+GCA_003010735.1,SHV-1,SHV,plasmid,CP027613.1,50404.0,False,,
+GCA_003010735.1,TEM-1,TEM,plasmid,CP027616.1,60908.0,False,,
+GCA_003010735.1,OXA-9,OXA,plasmid,CP027616.1,62468.0,False,,
+GCA_003010735.1,KPC-3,KPC,plasmid,CP027616.1,73751.0,False,,
+GCA_003010735.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_003010735.1,,porin,,,,True,,ompK36 id=None no full-length porin protein in the annotation
+GCA_003571645.1,class C beta-lactamase-related serine hydrolase,,chromosome,CP032200.1,3506204.0,True,,
+GCA_003571645.1,SHV-11,SHV,chromosome,CP032200.1,4582315.0,False,,
+GCA_003571645.1,KPC-3,KPC,plasmid,CP032197.1,10979.0,False,,
+GCA_003571645.1,OXA-9,OXA,plasmid,CP032197.1,22319.0,False,,
+GCA_003571645.1,TEM-1,TEM,plasmid,CP032197.1,23843.0,False,,
+GCA_003571645.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_003571645.1,,porin,,,,False,,ompK36 id=0.946 full length
+GCA_002056475.1,SHV-11,SHV,chromosome,CP020108.1,98092.0,False,,
+GCA_002056475.1,TEM-1,TEM,plasmid,CP020110.1,8083.0,False,,
+GCA_002056475.1,class D beta-lactamase,,plasmid,CP020110.1,9643.0,True,220.0,IS6 family transposase
+GCA_002056475.1,KPC-2,KPC,plasmid,CP020110.1,20129.0,False,,
+GCA_002056475.1,SHV-12,SHV,plasmid,CP020111.1,32239.0,False,137.0,IS6 family transposase
+GCA_002056475.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_002056475.1,,porin,,,,True,,ompK36 id=None no full-length porin protein in the annotation
+GCA_002056635.1,BlaEC family class C beta-lactamase,ampC_chromosomal,chromosome,CP020116.1,4139012.0,False,,
+GCA_002056635.1,TEM-1,TEM,plasmid,CP020117.1,40989.0,False,299.0,IS6 family transposase
+GCA_002056635.1,KPC-4,KPC,plasmid,CP020119.1,10331.0,False,,
+GCA_002056635.1,TEM-1,TEM,plasmid,CP020119.1,16930.0,False,183.0,transposase
+GCA_002056635.1,,porin,,,,True,,ompF id=None no full-length porin protein in the annotation
+GCA_002056635.1,,porin,,,,True,,ompC id=None no full-length porin protein in the annotation
+GCA_002202275.1,SHV-187,SHV,chromosome,CP021955.1,2507458.0,False,,
+GCA_002202275.1,OXA-9,OXA,plasmid,CP021956.1,72094.0,False,,
+GCA_002202275.1,TEM-1,TEM,plasmid,CP021956.1,73618.0,False,183.0,transposase
+GCA_002202275.1,OXA-10,OXA,plasmid,CP021956.1,114112.0,False,,
+GCA_002202275.1,OXA-10,OXA,plasmid,CP021956.1,119767.0,False,,
+GCA_002202275.1,CTX-M-2,CTX-M,plasmid,CP021956.1,125124.0,False,499.0,IS91 family transposase
+GCA_002202275.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_002202275.1,,porin,,,,True,,ompK36 id=None no full-length porin protein in the annotation
+GCA_003571705.1,SHV-11,SHV,chromosome,CP032207.1,4532296.0,False,,
+GCA_003571705.1,CTX-M-15,CTX-M,plasmid,CP032212.1,36945.0,False,256.0,IS1380 family transposase ISEc9
+GCA_003571705.1,TEM-1,TEM,plasmid,CP032212.1,40642.0,False,,
+GCA_003571705.1,TEM-1,TEM,plasmid,CP032212.1,47516.0,False,,
+GCA_003571705.1,OXA-1,OXA,plasmid,CP032212.1,55560.0,False,,
+GCA_003571705.1,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_003571705.1,,porin,,,,True,,ompK36 id=None no full-length porin protein in the annotation
+GCA_002180155.1,SHV-11,SHV,chromosome,CP021549.1,2206810.0,False,,
+GCA_002180155.1,SHV-12,SHV,plasmid,CP021545.1,53409.0,False,137.0,IS6 family transposase
+GCA_002180155.1,class A beta-lactamase,,plasmid,CP021545.1,62670.0,True,183.0,transposase
+GCA_002180155.1,KPC-3,KPC,plasmid,CP021546.1,21505.0,False,,
+GCA_002180155.1,TEM-1,TEM,plasmid,CP021546.1,31390.0,False,183.0,transposase
+GCA_002180155.1,KPC-3,KPC,plasmid,CP021548.1,9011.0,False,,
+GCA_002180155.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_002180155.1,,porin,,,,True,,ompK36 id=None no full-length porin protein in the annotation
+GCA_002192335.1,SHV-11,SHV,chromosome,CP021751.1,2530106.0,False,,
+GCA_002192335.1,class A beta-lactamase,,plasmid,CP021753.1,95468.0,True,183.0,transposase
+GCA_002192335.1,KPC-3,KPC,plasmid,CP021754.1,20570.0,False,,
+GCA_002192335.1,TEM-1,TEM,plasmid,CP021754.1,30455.0,False,183.0,transposase
+GCA_002192335.1,KPC-3,KPC,plasmid,CP021756.1,21326.0,False,,
+GCA_002192335.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_002192335.1,,porin,,,,True,,ompK36 id=None no full-length porin protein in the annotation
+GCA_002192275.1,BlaEC family class C beta-lactamase,ampC_chromosomal,chromosome,CP021732.1,2109200.0,False,,
+GCA_002192275.1,TEM-1,TEM,plasmid,CP021733.1,66809.0,False,291.0,IS6 family transposase
+GCA_002192275.1,TEM-1,TEM,plasmid,CP021734.1,30931.0,False,183.0,transposase
+GCA_002192275.1,KPC-3,KPC,plasmid,CP021734.1,40795.0,False,,
+GCA_002192275.1,,porin,,,,True,,ompF id=None no full-length porin protein in the annotation
+GCA_002192275.1,,porin,,,,True,,ompC id=None no full-length porin protein in the annotation
+GCA_002056385.1,SHV-11,SHV,chromosome,CP020071.1,4118410.0,False,,
+GCA_002056385.1,SHV-12,SHV,plasmid,CP020074.1,17347.0,False,137.0,IS6 family transposase
+GCA_002056385.1,TEM-1,TEM,plasmid,CP020075.1,505.0,False,183.0,transposase
+GCA_002056385.1,KPC-3,KPC,plasmid,CP020075.1,10369.0,False,,
+GCA_002056385.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_002056385.1,,porin,,,,True,,ompK36 id=None no full-length porin protein in the annotation
+GCA_002055765.1,SHV-27,SHV,chromosome,CP020061.1,1843815.0,False,,
+GCA_002055765.1,SHV-5,SHV,plasmid,CP020062.1,34544.0,False,,
+GCA_002055765.1,OXA-9,OXA,plasmid,CP020064.1,19097.0,False,,
+GCA_002055765.1,TEM-1,TEM,plasmid,CP020064.1,20621.0,False,,
+GCA_002055765.1,KPC-3,KPC,plasmid,CP020066.1,53608.0,False,,
+GCA_002055765.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_002055765.1,,porin,,,,False,,ompK36 id=0.921 full length
+GCA_002055635.1,OXA-2,OXA,chromosome,CP020048.1,1871776.0,False,,
+GCA_002055635.1,TEM-1,TEM,chromosome,CP020048.1,1883778.0,False,20.0,insertion element IS1 protein InsB
+GCA_002055635.1,BlaEC family class C beta-lactamase,ampC_chromosomal,chromosome,CP020048.1,2054236.0,False,,
+GCA_002055635.1,NDM-1,NDM,plasmid,CP020049.1,44399.0,False,101.0,IS30 family transposase
+GCA_002055635.1,CMY-2,CMY,plasmid,CP020049.1,107825.0,False,327.0,IS1380 family transposase
+GCA_002055635.1,,porin,,,,True,,ompF id=None no full-length porin protein in the annotation
+GCA_002055635.1,,porin,,,,True,,ompC id=None no full-length porin protein in the annotation
+GCA_002180095.1,CTX-M-15,CTX-M,chromosome,CP021535.1,1688662.0,False,256.0,IS1380 family transposase
+GCA_002180095.1,OXA-2,OXA,chromosome,CP021535.1,4719716.0,False,,
+GCA_002180095.1,TEM-1,TEM,chromosome,CP021535.1,4731718.0,False,20.0,IS1 family transposase
+GCA_002180095.1,BlaEC family class C beta-lactamase,ampC_chromosomal,chromosome,CP021535.1,4902177.0,False,,
+GCA_002180095.1,NDM-1,NDM,plasmid,CP021536.1,25859.0,False,101.0,IS30 family transposase
+GCA_002180095.1,CTX-M-15,CTX-M,plasmid,CP021536.1,124888.0,False,256.0,IS1380 family transposase
+GCA_002180095.1,TEM-1,TEM,plasmid,CP021536.1,231101.0,False,183.0,transposase
+GCA_002180095.1,CMY-6,CMY,plasmid,CP021536.1,234851.0,False,324.0,IS1380 family transposase
+GCA_002180095.1,CTX-M-15,CTX-M,plasmid,CP021538.1,34354.0,False,465.0,IS6 family transposase
+GCA_002180095.1,OXA-1,OXA,plasmid,CP021538.1,37030.0,False,,
+GCA_002180095.1,OXA-9,OXA,plasmid,CP021538.1,41182.0,False,,
+GCA_002180095.1,class A beta-lactamase,,plasmid,CP021538.1,42706.0,True,183.0,transposase
+GCA_002180095.1,,porin,,,,True,,ompF id=None no full-length porin protein in the annotation
+GCA_002180095.1,,porin,,,,False,,ompC id=0.907 full length
+GCA_002197225.1,SHV-11,SHV,chromosome,CP021833.1,1232431.0,False,,
+GCA_002197225.1,KPC-2,KPC,plasmid,CP021835.1,145838.0,False,,
+GCA_002197225.1,TEM-1,TEM,plasmid,CP021835.1,169125.0,False,183.0,transposase
+GCA_002197225.1,SHV-11,SHV,plasmid,CP021836.1,6462.0,False,137.0,IS6 family transposase
+GCA_002197225.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_002197225.1,,porin,,,,True,,ompK36 id=None no full-length porin protein in the annotation
+GCA_002197505.1,SHV-11,SHV,chromosome,CP021859.1,314613.0,False,,
+GCA_002197505.1,SHV-12,SHV,plasmid,CP021857.1,24824.0,False,137.0,IS6 family transposase
+GCA_002197505.1,class A beta-lactamase,,plasmid,CP021857.1,51091.0,True,183.0,transposase
+GCA_002197505.1,class A beta-lactamase,,plasmid,CP021858.1,24056.0,True,183.0,transposase
+GCA_002197505.1,KPC-3,KPC,plasmid,CP021860.1,2709.0,False,,
+GCA_002197505.1,TEM-1,TEM,plasmid,CP021861.1,49322.0,False,183.0,transposase
+GCA_002197505.1,OXA-9,OXA,plasmid,CP021861.1,50882.0,False,,
+GCA_002197505.1,KPC-3,KPC,plasmid,CP021861.1,62233.0,False,,
+GCA_002197505.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_002197505.1,,porin,,,,True,,ompK36 id=None no full-length porin protein in the annotation
+GCA_002192315.1,SHV-1,SHV,chromosome,CP021740.1,3233337.0,False,,
+GCA_002192315.1,SHV-30,SHV,plasmid,CP021742.1,1835.0,False,121.0,IS5/IS1182 family transposase
+GCA_002192315.1,OXA-1,OXA,plasmid,CP021742.1,13355.0,False,,
+GCA_002192315.1,KPC-2,KPC,plasmid,CP021743.1,7373.0,False,,
+GCA_002192315.1,TEM-1,TEM,plasmid,CP021743.1,17257.0,False,183.0,transposase
+GCA_002192315.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_002192315.1,,porin,,,,True,,ompK36 id=None no full-length porin protein in the annotation
+GCA_002180275.1,OXA-2,OXA,chromosome,CP021722.1,4433919.0,False,,
+GCA_002180275.1,TEM-1,TEM,chromosome,CP021722.1,4445921.0,False,20.0,IS1 family transposase
+GCA_002180275.1,BlaEC family class C beta-lactamase,ampC_chromosomal,chromosome,CP021722.1,4616379.0,False,,
+GCA_002180275.1,CMY-6,CMY,plasmid,CP021719.1,93776.0,False,324.0,IS1380 family transposase
+GCA_002180275.1,NDM-1,NDM,plasmid,CP021720.1,33816.0,False,101.0,IS30 family transposase
+GCA_002180275.1,,porin,,,,True,,ompF id=None no full-length porin protein in the annotation
+GCA_002180275.1,,porin,,,,True,,ompC id=None no full-length porin protein in the annotation
+GCA_002180295.1,SHV-11,SHV,chromosome,CP021718.1,1245265.0,False,,
+GCA_002180295.1,SHV-12,SHV,plasmid,CP021715.1,28162.0,False,137.0,IS6 family transposase
+GCA_002180295.1,KPC-3,KPC,plasmid,CP021716.1,32839.0,False,,
+GCA_002180295.1,TEM-1,TEM,plasmid,CP021716.1,42724.0,False,183.0,transposase
+GCA_002180295.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_002180295.1,,porin,,,,True,,ompK36 id=None no full-length porin protein in the annotation
+GCA_003571545.1,SHV-1,SHV,chromosome,CP032178.1,4386989.0,False,,
+GCA_003571545.1,VIM-1,VIM,chromosome,CP032178.1,4415345.0,False,,
+GCA_003571545.1,SHV-12,SHV,chromosome,CP032178.1,4422867.0,False,137.0,IS6 family transposase IS15DIV
+GCA_003571545.1,VIM-1,VIM,plasmid,CP032176.1,65291.0,False,,
+GCA_003571545.1,SHV-12,SHV,plasmid,CP032176.1,72813.0,False,137.0,IS6 family transposase IS15DIV
+GCA_003571545.1,OXA-9,OXA,plasmid,CP032176.1,79686.0,False,,
+GCA_003571545.1,TEM-1,TEM,plasmid,CP032176.1,81210.0,False,,
+GCA_003571545.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_003571545.1,,porin,,,,False,,ompK36 id=0.937 full length
+GCA_002201835.1,BlaEC family class C beta-lactamase,ampC_chromosomal,chromosome,CP021879.1,761057.0,False,,
+GCA_002201835.1,OXA-1,OXA,plasmid,CP021880.1,115445.0,False,,
+GCA_002201835.1,CTX-M-15,CTX-M,plasmid,CP021880.1,123732.0,False,256.0,IS1380 family transposase
+GCA_002201835.1,TEM-1,TEM,plasmid,CP021881.1,78757.0,False,183.0,transposase
+GCA_002201835.1,OXA-9,OXA,plasmid,CP021881.1,80317.0,False,,
+GCA_002201835.1,CTX-M-15,CTX-M,plasmid,CP021881.1,85486.0,False,256.0,IS1380 family transposase
+GCA_002201835.1,NDM-6,NDM,plasmid,CP021881.1,98748.0,False,215.0,IS630 family transposase
+GCA_002201835.1,CMY-42,CMY,plasmid,CP021882.1,40200.0,False,453.0,IS1 family transposase
+GCA_002201835.1,,porin,,,,True,,ompF id=None no full-length porin protein in the annotation
+GCA_002201835.1,,porin,,,,False,,ompC id=0.962 full length
+GCA_002192375.1,SHV-11,SHV,chromosome,CP021757.1,335725.0,False,,
+GCA_002192375.1,CTX-M-15,CTX-M,chromosome,CP021757.1,5073342.0,False,256.0,IS1380 family transposase
+GCA_002192375.1,NDM-7,NDM,plasmid,CP021759.1,31105.0,False,235.0,IS5/IS1182 family transposase
+GCA_002192375.1,TEM-1,TEM,plasmid,CP021761.1,26929.0,False,183.0,transposase
+GCA_002192375.1,CTX-M-15,CTX-M,plasmid,CP021761.1,47386.0,False,366.0,IS6 family transposase
+GCA_002192375.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_002192375.1,,porin,,,,False,,ompK36 id=0.94 full length
+GCA_002202195.1,SHV-11,SHV,chromosome,CP021960.1,3632881.0,False,,
+GCA_002202195.1,CMY-4,CMY,chromosome,CP021960.1,4043598.0,False,324.0,IS1380 family transposase
+GCA_002202195.1,CTX-M-15,CTX-M,chromosome,CP021960.1,4100975.0,False,256.0,IS1380 family transposase
+GCA_002202195.1,OXA-10,OXA,plasmid,CP021958.1,4432.0,False,,
+GCA_002202195.1,CTX-M-15,CTX-M,plasmid,CP021959.1,76528.0,False,256.0,IS6 family transposase
+GCA_002202195.1,NDM-1,NDM,plasmid,CP021961.1,39324.0,False,101.0,IS30 family transposase
+GCA_002202195.1,OXA-10,OXA,plasmid,CP021961.1,61074.0,False,,
+GCA_002202195.1,NDM-1,NDM,plasmid,CP021962.1,103945.0,False,101.0,IS30 family transposase
+GCA_002202195.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_002202195.1,,porin,,,,False,,ompK36 id=0.943 full length
+GCA_003204465.1,CTX-M-15,CTX-M,chromosome,CP029722.1,141312.0,False,256.0,IS1380 family transposase ISEc9
+GCA_003204465.1,SHV-26,SHV,chromosome,CP029722.1,239244.0,False,,
+GCA_003204465.1,CTX-M-15,CTX-M,chromosome,CP029722.1,398376.0,False,256.0,IS1380 family transposase ISEc9
+GCA_003204465.1,OXA-48;OXA-181,OXA,chromosome,CP029722.1,3487813.0,False,336.0,IS1380 family transposase
+GCA_003204465.1,CTX-M-15,CTX-M,chromosome,CP029722.1,3785562.0,False,256.0,IS1380 family transposase ISEc9
+GCA_003071305.1,CTX-M-15,CTX-M,chromosome,CP028953.1,1329038.0,False,256.0,IS1380 family transposase ISEc9
+GCA_003071305.1,SHV-26,SHV,chromosome,CP028953.1,1426971.0,False,,
+GCA_003071305.1,CTX-M-15,CTX-M,chromosome,CP028953.1,1586103.0,False,256.0,IS1380 family transposase ISEc9
+GCA_003071305.1,OXA-48;OXA-181,OXA,chromosome,CP028953.1,4677727.0,False,336.0,IS1380 family transposase
+GCA_003071305.1,CTX-M-15,CTX-M,chromosome,CP028953.1,4975343.0,False,256.0,IS1380 family transposase ISEc9
+GCA_003073315.1,CTX-M-15,CTX-M,chromosome,CP028990.1,1387231.0,False,256.0,IS1380 family transposase ISEc9
+GCA_003073315.1,SHV-26,SHV,chromosome,CP028990.1,1485164.0,False,,
+GCA_003073315.1,CTX-M-15,CTX-M,chromosome,CP028990.1,1644296.0,False,256.0,IS1380 family transposase ISEc9
+GCA_003073315.1,OXA-48;OXA-181,OXA,chromosome,CP028990.1,4737004.0,False,336.0,IS1380 family transposase
+GCA_003073315.1,CTX-M-15,CTX-M,chromosome,CP028990.1,5034620.0,False,256.0,IS1380 family transposase ISEc9
+GCA_002180315.1,SHV-28,SHV,chromosome,CP021708.1,1616184.0,False,,
+GCA_002180315.1,CMY-4,CMY,plasmid,CP021709.1,10733.0,False,455.0,IS4 family transposase
+GCA_002180315.1,NDM-1,NDM,plasmid,CP021709.1,66280.0,False,319.0,IS6 family transposase
+GCA_002180315.1,class C beta-lactamase,,plasmid,CP021709.1,68047.0,True,,
+GCA_002180315.1,CTX-M-15,CTX-M,plasmid,CP021711.1,38849.0,False,256.0,IS1380 family transposase
+GCA_002180315.1,TEM-1,TEM,plasmid,CP021711.1,42546.0,False,183.0,transposase
+GCA_002180315.1,OXA-9,OXA,plasmid,CP021712.1,16572.0,False,,
+GCA_002180315.1,TEM-1,TEM,plasmid,CP021712.1,18096.0,False,183.0,transposase
+GCA_002180315.1,CTX-M-15,CTX-M,plasmid,CP021712.1,47122.0,False,,
+GCA_002180315.1,SHV-11,SHV,plasmid,CP021712.1,58080.0,False,137.0,IS6 family transposase
+GCA_002180315.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_002180315.1,,porin,,,,False,,ompK36 id=0.932 full length
+GCA_002202215.1,SHV-11,SHV,chromosome,CP021939.1,3303169.0,False,,
+GCA_002202215.1,NDM-1,NDM,plasmid,CP021941.1,17698.0,False,215.0,IS630 family transposase
+GCA_002202215.1,CTX-M-15,CTX-M,plasmid,CP021941.1,30897.0,False,378.0,IS6 family transposase
+GCA_002202215.1,OXA-1,OXA,plasmid,CP021941.1,36531.0,False,,
+GCA_002202215.1,TEM-1,TEM,plasmid,CP021943.1,22378.0,False,183.0,transposase
+GCA_002202215.1,OXA-9,OXA,plasmid,CP021943.1,23938.0,False,,
+GCA_002202215.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_002202215.1,,porin,,,,True,,ompK36 id=None no full-length porin protein in the annotation
+GCA_002180175.1,SHV-11,SHV,chromosome,CP021685.1,4678236.0,False,,
+GCA_002180175.1,NDM-1,NDM,plasmid,CP021687.1,6803.0,False,101.0,IS30 family transposase
+GCA_002180175.1,OXA-1,OXA,plasmid,CP021688.1,47398.0,False,,
+GCA_002180175.1,CTX-M-15,CTX-M,plasmid,CP021688.1,52265.0,False,256.0,IS1380 family transposase
+GCA_002180175.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_002180175.1,,porin,,,,True,,ompK36 id=None no full-length porin protein in the annotation
+GCA_002202255.1,SHV-11,SHV,chromosome,CP021950.1,733608.0,False,,
+GCA_002202255.1,SHV-11,SHV,plasmid,CP021952.1,30410.0,False,137.0,IS6 family transposase
+GCA_002202255.1,class C beta-lactamase,,plasmid,CP021952.1,47613.0,True,,
+GCA_002202255.1,NDM-1,NDM,plasmid,CP021952.1,49362.0,False,141.0,IS1 family transposase
+GCA_002202255.1,CMY-6,CMY,plasmid,CP021952.1,145771.0,False,324.0,IS1380 family transposase
+GCA_002202255.1,TEM-1,TEM,plasmid,CP021953.1,29225.0,False,183.0,transposase
+GCA_002202255.1,CTX-M-15,CTX-M,plasmid,CP021953.1,32907.0,False,256.0,IS1380 family transposase
+GCA_002202255.1,OXA-1,OXA,plasmid,CP021953.1,46950.0,False,,
+GCA_002202255.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_002202255.1,,porin,,,,True,,ompK36 id=None no full-length porin protein in the annotation
+GCA_002180055.1,BlaEC family class C beta-lactamase,ampC_chromosomal,chromosome,CP021532.1,813954.0,False,,
+GCA_002180055.1,CMY-42,CMY,plasmid,CP021533.1,40072.0,False,453.0,IS1 family transposase
+GCA_002180055.1,NDM-7,NDM,plasmid,CP021534.1,37295.0,False,199.0,IS5/IS1182 family transposase
+GCA_002180055.1,,porin,,,,True,,ompF id=None no full-length porin protein in the annotation
+GCA_002180055.1,,porin,,,,False,,ompC id=0.907 full length
+GCA_002192295.1,BlaEC family class C beta-lactamase,ampC_chromosomal,chromosome,CP021736.1,2381485.0,False,,
+GCA_002192295.1,NDM-5,NDM,plasmid,CP021738.1,6231.0,False,199.0,IS5/IS1182 family transposase
+GCA_002192295.1,CMY-42,CMY,plasmid,CP021739.1,8319.0,False,453.0,IS1 family transposase
+GCA_002192295.1,TEM-1,TEM,plasmid,CP021739.1,40082.0,False,183.0,transposase
+GCA_002192295.1,,porin,,,,True,,ompF id=None no full-length porin protein in the annotation
+GCA_002192295.1,,porin,,,,True,,ompC id=None no full-length porin protein in the annotation
+GCA_002180215.1,BlaEC family class C beta-lactamase,ampC_chromosomal,chromosome,CP021691.1,4856746.0,False,,
+GCA_002180215.1,NDM-5,NDM,plasmid,CP021692.1,22979.0,False,199.0,IS5/IS1182 family transposase
+GCA_002180215.1,TEM-1,TEM,plasmid,CP021693.1,9189.0,False,183.0,transposase
+GCA_002180215.1,CMY-42,CMY,plasmid,CP021693.1,40660.0,False,453.0,IS1 family transposase
+GCA_002180215.1,,porin,,,,True,,ompF id=None no full-length porin protein in the annotation
+GCA_002180215.1,,porin,,,,True,,ompC id=None no full-length porin protein in the annotation
+GCA_002202235.1,SHV-11,SHV,chromosome,CP021944.1,4832043.0,False,,
+GCA_002202235.1,class A beta-lactamase LAP-2,,plasmid,CP021946.1,75473.0,False,,
+GCA_002202235.1,NDM-1,NDM,plasmid,CP021947.1,2634.0,False,215.0,IS630 family transposase
+GCA_002202235.1,OXA-1,OXA,plasmid,CP021947.1,37847.0,False,,
+GCA_002202235.1,CTX-M-15,CTX-M,plasmid,CP021947.1,43436.0,False,378.0,IS6 family transposase
+GCA_002202235.1,TEM-1,TEM,plasmid,CP021948.1,12188.0,False,183.0,transposase
+GCA_002202235.1,OXA-9,OXA,plasmid,CP021948.1,13748.0,False,,
+GCA_002202235.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_002202235.1,,porin,,,,True,,ompK36 id=None no full-length porin protein in the annotation
+GCA_003069525.1,SHV-28,SHV,chromosome,CP028932.1,445570.0,False,,
+GCA_003069525.1,OXA-1,OXA,chromosome,CP028932.1,5322094.0,False,,
+GCA_003069525.1,OXA-1,OXA,plasmid,CP028929.1,39410.0,False,,
+GCA_003069525.1,NDM-1,NDM,plasmid,CP028929.1,168551.0,False,215.0,IS630 family transposase ISEc33
+GCA_003069525.1,SHV-11,SHV,plasmid,CP028931.1,12576.0,False,137.0,IS6 family transposase IS15DIV
+GCA_003069525.1,CTX-M-15,CTX-M,plasmid,CP028931.1,23519.0,False,256.0,IS1380-like element ISEc9 family transposase
+GCA_003069525.1,OXA-9,OXA,plasmid,CP028931.1,29939.0,False,,
+GCA_003069525.1,TEM-1,TEM,plasmid,CP028931.1,31463.0,False,,
+GCA_002180255.1,class A beta-lactamase,,chromosome,CP021696.1,1002845.0,False,,
+GCA_002180255.1,TEM-1,TEM,plasmid,CP021698.1,30823.0,False,183.0,transposase
+GCA_002180255.1,CTX-M-15,CTX-M,plasmid,CP021698.1,34505.0,False,256.0,IS1380 family transposase
+GCA_002180255.1,NDM-1,NDM,plasmid,CP021699.1,33818.0,False,417.0,IS5/IS1182 family transposase
+GCA_002180255.1,OXA-1,OXA,plasmid,CP021699.1,185974.0,False,,
+GCA_002180255.1,SHV-2A,SHV,plasmid,CP021699.1,307875.0,False,137.0,IS6 family transposase
+GCA_002180255.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_002180255.1,,porin,,,,True,,ompK36 id=None no full-length porin protein in the annotation
+GCA_003571585.1,SHV-11,SHV,chromosome,CP032175.1,4680799.0,False,,
+GCA_003571585.1,OXA-48,OXA,plasmid,CP032174.1,15975.0,False,219.0,IS1 family transposase
+GCA_002180135.1,BlaEC family class C beta-lactamase,ampC_chromosomal,chromosome,CP021683.1,3952092.0,False,,
+GCA_002180135.1,CTX-M-15,CTX-M,plasmid,CP021681.1,91875.0,False,256.0,IS1380 family transposase
+GCA_002180135.1,TEM-1,TEM,plasmid,CP021681.1,95572.0,False,183.0,transposase
+GCA_002180135.1,NDM-7,NDM,plasmid,CP021682.1,30416.0,False,199.0,IS5/IS1182 family transposase
+GCA_002180135.1,TEM-1,TEM,plasmid,CP021684.1,24797.0,False,183.0,transposase
+GCA_002180135.1,,porin,,,,True,,ompF id=None no full-length porin protein in the annotation
+GCA_002180135.1,,porin,,,,True,,ompC id=None no full-length porin protein in the annotation
+GCA_004564175.1,BlaEC family class C beta-lactamase,ampC_chromosomal,chromosome,CP020495.1,4574760.0,False,,
+GCA_004564175.1,TEM-1,TEM,plasmid,CP020496.1,67041.0,False,83.0,IS6 family transposase IS15DI
+GCA_004564175.1,CTX-M-15,CTX-M,plasmid,CP020496.1,74342.0,False,382.0,IS6 family transposase IS15DIV
+GCA_004564175.1,OXA-1,OXA,plasmid,CP020496.1,79254.0,False,,
+GCA_004564175.1,,porin,,,,True,,ompF id=None no full-length porin protein in the annotation
+GCA_004564175.1,,porin,,,,True,,ompC id=None no full-length porin protein in the annotation
+GCA_003031735.1,BlaEC family class C beta-lactamase,ampC_chromosomal,chromosome,CP020509.1,4519106.0,False,,
+GCA_003031735.1,TEM-1,TEM,plasmid,CP020510.1,12711.0,False,,
+GCA_003031735.1,TEM-1,TEM,plasmid,CP020510.1,20936.0,False,,
+GCA_003031735.1,NDM-5,NDM,plasmid,CP020512.1,923.0,False,166.0,IS66 family insertion sequence hypothetical protein
+GCA_003031735.1,,porin,,,,True,,ompF id=None no full-length porin protein in the annotation
+GCA_003031735.1,,porin,,,,True,,ompC id=None no full-length porin protein in the annotation
+GCA_001704235.1,class A beta-lactamase,,chromosome,CP016811.1,1529102.0,False,256.0,transposase
+GCA_001704235.1,class A beta-lactamase,,chromosome,CP016811.1,1627035.0,False,,
+GCA_001704235.1,class A beta-lactamase,,chromosome,CP016811.1,1786162.0,False,256.0,transposase
+GCA_001704235.1,class D beta-lactamase,,chromosome,CP016811.1,4874562.0,False,,
+GCA_001704235.1,class A beta-lactamase,,chromosome,CP016811.1,5171112.0,False,256.0,transposase
+GCA_001704235.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_001704235.1,,porin,,,,False,,ompK36 id=0.989 full length
+GCA_001709275.1,class D beta-lactamase,,chromosome,CP016923.1,4382587.0,False,,
+GCA_001709275.1,class A beta-lactamase,,chromosome,CP016923.1,4847645.0,False,,
+GCA_001709275.1,NDM-1,NDM,plasmid,CP016921.1,52538.0,False,,
+GCA_001709275.1,class D beta-lactamase,,plasmid,CP016921.1,206766.0,False,,
+GCA_001709275.1,class D beta-lactamase,,plasmid,CP016920.1,2677.0,False,,
+GCA_001709275.1,class A beta-lactamase,,plasmid,CP016919.1,43315.0,False,137.0,transposase
+GCA_001709275.1,class A beta-lactamase,,plasmid,CP016919.1,54258.0,False,256.0,transposase
+GCA_001709275.1,class D beta-lactamase,,plasmid,CP016919.1,60678.0,False,,
+GCA_001709275.1,class A beta-lactamase,,plasmid,CP016919.1,62202.0,False,,
+GCA_001709275.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_001709275.1,,porin,,,,False,,ompK36 id=0.932 full length
+GCA_001709295.1,class A beta-lactamase,,chromosome,CP016926.1,175817.0,False,,
+GCA_001709295.1,class A beta-lactamase,,plasmid,CP016925.1,21214.0,False,,
+GCA_001709295.1,class A beta-lactamase,,plasmid,CP016925.1,24896.0,False,256.0,transposase
+GCA_001709295.1,class A beta-lactamase,,plasmid,CP016927.1,31235.0,False,250.0,transposase
+GCA_001709295.1,class D beta-lactamase,,plasmid,CP016927.1,52739.0,False,219.0,transposase
+GCA_001709295.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_001709295.1,,porin,,,,False,,ompK36 id=0.934 full length
+GCA_003031815.1,BlaEC family class C beta-lactamase,ampC_chromosomal,chromosome,CP020520.1,4398354.0,False,,
+GCA_003031815.1,NDM-1,NDM,plasmid,CP020524.1,52356.0,False,101.0,IS30 family transposase
+GCA_003031815.1,CMY-6,CMY,plasmid,CP020524.1,145171.0,False,324.0,IS1380 family transposase ISEc9
+GCA_003031815.1,OXA-1,OXA,plasmid,CP020523.1,3427.0,False,,
+GCA_003031815.1,TEM-1,TEM,plasmid,CP020523.1,97799.0,False,,
+GCA_003031815.1,CTX-M-15,CTX-M,plasmid,CP020523.1,101481.0,False,256.0,IS1380 family transposase ISEc9
+GCA_003031815.1,,porin,,,,True,,ompF id=None no full-length porin protein in the annotation
+GCA_003031815.1,,porin,,,,True,,ompC id=None no full-length porin protein in the annotation
+GCA_003031775.1,CMY-2,CMY,chromosome,CP020514.1,3033487.0,False,324.0,IS1380 family transposase
+GCA_003031775.1,BlaEC family class C beta-lactamase,ampC_chromosomal,chromosome,CP020514.1,4418611.0,False,,
+GCA_003031775.1,NDM-5,NDM,plasmid,CP020515.1,137370.0,False,101.0,IS30 family transposase
+GCA_003031775.1,TEM-1,TEM,plasmid,CP020515.1,141606.0,False,424.0,IS6 family transposase IS15DIV
+GCA_003031775.1,CTX-M-15,CTX-M,plasmid,CP020515.1,146295.0,False,256.0,IS1380 family transposase
+GCA_003031775.1,OXA-1,OXA,plasmid,CP020515.1,149115.0,False,,
+GCA_003031775.1,,porin,,,,True,,ompF id=None no full-length porin protein in the annotation
+GCA_003031775.1,,porin,,,,True,,ompC id=None no full-length porin protein in the annotation
+GCA_003031795.1,BlaEC family class C beta-lactamase,ampC_chromosomal,chromosome,CP020516.1,4574757.0,False,,
+GCA_003031795.1,TEM-1,TEM,plasmid,CP020519.1,48455.0,False,83.0,IS6 family transposase IS15DI
+GCA_003031795.1,CTX-M-15,CTX-M,plasmid,CP020519.1,55756.0,False,382.0,IS6 family transposase IS15DIV
+GCA_003031795.1,OXA-1,OXA,plasmid,CP020519.1,60668.0,False,,
+GCA_003031795.1,NDM-5,NDM,plasmid,CP020517.1,26273.0,False,101.0,IS30 family transposase
+GCA_003031795.1,,porin,,,,True,,ompF id=None no full-length porin protein in the annotation
+GCA_003031795.1,,porin,,,,True,,ompC id=None no full-length porin protein in the annotation
+GCA_003186535.1,class A beta-lactamase,,chromosome,CP021165.1,2645369.0,False,,
+GCA_003186535.1,CTX-M-15,CTX-M,plasmid,CP021166.1,1932.0,False,256.0,IS1380 family transposase
+GCA_003186535.1,OXA-1,OXA,plasmid,CP021166.1,15145.0,False,,
+GCA_003186535.1,CTX-M-15,CTX-M,plasmid,CP021166.1,28116.0,False,256.0,IS1380 family transposase
+GCA_003186535.1,TEM-1,TEM,plasmid,CP021166.1,31813.0,False,183.0,transposase
+GCA_003186535.1,OXA-1,OXA,plasmid,CP021166.1,38797.0,False,,
+GCA_003186535.1,OXA-1,OXA,plasmid,CP021166.1,168454.0,False,,
+GCA_003186535.1,TEM-1,TEM,plasmid,CP021166.1,175408.0,False,,
+GCA_003186535.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_003186535.1,,porin,,,,True,,ompK36 id=None no full-length porin protein in the annotation
+GCA_002157245.1,ampC,ampC_chromosomal,chromosome,CP021179.1,4991690.0,False,,
+GCA_002157245.1,CTX-M-97,CTX-M,plasmid,CP021180.1,125693.0,False,,
+GCA_002157245.1,,porin,,,,False,,ompF id=0.989 full length
+GCA_002157245.1,,porin,,,,False,,ompC id=0.965 full length
+GCA_002142695.1,BlaEC family class C beta-lactamase,ampC_chromosomal,chromosome,CP021175.1,981149.0,False,,
+GCA_002142695.1,CTX-M-65,CTX-M,plasmid,CP021177.1,69515.0,False,,
+GCA_002142695.1,NDM-9,NDM,plasmid,CP021177.1,83896.0,False,295.0,IS6 family transposase
+GCA_002142695.1,,porin,,,,True,,ompF id=None no full-length porin protein in the annotation
+GCA_002142695.1,,porin,,,,True,,ompC id=None no full-length porin protein in the annotation
+GCA_002211905.1,CTX-M-15,CTX-M,chromosome,CP022127.1,4575545.0,False,256.0,IS1380 family transposase ISEc9
+GCA_002211905.1,SHV-28,SHV,chromosome,CP022127.1,5308581.0,False,,
+GCA_002211905.1,NDM-1,NDM,plasmid,CP022126.1,800.0,False,239.0,IS1 family transposase
+GCA_002211905.1,CMY-6,CMY,plasmid,CP022126.1,53003.0,False,324.0,IS1380 family transposase ISEc9
+GCA_002211905.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_002211905.1,,porin,,,,True,,ompK36 id=None no full-length porin protein in the annotation
+GCA_002968495.1,metallo-beta-lactamase superfamily protein,,chromosome,CP027160.1,475598.0,False,,
+GCA_002968495.1,metallo-beta-lactamase superfamily protein,,chromosome,CP027160.1,945175.0,False,,
+GCA_002968495.1,metallo-beta-lactamase superfamily protein,,chromosome,CP027160.1,1357517.0,False,,
+GCA_002968495.1,SHV-1,SHV,chromosome,CP027160.1,1548140.0,False,,
+GCA_002968495.1,metallo-beta-lactamase superfamily protein,,chromosome,CP027160.1,1800543.0,False,,
+GCA_002968495.1,metallo-beta-lactamase superfamily protein,,chromosome,CP027160.1,1967809.0,False,,
+GCA_002968495.1,beta-lactamase family protein,,chromosome,CP027160.1,2660006.0,False,,
+GCA_002968495.1,metallo-beta-lactamase superfamily protein,,chromosome,CP027160.1,4162765.0,False,,
+GCA_002968495.1,metallo-beta-lactamase superfamily protein,,chromosome,CP027160.1,4616303.0,False,,
+GCA_002968495.1,beta-lactamase superfamily domain protein,,chromosome,CP027160.1,4752971.0,False,,
+GCA_002968495.1,blaT-6,,plasmid,CP027158.1,27270.0,False,,
+GCA_002968495.1,smeA,,plasmid,CP027158.1,39316.0,False,,
+GCA_002968495.1,SHV-2,SHV,plasmid,CP027164.1,55.0,False,,
+GCA_002968495.1,,porin,,,,False,,ompK35 id=0.988 full length
+GCA_002968495.1,,porin,,,,False,,ompK36 id=0.946 full length
+GCA_003288375.1,metallo-beta-lactamase superfamily protein,,chromosome,CP030341.1,374923.0,False,,
+GCA_003288375.1,beta-lactamase family protein,,chromosome,CP030341.1,1953731.0,False,,
+GCA_003288375.1,metallo-beta-lactamase superfamily protein,,chromosome,CP030341.1,2651021.0,False,,
+GCA_003288375.1,metallo-beta-lactamase superfamily protein,,chromosome,CP030341.1,2818273.0,False,,
+GCA_003288375.1,SHV-1,SHV,chromosome,CP030341.1,3083449.0,False,,
+GCA_003288375.1,metallo-beta-lactamase superfamily protein,,chromosome,CP030341.1,3274066.0,False,,
+GCA_003288375.1,metallo-beta-lactamase superfamily protein,,chromosome,CP030341.1,3728412.0,False,,
+GCA_003288375.1,beta-lactamase superfamily domain protein,,chromosome,CP030341.1,4197536.0,False,,
+GCA_003288375.1,beta-lactamase superfamily domain protein,,chromosome,CP030341.1,5163754.0,False,,
+GCA_003288375.1,metallo-beta-lactamase superfamily protein,,chromosome,CP030341.1,5300728.0,False,,
+GCA_003288375.1,blaT-6,,plasmid,CP030342.1,58359.0,False,,
+GCA_003288375.1,smeA,,plasmid,CP030342.1,70405.0,False,,
+GCA_003288375.1,,porin,,,,False,,ompK35 id=0.947 full length
+GCA_003288375.1,,porin,,,,False,,ompK36 id=0.946 full length
+GCA_002968475.1,metallo-beta-lactamase superfamily protein,,chromosome,CP027146.1,397505.0,False,,
+GCA_002968475.1,metallo-beta-lactamase superfamily protein,,chromosome,CP027146.1,829128.0,False,,
+GCA_002968475.1,beta-lactamase superfamily domain protein,,chromosome,CP027146.1,1752064.0,False,,
+GCA_002968475.1,metallo-beta-lactamase superfamily protein,,chromosome,CP027146.1,1889026.0,False,,
+GCA_002968475.1,metallo-beta-lactamase superfamily protein,,chromosome,CP027146.1,2342555.0,False,,
+GCA_002968475.1,beta-lactamase family protein,,chromosome,CP027146.1,3846662.0,False,,
+GCA_002968475.1,metallo-beta-lactamase superfamily protein,,chromosome,CP027146.1,3925386.0,False,,
+GCA_002968475.1,metallo-beta-lactamase superfamily protein,,chromosome,CP027146.1,3928269.0,False,,
+GCA_002968475.1,metallo-beta-lactamase superfamily protein,,chromosome,CP027146.1,4531960.0,False,,
+GCA_002968475.1,metallo-beta-lactamase superfamily protein,,chromosome,CP027146.1,4700405.0,False,,
+GCA_002968475.1,SHV-1,SHV,chromosome,CP027146.1,4963273.0,False,,
+GCA_002968475.1,metallo-beta-lactamase superfamily protein,,chromosome,CP027146.1,5153890.0,False,,
+GCA_002968475.1,smeA,,plasmid,CP027150.1,58766.0,False,,
+GCA_002968475.1,,porin,,,,False,,ompK35 id=0.947 full length
+GCA_002968475.1,,porin,,,,False,,ompK36 id=0.946 full length
+GCA_002968715.1,metallo-beta-lactamase superfamily protein,,chromosome,CP027140.1,376939.0,False,,
+GCA_002968715.1,beta-lactamase superfamily domain protein,,chromosome,CP027140.1,1547299.0,False,,
+GCA_002968715.1,ampC,ampC_chromosomal,chromosome,CP027140.1,1586245.0,False,,
+GCA_002968715.1,metallo-beta-lactamase superfamily protein,,chromosome,CP027140.1,1658185.0,False,,
+GCA_002968715.1,putative beta-lactamase domain-containing protein,,chromosome,CP027140.1,1659241.0,False,,
+GCA_002968715.1,beta-lactamase family protein,,chromosome,CP027140.1,3431795.0,False,,
+GCA_002968715.1,beta-lactamase TEM,,plasmid,CP027138.1,18225.0,False,183.0,transposase family protein
+GCA_002968715.1,beta-lactamase TEM,,plasmid,CP027138.1,61957.0,False,183.0,transposase family protein
+GCA_002968715.1,OXA-1,OXA,plasmid,CP027135.1,105261.0,False,,
+GCA_002968715.1,CTX-M-1,CTX-M,plasmid,CP027135.1,113548.0,False,256.0,transposase DDE domain group 1 family protein
+GCA_002968715.1,beta-lactamase TEM,,plasmid,CP027135.1,117244.0,False,,
+GCA_002968735.1,metallo-beta-lactamase superfamily protein,,chromosome,CP027134.1,342896.0,False,,
+GCA_002968735.1,ampC,ampC_chromosomal,chromosome,CP027134.1,491324.0,False,,
+GCA_002968735.1,beta-lactamase superfamily domain protein,,chromosome,CP027134.1,531551.0,False,,
+GCA_002968735.1,CTX-M-1,CTX-M,chromosome,CP027134.1,1141111.0,False,256.0,transposase DDE domain group 1 family protein
+GCA_002968735.1,metallo-beta-lactamase superfamily protein,,chromosome,CP027134.1,1824479.0,False,,
+GCA_002968735.1,metallo-beta-lactamase superfamily protein,,chromosome,CP027134.1,2468085.0,False,,
+GCA_002968735.1,beta-lactamase family protein,,chromosome,CP027134.1,3627198.0,False,,
+GCA_002968735.1,CTX-M-1,CTX-M,plasmid,CP027130.1,49376.0,False,256.0,transposase DDE domain group 1 family protein
+GCA_002968735.1,OXA-1,OXA,plasmid,CP027130.1,57708.0,False,,
+GCA_002999075.1,metallo-beta-lactamase superfamily protein,,chromosome,CP027126.1,1207595.0,False,,
+GCA_002999075.1,beta-lactamase TEM,,chromosome,CP027126.1,2452802.0,False,,
+GCA_002999075.1,beta-lactamase superfamily domain protein,,chromosome,CP027126.1,2516410.0,False,,
+GCA_002999075.1,beta-lactamase,,chromosome,CP027126.1,2556536.0,False,,
+GCA_002999075.1,metallo-beta-lactamase superfamily protein,,chromosome,CP027126.1,2632319.0,False,,
+GCA_002999075.1,beta-lactamase TEM,,chromosome,CP027126.1,4001527.0,False,,
+GCA_002999075.1,beta-lactamase family protein,,chromosome,CP027126.1,4473399.0,False,,
+GCA_002999075.1,beta-lactamase,,plasmid,CP027127.1,33158.0,False,,
+GCA_003074015.1,metallo-beta-lactamase superfamily protein,,chromosome,CP029137.1,424446.0,False,,
+GCA_003074015.1,beta-lactamase superfamily domain protein,,chromosome,CP029137.1,556791.0,False,,
+GCA_003074015.1,metallo-beta-lactamase superfamily protein,,chromosome,CP029137.1,1653150.0,False,,
+GCA_003074015.1,metallo-beta-lactamase superfamily protein,,chromosome,CP029137.1,2093765.0,False,,
+GCA_003074015.1,metallo-beta-lactamase superfamily protein,,chromosome,CP029137.1,2636655.0,False,,
+GCA_003074015.1,SHV-1,SHV,chromosome,CP029137.1,2827210.0,False,,
+GCA_003074015.1,metallo-beta-lactamase superfamily protein,,chromosome,CP029137.1,3089152.0,False,,
+GCA_003074015.1,metallo-beta-lactamase superfamily protein,,chromosome,CP029137.1,3259545.0,False,,
+GCA_003074015.1,beta-lactamase family protein,,chromosome,CP029137.1,3926962.0,False,,
+GCA_003074015.1,CTX-M-1,CTX-M,chromosome,CP029137.1,4938697.0,False,153.0,putative transposase domain protein
+GCA_003074015.1,OXA-1,OXA,chromosome,CP029137.1,4944597.0,False,,
+GCA_003074015.1,metallo-beta-lactamase superfamily protein,,chromosome,CP029137.1,5314106.0,False,,
+GCA_003074015.1,blaT-6,,plasmid,CP029135.1,34628.0,False,,
+GCA_003074015.1,SHV-2,SHV,plasmid,CP029138.1,14467.0,False,166.0,transposase DDE domain protein
+GCA_003074015.1,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_003074015.1,,porin,,,,False,,ompK36 id=0.946 full length
+GCA_003073955.1,beta-lactamase family protein,,chromosome,CP029122.1,1642828.0,False,,
+GCA_003073955.1,metallo-beta-lactamase superfamily protein,,chromosome,CP029122.1,3193699.0,False,,
+GCA_003073955.1,beta-lactamase superfamily domain protein,,chromosome,CP029122.1,4399523.0,False,,
+GCA_003073955.1,ampC,ampC_chromosomal,chromosome,CP029122.1,4440325.0,False,,
+GCA_003073955.1,metallo-beta-lactamase superfamily protein,,chromosome,CP029122.1,4512188.0,False,,
+GCA_003073955.1,beta-lactamase enzyme family protein,,plasmid,CP029123.1,39039.0,False,160.0,putative transposase
+GCA_003073835.1,metallo-beta-lactamase superfamily protein,,chromosome,CP029115.1,474329.0,False,,
+GCA_003073835.1,beta-lactamase,,chromosome,CP029115.1,547435.0,False,,
+GCA_003073835.1,metallo-beta-lactamase superfamily protein,,chromosome,CP029115.1,1867551.0,False,,
+GCA_003073835.1,beta-lactamase family protein,,chromosome,CP029115.1,3422842.0,False,,
+GCA_003073835.1,beta-lactamase,,plasmid,CP029116.1,14546.0,False,453.0,putative transposase
+GCA_003073835.1,blaT-6,,plasmid,CP029118.1,89379.0,False,,
+GCA_003073835.1,SHV-2,SHV,plasmid,CP029118.1,101144.0,False,137.0,transposase IS66 family protein
+GCA_003073835.1,NDM-1,NDM,plasmid,CP029118.1,109647.0,False,381.0,putative transposase
+GCA_003073875.1,metallo-beta-lactamase superfamily protein,,chromosome,CP029111.1,1204694.0,False,,
+GCA_003073875.1,beta-lactamase TEM,,chromosome,CP029111.1,2449899.0,False,,
+GCA_003073875.1,beta-lactamase superfamily domain protein,,chromosome,CP029111.1,2513507.0,False,,
+GCA_003073875.1,beta-lactamase,,chromosome,CP029111.1,2553633.0,False,,
+GCA_003073875.1,metallo-beta-lactamase superfamily protein,,chromosome,CP029111.1,2629416.0,False,,
+GCA_003073875.1,beta-lactamase TEM,,chromosome,CP029111.1,3997282.0,False,,
+GCA_003073875.1,beta-lactamase family protein,,chromosome,CP029111.1,4468376.0,False,,
+GCA_003073875.1,beta-lactamase,,plasmid,CP029110.1,64447.0,False,,
+GCA_003073815.1,beta-lactamase superfamily domain protein,,chromosome,CP029108.1,1041480.0,False,,
+GCA_003073815.1,ampC,ampC_chromosomal,chromosome,CP029108.1,1082282.0,False,,
+GCA_003073815.1,metallo-beta-lactamase superfamily protein,,chromosome,CP029108.1,1154145.0,False,,
+GCA_003073815.1,beta-lactamase family protein,,chromosome,CP029108.1,2967510.0,False,,
+GCA_003073815.1,metallo-beta-lactamase superfamily protein,,chromosome,CP029108.1,4496031.0,False,,
+GCA_003073815.1,OXA-1,OXA,plasmid,CP029107.1,29151.0,False,,
+GCA_003073815.1,CTX-M-1,CTX-M,plasmid,CP029107.1,34018.0,False,256.0,transposase DDE domain group 1 family protein
+GCA_003073675.1,metallo-beta-lactamase superfamily protein,,chromosome,CP029099.1,83224.0,False,,
+GCA_003073675.1,beta-lactamase family protein,,chromosome,CP029099.1,1663960.0,False,,
+GCA_003073675.1,metallo-beta-lactamase superfamily protein,,chromosome,CP029099.1,2361286.0,False,,
+GCA_003073675.1,metallo-beta-lactamase superfamily protein,,chromosome,CP029099.1,2528538.0,False,,
+GCA_003073675.1,SHV-1,SHV,chromosome,CP029099.1,2787729.0,False,,
+GCA_003073675.1,metallo-beta-lactamase superfamily protein,,chromosome,CP029099.1,2977312.0,False,,
+GCA_003073675.1,metallo-beta-lactamase superfamily protein,,chromosome,CP029099.1,3495200.0,False,,
+GCA_003073675.1,metallo-beta-lactamase superfamily protein,,chromosome,CP029099.1,3964323.0,False,,
+GCA_003073675.1,beta-lactamase superfamily domain protein,,chromosome,CP029099.1,4931740.0,False,,
+GCA_003073675.1,metallo-beta-lactamase superfamily protein,,chromosome,CP029099.1,5068702.0,False,,
+GCA_003073675.1,SHV-1,SHV,plasmid,CP029100.1,14442.0,False,137.0,transposase IS66 family protein
+GCA_003073675.1,beta-lactamase TEM,,plasmid,CP029102.1,51678.0,False,,
+GCA_003073675.1,OXA-18,OXA,plasmid,CP029102.1,53727.0,False,205.0,transposase IS66 family protein
+GCA_003073675.1,carbapenem-hydrolyzing beta-lactamase Sme-1,,plasmid,CP029102.1,63723.0,False,,
+GCA_003073675.1,carbapenem-hydrolyzing beta-lactamase Sme-1,,plasmid,CP029102.1,96381.0,False,,
+GCA_003073675.1,OXA-18,OXA,plasmid,CP029102.1,106908.0,False,205.0,transposase IS66 family protein
+GCA_003073675.1,beta-lactamase TEM,,plasmid,CP029102.1,108447.0,False,,
+GCA_003073675.1,,porin,,,,False,,ompK35 id=0.988 full length
+GCA_003073675.1,,porin,,,,False,,ompK36 id=0.94 full length
+GCA_003288455.1,metallo-beta-lactamase superfamily protein,,chromosome,CP030337.1,713747.0,False,,
+GCA_003288455.1,metallo-beta-lactamase superfamily protein,,chromosome,CP030337.1,1007500.0,False,,
+GCA_003288455.1,metallo-beta-lactamase superfamily protein,,chromosome,CP030337.1,2623497.0,False,,
+GCA_003288455.1,metallo-beta-lactamase superfamily protein,,chromosome,CP030337.1,4306500.0,False,,
+GCA_003288455.1,ampC,ampC_chromosomal,chromosome,CP030337.1,4392632.0,False,,
+GCA_003288455.1,beta-lactamase superfamily domain protein,,chromosome,CP030337.1,4433023.0,False,,
+GCA_003288455.1,smeA,,plasmid,CP030335.1,61484.0,False,,
+GCA_003288455.1,blaT-6,,plasmid,CP030335.1,74416.0,False,,
+GCA_003288455.1,,porin,,,,False,,ompF id=0.989 full length
+GCA_003288455.1,,porin,,,,False,,ompC id=0.965 full length
+GCA_003288415.1,beta-lactamase TEM,,chromosome,CP030331.1,910950.0,False,,
+GCA_003288415.1,beta-lactamase family protein,,chromosome,CP030331.1,1344726.0,False,,
+GCA_003288415.1,metallo-beta-lactamase superfamily protein,,chromosome,CP030331.1,2929364.0,False,,
+GCA_003288415.1,beta-lactamase superfamily domain protein,,chromosome,CP030331.1,4260261.0,False,,
+GCA_003288415.1,ampC,ampC_chromosomal,chromosome,CP030331.1,4300386.0,False,,
+GCA_003288415.1,metallo-beta-lactamase superfamily protein,,chromosome,CP030331.1,4373498.0,False,,
+GCA_003288415.1,NDM-1,NDM,plasmid,CP030329.1,12488.0,False,101.0,putative transposase for insertion sequence element IS1086 domain protein
+GCA_003288415.1,beta-lactamase TEM,,plasmid,CP030329.1,19708.0,False,,
+GCA_003194285.1,SHV-11,SHV,chromosome,CP023249.1,1452127.0,False,,
+GCA_003194285.1,CTX-M-15,CTX-M,plasmid,CP023250.1,3635.0,False,256.0,IS1380 family transposase ISEc9
+GCA_003194285.1,TEM-1,TEM,plasmid,CP023250.1,7332.0,False,,
+GCA_003194285.1,OXA-1,OXA,plasmid,CP023250.1,63050.0,False,,
+GCA_003194285.1,OXA-48,OXA,plasmid,CP023251.1,44168.0,False,133.0,IS4 family transposase
+GCA_003194285.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_003194285.1,,porin,,,,True,,ompK36 id=None no full-length porin protein in the annotation
+GCA_008386375.1,OXA-12,OXA,chromosome,CP043742.1,3476972.0,False,,
+GCA_008386375.1,blaEC,ampC_chromosomal,chromosome,CP043742.1,4129696.0,False,,
+GCA_008386375.1,PSE family carbenicillin-hydrolyzing class A beta-lactamase CARB-2,,plasmid,CP043743.1,119949.0,False,,
+GCA_004281435.2,OXA-12,OXA,chromosome,CP043739.1,3482145.0,False,,
+GCA_004281435.2,blaEC,ampC_chromosomal,chromosome,CP043739.1,4135743.0,False,,
+GCA_004281435.2,class A beta-lactamase HER-3,,plasmid,CP043740.1,25644.0,False,130.0,IS6-like element IS26 family transposase
+GCA_004281435.2,PSE family carbenicillin-hydrolyzing class A beta-lactamase CARB-2,,plasmid,CP043741.1,8568.0,False,,
+GCA_003769125.2,OXA-12,OXA,chromosome,CP043736.1,3741399.0,False,,
+GCA_003769125.2,blaEC,ampC_chromosomal,chromosome,CP043736.1,4473289.0,False,,
+GCA_003769125.2,TEM-1,TEM,plasmid,CP043737.1,45980.0,False,,
+GCA_003769125.2,TEM-1,TEM,plasmid,CP043738.1,61586.0,False,158.0,IS6-like element IS26 family transposase
+GCA_008386435.1,blaEC,ampC_chromosomal,chromosome,CP043733.1,4166482.0,False,,
+GCA_008386435.1,TEM-1,TEM,plasmid,CP043734.1,72652.0,False,,
+GCA_004924315.1,SHV-11,SHV,chromosome,CP037742.1,2783311.0,False,,
+GCA_004924315.1,TEM-1,TEM,plasmid,CP037744.1,24989.0,False,,
+GCA_004924315.1,blaOXA,OXA,plasmid,CP037744.1,26549.0,True,220.0,IS6-like element IS26 family transposase
+GCA_004924315.1,KPC-2,KPC,plasmid,CP037744.1,37035.0,False,,
+GCA_004924315.1,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_004924315.1,,porin,,,,True,,ompK36 id=None no full-length porin protein in the annotation
+GCA_007012305.1,blaEC,ampC_chromosomal,chromosome,CP041392.1,4329327.0,False,,
+GCA_007012305.1,OXA-1,OXA,plasmid,CP041393.1,60214.0,False,,
+GCA_007012305.1,CTX-M-15,CTX-M,plasmid,CP041393.1,62989.0,False,256.0,IS1380 family transposase
+GCA_007012305.1,NDM-5,NDM,plasmid,CP041393.1,76035.0,False,101.0,IS30 family transposase
+GCA_007012305.1,TEM-1,TEM,plasmid,CP041394.1,72194.0,False,463.0,IS6-like element IS26 family transposase
+GCA_011682835.2,SHV-187,SHV,chromosome,CP059379.1,2691246.0,False,,
+GCA_011682835.2,OXA-1,OXA,plasmid,CP059380.1,111234.0,False,,
+GCA_011682835.2,CTX-M-15,CTX-M,plasmid,CP059380.1,116298.0,False,256.0,IS1380-like element ISEc9 family transposase
+GCA_011682835.2,TEM-1,TEM,plasmid,CP059380.1,119995.0,False,,
+GCA_011682835.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_011682835.2,,porin,,,,False,,ompK36 id=0.923 full length
+GCA_014826045.1,SHV-11,SHV,chromosome,CP060049.1,2798178.0,False,,
+GCA_014826045.1,CTX-M-15,CTX-M,chromosome,CP060049.1,4998379.0,False,256.0,IS1380-like element ISEc9 family transposase
+GCA_014826045.1,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_014826045.1,,porin,,,,False,,ompK36 id=0.946 full length
+GCA_030908785.1,ampC,ampC_chromosomal,chromosome,CP133141.1,2408130.0,False,,
+GCA_030908785.1,blaTEM,TEM,plasmid,CP133142.1,31027.0,False,,
+GCA_030908785.1,TEM-1,TEM,plasmid,CP133143.1,97882.0,False,463.0,IS6-like element IS26 family transposase
+GCA_030908785.1,OXA-1,OXA,plasmid,CP133144.1,89212.0,False,,
+GCA_030908785.1,CTX-M-15,CTX-M,plasmid,CP133144.1,91987.0,False,256.0,transposase
+GCA_030908785.1,NDM-5,NDM,plasmid,CP133144.1,105033.0,False,101.0,IS30 family transposase
+GCA_012935215.1,OXA-12,OXA,chromosome,CP048290.1,3710499.0,False,,
+GCA_012935215.1,blaEC,ampC_chromosomal,chromosome,CP048290.1,4423937.0,False,,
+GCA_012935215.1,SHV-12,SHV,plasmid,CP048293.1,44926.0,False,137.0,IS6-like element IS26 family transposase
+GCA_012935215.1,TEM-1,TEM,plasmid,CP048293.1,208068.0,False,,
+GCA_012935215.1,class A beta-lactamase,,plasmid,CP048296.1,92892.0,True,66.0,IS6-like element IS26 family transposase
+GCA_012935215.1,CMY-2,CMY,plasmid,CP048295.1,21192.0,False,324.0,IS1380-like element ISEc9 family transposase
+GCA_019930505.2,SHV-11,SHV,chromosome,CM206620.1,2711453.0,False,,
+GCA_019930505.2,,porin,,,,False,,ompK35 id=0.992 full length
+GCA_019930505.2,,porin,,,,False,,ompK36 id=0.923 full length
+GCA_019930485.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019930485.2,,porin,,,,False,,ompK36 id=0.927 full length
+GCA_019930445.2,TEM-1,TEM,chromosome,CM206618.1,1466330.0,False,,
+GCA_019930445.2,CTX-M-3,CTX-M,chromosome,CM206618.1,1467972.0,False,335.0,IS1380-like element ISEcp1 family transposase
+GCA_019930445.2,SHV-11,SHV,chromosome,CM206618.1,2653707.0,False,,
+GCA_019930445.2,TEM-1,TEM,plasmid,JAGYFA020000002.1,38355.0,False,,
+GCA_019930445.2,CTX-M-3,CTX-M,plasmid,JAGYFA020000002.1,39997.0,False,335.0,IS1380-like element ISEcp1 family transposase
+GCA_019930445.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019930445.2,,porin,,,,False,,ompK36 id=0.946 full length
+GCA_019930465.2,CTX-M-14,CTX-M,chromosome,CM206617.1,1928197.0,False,250.0,IS1380-like element ISEcp1 family transposase
+GCA_019930465.2,SHV-142,SHV,chromosome,CM206617.1,2755995.0,False,,
+GCA_019930465.2,class A beta-lactamase LAP-2,,plasmid,JAGYEZ020000002.1,71147.0,False,,
+GCA_019930465.2,CTX-M-14,CTX-M,plasmid,JAGYEZ020000002.1,88687.0,False,250.0,IS1380-like element ISEcp1 family transposase
+GCA_019930425.2,SHV-11,SHV,chromosome,CM206616.1,2672218.0,False,,
+GCA_019930425.2,OXA-1,OXA,plasmid,JAGYEY020000002.1,88144.0,False,,
+GCA_019930425.2,CTX-M-15,CTX-M,plasmid,JAGYEY020000002.1,96431.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019930425.2,TEM-1,TEM,plasmid,JAGYEY020000002.1,100128.0,False,,
+GCA_019930405.2,SHV-27,SHV,chromosome,CM206615.1,2789123.0,False,,
+GCA_019930405.2,FOX-5,,plasmid,JAGYEX020000002.1,26723.0,False,83.0,IS30-like element ISAs2 family transposase
+GCA_019930405.2,FOX-5,,plasmid,JAGYEX020000002.1,31991.0,False,83.0,IS30-like element ISAs2 family transposase
+GCA_019930405.2,PSE family carbenicillin-hydrolyzing class A beta-lactamase CARB-2,,plasmid,JAGYEX020000002.1,164772.0,False,,
+GCA_019930405.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019930405.2,,porin,,,,False,,ompK36 id=0.923 full length
+GCA_019930385.2,CTX-M-15,CTX-M,chromosome,CM206614.1,675982.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019930385.2,OXA-1,OXA,chromosome,CM206614.1,681091.0,False,,
+GCA_019930385.2,SHV-1,SHV,chromosome,CM206614.1,2690734.0,False,,
+GCA_019930385.2,TEM-1,TEM,plasmid,JAGYEW020000002.1,220266.0,False,,
+GCA_019930385.2,CMY-4,CMY,plasmid,JAGYEW020000004.1,56079.0,False,324.0,IS1380-like element ISEcp1 family transposase
+GCA_019930385.2,OXA-1,OXA,plasmid,JAGYEW020000004.1,128309.0,False,,
+GCA_019930355.2,SHV-11,SHV,chromosome,CM206613.1,2631482.0,False,,
+GCA_019930355.2,OXA-1,OXA,plasmid,JAGYEV020000003.1,2438.0,False,,
+GCA_019930355.2,CTX-M-15,CTX-M,plasmid,JAGYEV020000003.1,29906.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019930355.2,TEM-1,TEM,plasmid,JAGYEV020000003.1,33603.0,False,,
+GCA_019930355.2,,porin,,,,False,,ompK35 id=0.994 full length
+GCA_019930355.2,,porin,,,,False,,ompK36 id=0.948 full length
+GCA_019930345.2,SHV-71,SHV,chromosome,CM206611.1,2727021.0,False,,
+GCA_019930345.2,CTX-M-15,CTX-M,plasmid,JAGYEU020000003.1,13153.0,False,364.0,IS6-like element IS26 family transposase
+GCA_019930345.2,OXA-1,OXA,plasmid,JAGYEU020000003.1,27725.0,False,,
+GCA_019930345.2,TEM-1,TEM,plasmid,JAGYEU020000003.1,42271.0,False,,
+GCA_019930325.2,SHV-11,SHV,chromosome,CM206612.1,2701534.0,False,,
+GCA_019930325.2,TEM-1,TEM,plasmid,JAGYET020000002.1,127218.0,False,,
+GCA_019930325.2,OXA-1,OXA,plasmid,JAGYET020000004.1,14475.0,False,,
+GCA_019930325.2,CTX-M-15,CTX-M,plasmid,JAGYET020000004.1,22762.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019930325.2,TEM-1,TEM,plasmid,JAGYET020000004.1,26459.0,False,,
+GCA_019930325.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019930325.2,,porin,,,,False,,ompK36 id=0.948 full length
+GCA_019930305.2,SHV-11,SHV,chromosome,CM206610.1,2690973.0,False,,
+GCA_019930305.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019930305.2,,porin,,,,False,,ompK36 id=0.937 full length
+GCA_019930285.2,CTX-M-14,CTX-M,chromosome,CM206609.1,1657432.0,False,250.0,IS1380-like element ISEcp1 family transposase
+GCA_019930285.2,SHV-11,SHV,chromosome,CM206609.1,2892129.0,False,,
+GCA_019930285.2,CTX-M-14,CTX-M,plasmid,JAGYER020000002.1,49809.0,False,250.0,IS1380-like element ISEcp1 family transposase
+GCA_019930285.2,class A beta-lactamase LAP-2,,plasmid,JAGYER020000002.1,67367.0,False,,
+GCA_019930285.2,TEM-1,TEM,plasmid,JAGYER020000002.1,138352.0,False,,
+GCA_019930285.2,OXA-48;OXA-48,OXA,plasmid,JAGYER020000003.1,10929.0,False,219.0,IS1-like element IS1B family transposase
+GCA_019930285.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019930285.2,,porin,,,,False,,ompK36 id=0.937 full length
+GCA_019930265.2,OXA-1,OXA,chromosome,CM206608.1,91966.0,False,,
+GCA_019930265.2,SHV-11,SHV,chromosome,CM206608.1,2721071.0,False,,
+GCA_019930265.2,OXA-1,OXA,plasmid,JAGYEQ020000002.1,24482.0,False,,
+GCA_019930265.2,CTX-M-15,CTX-M,plasmid,JAGYEQ020000002.1,32769.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019930265.2,TEM-1,TEM,plasmid,JAGYEQ020000002.1,36466.0,False,,
+GCA_019930265.2,OXA-48;OXA-48,OXA,plasmid,JAGYEQ020000003.1,10929.0,False,219.0,IS1-like element IS1B family transposase
+GCA_020407045.2,SHV-1,SHV,chromosome,CM206607.1,2806113.0,False,,
+GCA_020407045.2,CTX-M-15,CTX-M,chromosome,CM206607.1,3073960.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_020407045.2,OXA-48;OXA-48,OXA,plasmid,JAGYEP020000002.1,10323.0,False,219.0,IS1-like element IS1B family transposase
+GCA_020407045.2,CTX-M-15,CTX-M,plasmid,JAGYEP020000004.1,25139.0,False,373.0,IS1 family transposase
+GCA_020407045.2,OXA-1,OXA,plasmid,JAGYEP020000004.1,30248.0,False,,
+GCA_019930245.2,SHV-1,SHV,chromosome,CM206606.1,2669684.0,False,,
+GCA_019930245.2,class A beta-lactamase LAP-2,,plasmid,JAGYEO020000002.1,14322.0,False,,
+GCA_019930245.2,,porin,,,,False,,ompK35 id=0.994 full length
+GCA_019930245.2,,porin,,,,False,,ompK36 id=0.942 full length
+GCA_020407035.2,SHV-36,SHV,chromosome,CM206604.1,2709910.0,False,,
+GCA_020407035.2,TEM-1,TEM,plasmid,JAGYEN020000002.1,113352.0,False,,
+GCA_020407035.2,SHV-12,SHV,plasmid,JAGYEN020000002.1,251653.0,False,137.0,IS6-like element IS26 family transposase
+GCA_020407035.2,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_020407035.2,,porin,,,,False,,ompK36 id=0.946 full length
+GCA_019930225.2,SHV-168,SHV,chromosome,CM206586.1,2687722.0,False,,
+GCA_019930225.2,OXA-1,OXA,plasmid,JAGYEM020000002.1,57253.0,False,,
+GCA_019930225.2,CTX-M-15,CTX-M,plasmid,JAGYEM020000002.1,62317.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019930165.2,SHV-171,SHV,chromosome,CM206584.1,2723250.0,False,,
+GCA_019930165.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019930165.2,,porin,,,,False,,ompK36 id=0.937 full length
+GCA_019930185.2,SHV-11,SHV,chromosome,CM206583.1,2681956.0,False,,
+GCA_019930185.2,PSE family carbenicillin-hydrolyzing class A beta-lactamase CARB-2,,plasmid,JAGYEK020000004.1,32547.0,False,,
+GCA_019930185.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019930185.2,,porin,,,,False,,ompK36 id=0.946 full length
+GCA_019930175.2,SHV-11,SHV,chromosome,CM206582.1,2663494.0,False,,
+GCA_019930175.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019930175.2,,porin,,,,False,,ompK36 id=0.937 full length
+GCA_019930145.2,SHV-1,SHV,chromosome,CM206581.1,2645536.0,False,,
+GCA_019930145.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019930145.2,,porin,,,,False,,ompK36 id=0.937 full length
+GCA_019930125.2,SHV-1,SHV,chromosome,CM206580.1,2656879.0,False,,
+GCA_019930125.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019930125.2,,porin,,,,False,,ompK36 id=0.943 full length
+GCA_019930085.2,SHV-202,SHV,chromosome,CM206579.1,2624030.0,False,,
+GCA_019930085.2,TEM-1,TEM,plasmid,JAGYEG020000003.1,34365.0,False,,
+GCA_019930085.2,CTX-M-15,CTX-M,plasmid,JAGYEG020000003.1,38047.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019930085.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019930085.2,,porin,,,,False,,ompK36 id=0.946 full length
+GCA_019930055.2,SHV-1,SHV,chromosome,CM206577.1,2714624.0,False,,
+GCA_019930055.2,OXA-1,OXA,plasmid,JAGYEF020000002.1,135923.0,False,,
+GCA_019930055.2,CTX-M-15,CTX-M,plasmid,JAGYEF020000002.1,152354.0,False,388.0,IS5 family transposase
+GCA_019930055.2,TEM-1,TEM,plasmid,JAGYEF020000002.1,158183.0,False,,
+GCA_019930055.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019930055.2,,porin,,,,False,,ompK36 id=0.943 full length
+GCA_019928685.2,blaSHV,SHV,chromosome,CM206578.1,2659501.0,False,,
+GCA_019928685.2,SHV-1,SHV,plasmid,JAGYEE020000002.1,80925.0,False,,
+GCA_019928685.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019928685.2,,porin,,,,False,,ompK36 id=0.923 full length
+GCA_019928705.4,SHV-11,SHV,chromosome,CM206576.1,2725898.0,False,,
+GCA_019928705.4,CTX-M-15,CTX-M,plasmid,JAGYED040000002.1,12913.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019928705.4,TEM-1,TEM,plasmid,JAGYED040000002.1,16610.0,False,,
+GCA_019928705.4,OXA-1,OXA,plasmid,JAGYED040000003.1,25468.0,False,,
+GCA_019928705.4,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019928705.4,,porin,,,,False,,ompK36 id=0.946 full length
+GCA_019928665.2,SHV-76,SHV,chromosome,CM206574.1,2848312.0,False,,
+GCA_019928665.2,TEM-1,TEM,plasmid,JAGYEC020000002.1,24728.0,False,,
+GCA_019928665.2,CTX-M-15,CTX-M,plasmid,JAGYEC020000002.1,28410.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019928665.2,OXA-1,OXA,plasmid,JAGYEC020000002.1,36742.0,False,,
+GCA_019928665.2,CTX-M-15,CTX-M,plasmid,JAGYEC020000002.1,64210.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019928665.2,TEM-1,TEM,plasmid,JAGYEC020000002.1,67907.0,False,,
+GCA_019928665.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019928665.2,,porin,,,,False,,ompK36 id=0.937 full length
+GCA_019928625.2,SHV-27,SHV,chromosome,CP115837.1,2697505.0,False,,
+GCA_019928625.2,SHV-12,SHV,plasmid,CP115838.1,54919.0,False,137.0,IS6-like element IS26 family transposase
+GCA_019928635.2,SHV-187,SHV,chromosome,CM206575.1,2584541.0,False,,
+GCA_019928635.2,SHV-1,SHV,plasmid,JAGYEA020000002.1,92725.0,False,,
+GCA_019928635.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019928635.2,,porin,,,,False,,ompK36 id=0.923 full length
+GCA_019928595.2,SHV-1,SHV,chromosome,CM206573.1,2694042.0,False,,
+GCA_019928595.2,SHV-1,SHV,plasmid,JAGYDZ020000002.1,92461.0,False,,
+GCA_019928585.2,SHV-1,SHV,chromosome,CM206572.1,2609175.0,False,,
+GCA_019928585.2,SHV-1,SHV,plasmid,JAGYDY020000002.1,79049.0,False,,
+GCA_019928585.2,SHV-1,SHV,plasmid,JAGYDY020000002.1,90336.0,False,,
+GCA_019928565.2,blaSHV,SHV,chromosome,CM206571.1,2688402.0,False,,
+GCA_019928565.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019928565.2,,porin,,,,False,,ompK36 id=0.937 full length
+GCA_019928545.2,SHV-27,SHV,chromosome,CM206570.1,2688211.0,False,,
+GCA_019928545.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019928545.2,,porin,,,,False,,ompK36 id=0.937 full length
+GCA_019928505.2,SHV-1,SHV,chromosome,CM206569.1,2677128.0,False,,
+GCA_019928505.2,DHA-1,DHA,plasmid,JAGYDW020000002.1,171981.0,False,,
+GCA_019928505.2,TEM-1,TEM,plasmid,JAGYDW020000002.1,210136.0,False,,
+GCA_019928505.2,CTX-M-15,CTX-M,plasmid,JAGYDW020000002.1,213818.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019928505.2,,porin,,,,False,,ompK35 id=0.994 full length
+GCA_019928505.2,,porin,,,,False,,ompK36 id=0.924 full length
+GCA_019928525.2,SHV-1,SHV,chromosome,CM206567.1,2697331.0,False,,
+GCA_019928525.2,TEM-1,TEM,plasmid,JAGYDV020000002.1,56454.0,False,,
+GCA_019928525.2,OXA-1,OXA,plasmid,JAGYDV020000002.1,72323.0,False,,
+GCA_019928525.2,CTX-M-15,CTX-M,plasmid,JAGYDV020000002.1,95107.0,False,269.0,IS6-like element IS26 family transposase
+GCA_020407065.2,SHV-1,SHV,chromosome,CM206568.1,2620736.0,False,,
+GCA_020407065.2,GES-5,,plasmid,JAGYDU020000002.1,97544.0,False,,
+GCA_020407065.2,TEM-1,TEM,plasmid,JAGYDU020000002.1,104008.0,False,343.0,IS6-like element IS26 family transposase
+GCA_020407065.2,OXA-1,OXA,plasmid,JAGYDU020000003.1,24428.0,False,,
+GCA_020407065.2,SHV-12,SHV,plasmid,JAGYDU020000004.1,6373.0,False,137.0,IS6-like element IS26 family transposase
+GCA_019928465.2,SHV-28,SHV,chromosome,CM206566.1,2726701.0,False,,
+GCA_019928465.2,SHV-2,SHV,plasmid,JAGYDT020000002.1,21310.0,False,,
+GCA_019928465.2,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_019928465.2,,porin,,,,False,,ompK36 id=0.943 full length
+GCA_019928485.2,SHV-11,SHV,chromosome,CM206564.1,2775589.0,False,,
+GCA_019928445.2,SHV-36,SHV,chromosome,CM206565.1,2669901.0,False,,
+GCA_019928445.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019928445.2,,porin,,,,False,,ompK36 id=0.927 full length
+GCA_019928385.2,SHV-1,SHV,chromosome,CM206562.1,2707469.0,False,,
+GCA_019928385.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019928385.2,,porin,,,,False,,ompK36 id=0.937 full length
+GCA_019928395.2,CTX-M-15,CTX-M,chromosome,CM206563.1,1149638.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019928395.2,SHV-1,SHV,chromosome,CM206563.1,2664989.0,False,,
+GCA_019928395.2,NDM-1,NDM,plasmid,JAGYDP020000002.1,78370.0,False,101.0,IS30 family transposase
+GCA_019928395.2,TEM-1,TEM,plasmid,JAGYDP020000003.1,1897.0,False,,
+GCA_019928395.2,TEM-1,TEM,plasmid,JAGYDP020000004.1,2699.0,False,,
+GCA_019928405.2,OXA-48;OXA-181,OXA,chromosome,CM206561.1,1880278.0,False,336.0,IS1380-like element ISEcp1 family transposase
+GCA_019928405.2,OXA-48;OXA-181,OXA,chromosome,CM206561.1,2070357.0,False,336.0,IS1380-like element ISEcp1 family transposase
+GCA_019928405.2,SHV-11,SHV,chromosome,CM206561.1,2851529.0,False,,
+GCA_019928405.2,CTX-M-15,CTX-M,chromosome,CM206561.1,3522282.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019928405.2,OXA-48;OXA-181,OXA,plasmid,JAGYDO020000004.1,6108.0,False,336.0,IS1380-like element ISEcp1 family transposase
+GCA_019928405.2,TEM-1,TEM,plasmid,JAGYDO020000004.1,28167.0,False,,
+GCA_019928405.2,CTX-M-15,CTX-M,plasmid,JAGYDO020000004.1,31849.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019928405.2,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_019928405.2,,porin,,,,False,,ompK36 id=0.94 full length
+GCA_020407015.2,CTX-M-15,CTX-M,chromosome,CM206559.1,495379.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_020407015.2,OXA-1,OXA,chromosome,CM206559.1,2319242.0,False,,
+GCA_020407015.2,SHV-28,SHV,chromosome,CM206559.1,2789221.0,False,,
+GCA_020407015.2,OXA-1,OXA,plasmid,JAGYDN020000002.1,89456.0,False,,
+GCA_020407015.2,NDM-1,NDM,plasmid,JAGYDN020000002.1,143321.0,False,215.0,IS630-like element ISEc33 family transposase
+GCA_019928365.2,SHV-11,SHV,chromosome,CM206560.1,2853438.0,False,,
+GCA_019928365.2,OXA-1,OXA,plasmid,JAGYDM020000002.1,14346.0,False,,
+GCA_019928365.2,CTX-M-15,CTX-M,plasmid,JAGYDM020000002.1,41617.0,False,236.0,IS1-like element IS1B family transposase
+GCA_019928365.2,TEM-1,TEM,plasmid,JAGYDM020000002.1,46091.0,False,,
+GCA_019928365.2,OXA-48;OXA-232,OXA,plasmid,JAGYDM020000008.1,4410.0,False,,
+GCA_019928365.2,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_019928365.2,,porin,,,,False,,ompK36 id=0.94 full length
+GCA_019928345.2,SHV-1,SHV,chromosome,CM206558.1,2745875.0,False,,
+GCA_019928345.2,SHV-12,SHV,plasmid,JAGYDL020000003.1,48090.0,False,137.0,IS6-like element IS26 family transposase
+GCA_019928345.2,OXA-9,OXA,plasmid,JAGYDL020000003.1,74497.0,False,,
+GCA_019928345.2,TEM-1,TEM,plasmid,JAGYDL020000003.1,76021.0,False,,
+GCA_019928345.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019928345.2,,porin,,,,False,,ompK36 id=0.937 full length
+GCA_019928285.2,SHV-11,SHV,chromosome,CM206557.1,2773542.0,False,,
+GCA_019928285.2,CTX-M-14,CTX-M,plasmid,JAGYDK020000002.1,49809.0,False,250.0,IS1380-like element ISEcp1 family transposase
+GCA_019928285.2,class A beta-lactamase LAP-2,,plasmid,JAGYDK020000002.1,56129.0,False,,
+GCA_019928285.2,TEM-1,TEM,plasmid,JAGYDK020000002.1,117444.0,False,,
+GCA_019928325.2,SHV-5,SHV,chromosome,CM206556.1,2721735.0,False,,
+GCA_019928325.2,OXA-2,OXA,plasmid,JAGYDJ020000002.1,63353.0,False,,
+GCA_019928325.2,TEM-1,TEM,plasmid,JAGYDJ020000002.1,75355.0,False,,
+GCA_019928325.2,KPC-2,KPC,plasmid,JAGYDJ020000003.1,29187.0,False,288.0,istB IS21-like element ISKpn7 family helper ATPase IstB
+GCA_019928305.2,blaSHV,SHV,chromosome,CM206555.1,2754428.0,False,,
+GCA_019928305.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019928305.2,,porin,,,,False,,ompK36 id=0.937 full length
+GCA_019928265.2,SHV-1,SHV,chromosome,CM206553.1,2689122.0,False,,
+GCA_019928265.2,TEM-1,TEM,plasmid,JAGYDH020000003.1,40452.0,False,226.0,IS6-like element IS26 family transposase
+GCA_019928245.2,SHV-108,SHV,chromosome,CM206554.1,2727039.0,False,,
+GCA_019928245.2,TEM-1,TEM,chromosome,CM206554.1,3044165.0,False,,
+GCA_019928245.2,CTX-M-15,CTX-M,chromosome,CM206554.1,3047847.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019928245.2,OXA-1,OXA,chromosome,CM206554.1,3056179.0,False,,
+GCA_019928245.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019928245.2,,porin,,,,False,,ompK36 id=0.937 full length
+GCA_019928205.2,SHV-1,SHV,chromosome,CM206551.1,2643645.0,False,,
+GCA_019928205.2,TEM-1,TEM,plasmid,JAGYDF020000002.1,56454.0,False,,
+GCA_019928205.2,CTX-M-15,CTX-M,plasmid,JAGYDF020000002.1,60136.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019928205.2,OXA-1,OXA,plasmid,JAGYDF020000002.1,62755.0,False,,
+GCA_019928215.2,SHV-11,SHV,chromosome,CM206552.1,2783305.0,False,,
+GCA_019928215.2,TEM-1,TEM,plasmid,JAGYDE020000003.1,25165.0,False,,
+GCA_019928215.2,OXA-9,OXA,plasmid,JAGYDE020000003.1,26725.0,True,220.0,IS6-like element IS26 family transposase
+GCA_019928215.2,KPC-3,KPC,plasmid,JAGYDE020000003.1,37211.0,False,288.0,istB IS21-like element ISKpn7 family helper ATPase IstB
+GCA_019928215.2,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_019928215.2,,porin,,,,False,,ompK36 id=0.94 full length
+GCA_019928185.2,SHV-11,SHV,chromosome,CM206550.1,2781948.0,False,,
+GCA_019928185.2,CTX-M-15,CTX-M,plasmid,JAGYDD020000002.1,108220.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019928185.2,OXA-1,OXA,plasmid,JAGYDD020000003.1,92249.0,False,,
+GCA_019928185.2,OXA-48;OXA-48,OXA,plasmid,JAGYDD020000004.1,10323.0,False,219.0,IS1-like element IS1B family transposase
+GCA_019928185.2,CTX-M-14,CTX-M,plasmid,JAGYDD020000004.1,31749.0,False,250.0,IS1380-like element ISEcp1 family transposase
+GCA_019928185.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019928185.2,,porin,,,,False,,ompK36 id=0.946 full length
+GCA_019928165.2,SHV-1,SHV,chromosome,CM206549.1,2761304.0,False,,
+GCA_019928165.2,TEM-1,TEM,plasmid,JAGYDC020000002.1,85359.0,False,,
+GCA_019928165.2,TEM-1,TEM,plasmid,JAGYDC020000003.1,124314.0,False,,
+GCA_019928165.2,,porin,,,,False,,ompK35 id=0.994 full length
+GCA_019928165.2,,porin,,,,False,,ompK36 id=0.94 full length
+GCA_019928145.2,SHV-11,SHV,chromosome,CM206548.1,2648877.0,False,,
+GCA_019928145.2,TEM-1,TEM,plasmid,JAGYDB020000002.1,56454.0,False,,
+GCA_019928145.2,CTX-M-15,CTX-M,plasmid,JAGYDB020000002.1,60136.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019928145.2,,porin,,,,False,,ompK35 id=0.994 full length
+GCA_019928145.2,,porin,,,,False,,ompK36 id=0.942 full length
+GCA_019928105.2,SHV-1,SHV,chromosome,CM206547.1,2733385.0,False,,
+GCA_019928105.2,CTX-M-15,CTX-M,chromosome,CM206547.1,4520599.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019928105.2,NDM-1,NDM,plasmid,JAGYDA020000002.1,27133.0,False,101.0,IS30 family transposase
+GCA_019928105.2,TEM-1,TEM,plasmid,JAGYDA020000003.1,44887.0,False,,
+GCA_019928105.2,OXA-9,OXA,plasmid,JAGYDA020000003.1,46447.0,False,,
+GCA_019928105.2,CTX-M-15,CTX-M,plasmid,JAGYDA020000003.1,51616.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019928105.2,OXA-48;OXA-232,OXA,plasmid,JAGYDA020000006.1,4410.0,False,,
+GCA_019928105.2,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_019928105.2,,porin,,,,False,,ompK36 id=0.94 full length
+GCA_019928115.2,SHV-11,SHV,chromosome,CM206546.1,2618306.0,False,,
+GCA_019928115.2,TEM-1,TEM,plasmid,JAGYCZ020000002.1,56454.0,False,,
+GCA_019928115.2,CTX-M-15,CTX-M,plasmid,JAGYCZ020000002.1,60136.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019928115.2,OXA-1,OXA,plasmid,JAGYCZ020000002.1,73349.0,False,,
+GCA_019928115.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019928115.2,,porin,,,,False,,ompK36 id=0.937 full length
+GCA_019928075.2,SHV-28,SHV,chromosome,CM206545.1,2756600.0,False,,
+GCA_019928075.2,VIM-4,VIM,plasmid,JAGYCY020000002.1,123218.0,False,,
+GCA_019928075.2,CTX-M-15,CTX-M,plasmid,JAGYCY020000004.1,40216.0,False,256.0,transposase
+GCA_019928075.2,OXA-1,OXA,plasmid,JAGYCY020000004.1,45325.0,False,,
+GCA_019928075.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019928075.2,,porin,,,,False,,ompK36 id=0.937 full length
+GCA_019928065.2,SHV-60,SHV,chromosome,CM206544.1,2650118.0,False,,
+GCA_019928065.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019928065.2,,porin,,,,False,,ompK36 id=0.937 full length
+GCA_019928045.2,SHV-11,SHV,chromosome,CM206542.1,2855838.0,False,,
+GCA_019928045.2,NDM-1,NDM,plasmid,JAGYCW020000003.1,6747.0,False,215.0,IS630-like element ISSpu2 family transposase
+GCA_019928045.2,CTX-M-15,CTX-M,plasmid,JAGYCW020000003.1,19946.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019928045.2,OXA-9,OXA,plasmid,JAGYCW020000003.1,25166.0,True,,
+GCA_019928045.2,TEM-1,TEM,plasmid,JAGYCW020000003.1,26690.0,False,,
+GCA_019928045.2,OXA-48;OXA-48,OXA,plasmid,JAGYCW020000005.1,4020.0,False,219.0,IS1-like element IS1B family transposase
+GCA_019928045.2,CTX-M-14,CTX-M,plasmid,JAGYCW020000005.1,25532.0,False,250.0,IS1380-like element ISEcp1 family transposase
+GCA_019928045.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019928045.2,,porin,,,,False,,ompK36 id=0.937 full length
+GCA_019928025.2,SHV-11,SHV,chromosome,CM206543.1,2903455.0,False,,
+GCA_019928025.2,SHV-12,SHV,plasmid,JAGYCV020000003.1,27806.0,False,137.0,IS6-like element IS26 family transposase
+GCA_019928025.2,SHV-12,SHV,plasmid,JAGYCV020000006.1,6373.0,False,137.0,IS6-like element IS26 family transposase
+GCA_019928025.2,CTX-M-15,CTX-M,plasmid,JAGYCV020000007.1,7254.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019928025.2,TEM-1,TEM,plasmid,JAGYCV020000007.1,10951.0,False,,
+GCA_019928025.2,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_019928025.2,,porin,,,,False,,ompK36 id=0.943 full length
+GCA_019927985.2,SHV-11,SHV,chromosome,CM206541.1,2669759.0,False,,
+GCA_019927985.2,TEM-1,TEM,plasmid,JAGYCU020000002.1,195751.0,False,,
+GCA_019927985.2,CTX-M-15,CTX-M,plasmid,JAGYCU020000004.1,57247.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019927985.2,TEM-1,TEM,plasmid,JAGYCU020000004.1,60944.0,False,,
+GCA_019927985.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019927985.2,,porin,,,,False,,ompK36 id=0.937 full length
+GCA_019928005.2,SHV-11,SHV,chromosome,CM206539.1,2786149.0,False,,
+GCA_019928005.2,CTX-M-15,CTX-M,chromosome,CM206539.1,3455238.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019928005.2,NDM-5,NDM,chromosome,CM206539.1,3631680.0,False,101.0,IS30 family transposase
+GCA_019928005.2,OXA-48;OXA-181,OXA,chromosome,CM206539.1,4198947.0,False,336.0,IS1380-like element ISEcp1 family transposase
+GCA_019928005.2,OXA-48;OXA-181,OXA,chromosome,CM206539.1,5188732.0,False,336.0,IS1380-like element ISEcp1 family transposase
+GCA_019928005.2,NDM-5,NDM,plasmid,JAGYCT020000003.1,5708.0,False,101.0,IS30 family transposase
+GCA_019928005.2,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_019928005.2,,porin,,,,False,,ompK36 id=0.94 full length
+GCA_019927965.2,SHV-11,SHV,chromosome,CM206540.1,2678004.0,False,,
+GCA_019927965.2,TEM-1,TEM,plasmid,JAGYCS020000003.1,29332.0,False,,
+GCA_019927965.2,CTX-M-15,CTX-M,plasmid,JAGYCS020000003.1,33014.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019927965.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019927965.2,,porin,,,,False,,ompK36 id=0.937 full length
+GCA_019927945.2,SHV-11,SHV,chromosome,CM206538.1,2768864.0,False,,
+GCA_019927945.2,OXA-1,OXA,plasmid,JAGYCR020000002.1,14149.0,False,,
+GCA_019927945.2,CTX-M-15,CTX-M,plasmid,JAGYCR020000002.1,41525.0,False,347.0,IS5-like element IS903B family transposase
+GCA_019927945.2,TEM-1,TEM,plasmid,JAGYCR020000002.1,46288.0,False,,
+GCA_019927945.2,OXA-48;OXA-48,OXA,plasmid,JAGYCR020000003.1,10929.0,False,219.0,IS1-like element IS1B family transposase
+GCA_019927945.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019927945.2,,porin,,,,False,,ompK36 id=0.946 full length
+GCA_019927925.2,SHV-1,SHV,chromosome,CM206537.1,2651506.0,False,,
+GCA_019927925.2,OXA-1,OXA,plasmid,JAGYCQ020000002.1,10182.0,False,,
+GCA_019927925.2,CTX-M-15,CTX-M,plasmid,JAGYCQ020000002.1,29558.0,False,321.0,IS6-like element IS26 family transposase
+GCA_019927925.2,TEM-1,TEM,plasmid,JAGYCQ020000002.1,37985.0,False,,
+GCA_019927925.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019927925.2,,porin,,,,False,,ompK36 id=0.942 full length
+GCA_019927885.2,SHV-52,SHV,chromosome,CM206536.1,2687747.0,False,,
+GCA_019927885.2,OXA-1,OXA,plasmid,JAGYCP020000002.1,14149.0,False,,
+GCA_019927885.2,CTX-M-15,CTX-M,plasmid,JAGYCP020000002.1,41600.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019927885.2,TEM-1,TEM,plasmid,JAGYCP020000002.1,45297.0,False,,
+GCA_019927905.2,SHV-1,SHV,chromosome,CM206535.1,2669340.0,False,,
+GCA_019927905.2,TEM-1,TEM,plasmid,JAGYCO020000004.1,25165.0,False,,
+GCA_019927905.2,OXA-9,OXA,plasmid,JAGYCO020000004.1,26725.0,True,220.0,IS6-like element IS26 family transposase
+GCA_019927905.2,KPC-2,KPC,plasmid,JAGYCO020000004.1,37211.0,False,288.0,istB IS21-like element ISKpn7 family helper ATPase IstB
+GCA_019927905.2,TEM-1,TEM,plasmid,JAGYCO020000005.1,15957.0,False,,
+GCA_019927905.2,CTX-M-14,CTX-M,plasmid,JAGYCO020000005.1,45067.0,False,245.0,IS4-like element ISVsa5 family transposase
+GCA_019927845.2,SHV-75,SHV,chromosome,CM206534.1,2902966.0,False,,
+GCA_019927825.2,SHV-11,SHV,chromosome,CM206533.1,2844939.0,False,,
+GCA_019927825.2,OXA-1,OXA,plasmid,JAGYCM020000002.1,2635.0,False,,
+GCA_019927825.2,CTX-M-15,CTX-M,plasmid,JAGYCM020000002.1,29814.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019927825.2,TEM-1,TEM,plasmid,JAGYCM020000002.1,33511.0,False,,
+GCA_019927855.2,SHV-11,SHV,chromosome,CM206532.1,2879405.0,False,,
+GCA_019927855.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019927855.2,,porin,,,,False,,ompK36 id=0.945 full length
+GCA_019927805.2,SHV-11,SHV,chromosome,CM206531.1,2855817.0,False,,
+GCA_019927805.2,IMP-15,IMP,plasmid,JAGYCK020000002.1,129425.0,False,,
+GCA_019927805.2,OXA-10;OXA-827,OXA,plasmid,JAGYCK020000002.1,130323.0,False,,
+GCA_019927805.2,CTX-M-15,CTX-M,plasmid,JAGYCK020000004.1,61791.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019927805.2,TEM-1,TEM,plasmid,JAGYCK020000004.1,65488.0,False,,
+GCA_019927805.2,NDM-1,NDM,plasmid,JAGYCK020000006.1,23131.0,False,296.0,IS630-like element ISEc33 family transposase
+GCA_019927785.2,SHV-11,SHV,chromosome,CM206529.1,2809544.0,False,,
+GCA_019927785.2,CTX-M-15,CTX-M,plasmid,JAGYCJ020000003.1,46557.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019927785.2,TEM-1,TEM,plasmid,JAGYCJ020000003.1,50254.0,False,,
+GCA_019927765.2,SHV-27,SHV,chromosome,CM206530.1,2591213.0,False,,
+GCA_019927765.2,CTX-M-15,CTX-M,plasmid,JAGYCI020000002.1,135895.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019927765.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019927765.2,,porin,,,,False,,ompK36 id=0.946 full length
+GCA_019927745.2,SHV-1,SHV,chromosome,CM206528.1,2718857.0,False,,
+GCA_019927745.2,TEM-1,TEM,plasmid,JAGYCH020000002.1,56454.0,False,,
+GCA_019927745.2,CTX-M-15,CTX-M,plasmid,JAGYCH020000002.1,60136.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019927745.2,OXA-1,OXA,plasmid,JAGYCH020000002.1,73152.0,False,,
+GCA_019927745.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019927745.2,,porin,,,,False,,ompK36 id=0.937 full length
+GCA_019927725.2,SHV-1,SHV,chromosome,CM206527.1,2655167.0,False,,
+GCA_019927725.2,SHV-1,SHV,plasmid,JAGYCG020000002.1,76579.0,False,,
+GCA_019927725.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019927725.2,,porin,,,,False,,ompK36 id=0.942 full length
+GCA_019927705.2,SHV-11,SHV,chromosome,CM206526.1,2819369.0,False,,
+GCA_019927705.2,OXA-1,OXA,plasmid,JAGYCF020000002.1,34158.0,False,,
+GCA_019927705.2,CTX-M-15,CTX-M,plasmid,JAGYCF020000002.1,42445.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019927705.2,TEM-1,TEM,plasmid,JAGYCF020000002.1,46142.0,False,,
+GCA_019927705.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019927705.2,,porin,,,,False,,ompK36 id=0.937 full length
+GCA_019927645.2,blaSHV,SHV,chromosome,CM206524.1,2645707.0,False,,
+GCA_019927645.2,CTX-M-15,CTX-M,chromosome,CM206524.1,4512812.0,False,324.0,IS6-like element IS26 family transposase
+GCA_019927645.2,OXA-10,OXA,chromosome,CM206524.1,4519290.0,True,,
+GCA_019927625.2,SHV-28,SHV,chromosome,CM206525.1,2731953.0,False,,
+GCA_019927625.2,CTX-M-15,CTX-M,plasmid,JAGYCD020000002.1,86854.0,False,256.0,transposase
+GCA_019927625.2,TEM-1,TEM,plasmid,JAGYCD020000002.1,111299.0,False,,
+GCA_019927625.2,DHA-1,DHA,plasmid,JAGYCD020000002.1,176334.0,False,,
+GCA_019927625.2,NDM-1,NDM,plasmid,JAGYCD020000004.1,53064.0,False,101.0,IS30 family transposase
+GCA_019927625.2,OXA-1,OXA,plasmid,JAGYCD020000005.1,60047.0,False,,
+GCA_019927625.2,CTX-M-15,CTX-M,plasmid,JAGYCD020000005.1,68334.0,False,348.0,IS1 family transposase
+GCA_019927625.2,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_019927625.2,,porin,,,,False,,ompK36 id=0.946 full length
+GCA_019927655.2,CTX-M-15,CTX-M,chromosome,CM206523.1,2288616.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019927655.2,SHV-11,SHV,chromosome,CM206523.1,2842117.0,False,,
+GCA_019927655.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019927655.2,,porin,,,,False,,ompK36 id=0.946 full length
+GCA_019927685.2,SHV-28,SHV,chromosome,CM206522.1,2755248.0,False,,
+GCA_019927685.2,OXA-1,OXA,plasmid,JAGYCB020000002.1,14346.0,False,,
+GCA_019927685.2,CTX-M-15,CTX-M,plasmid,JAGYCB020000002.1,36145.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019927685.2,TEM-1,TEM,plasmid,JAGYCB020000002.1,39842.0,False,,
+GCA_019927685.2,TEM-1,TEM,plasmid,JAGYCB020000003.1,25165.0,False,,
+GCA_019927685.2,OXA-9,OXA,plasmid,JAGYCB020000003.1,26725.0,True,220.0,IS6-like element IS26 family transposase
+GCA_019927685.2,KPC-3,KPC,plasmid,JAGYCB020000003.1,37211.0,False,288.0,istB IS21-like element ISKpn7 family helper ATPase IstB
+GCA_019927585.2,SHV-11,SHV,chromosome,CM206521.1,2625651.0,False,,
+GCA_019927585.2,SHV-12,SHV,plasmid,JAGYCA020000003.1,141558.0,False,137.0,IS6-like element IS26 family transposase
+GCA_019927585.2,VIM-1,VIM,plasmid,JAGYCA020000003.1,146788.0,False,,
+GCA_019927585.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019927585.2,,porin,,,,False,,ompK36 id=0.942 full length
+GCA_019927605.2,SHV-1,SHV,chromosome,CM206520.1,2610355.0,False,,
+GCA_019927605.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019927605.2,,porin,,,,False,,ompK36 id=0.937 full length
+GCA_019927565.2,SHV-77,SHV,chromosome,CM206517.1,2617862.0,False,,
+GCA_019927565.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019927565.2,,porin,,,,False,,ompK36 id=0.934 full length
+GCA_019927535.2,SHV-27,SHV,chromosome,CM206519.1,2665162.0,False,,
+GCA_019927535.2,,porin,,,,False,,ompK35 id=0.994 full length
+GCA_019927535.2,,porin,,,,False,,ompK36 id=0.943 full length
+GCA_019927525.2,SHV-11,SHV,chromosome,CM206518.1,2764793.0,False,,
+GCA_019927525.2,CTX-M-15,CTX-M,chromosome,CM206518.1,2924156.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019927525.2,OXA-1,OXA,plasmid,JAGYBW020000002.1,119020.0,False,,
+GCA_019927525.2,CTX-M-15,CTX-M,plasmid,JAGYBW020000002.1,124084.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019927525.2,TEM-1,TEM,plasmid,JAGYBW020000002.1,127781.0,False,,
+GCA_019927525.2,NDM-7,NDM,plasmid,JAGYBW020000003.1,9812.0,False,235.0,IS5-like element IS5 family transposase
+GCA_019927525.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019927525.2,,porin,,,,False,,ompK36 id=0.946 full length
+GCA_019927505.2,SHV-11,SHV,chromosome,CM206516.1,2689360.0,False,,
+GCA_019927485.2,SHV-11,SHV,chromosome,CM206515.1,2804020.0,False,,
+GCA_019927485.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019927485.2,,porin,,,,False,,ompK36 id=0.922 full length
+GCA_019927405.2,OXA-1,OXA,chromosome,CM206512.1,496106.0,False,,
+GCA_019927405.2,CTX-M-15,CTX-M,chromosome,CM206512.1,501170.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_019927405.2,TEM-1,TEM,chromosome,CM206512.1,504867.0,False,,
+GCA_019927405.2,SHV-187,SHV,chromosome,CM206512.1,2765901.0,False,,
+GCA_019927405.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019927405.2,,porin,,,,False,,ompK36 id=0.923 full length
+GCA_019927425.2,SHV-1,SHV,chromosome,CM206514.1,2716554.0,False,,
+GCA_019927425.2,TEM-1,TEM,plasmid,JAGYBS020000002.1,81901.0,False,186.0,IS6-like element IS26 family transposase
+GCA_019927425.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019927425.2,,porin,,,,False,,ompK36 id=0.943 full length
+GCA_019927465.2,SHV-32,SHV,chromosome,CM206513.1,2757498.0,False,,
+GCA_019927465.2,TEM-1,TEM,plasmid,JAGYBR020000002.1,74429.0,False,,
+GCA_019927465.2,CTX-M-55,CTX-M,plasmid,JAGYBR020000004.1,9456.0,False,256.0,transposase
+GCA_019927435.2,blaSHV,SHV,chromosome,CM206511.1,2745008.0,False,,
+GCA_019927435.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019927435.2,,porin,,,,False,,ompK36 id=0.922 full length
+GCA_019927385.2,SHV-11,SHV,chromosome,CM206509.1,2656464.0,False,,
+GCA_019927385.2,blaLAP,,plasmid,JAGYBP020000002.1,64862.0,False,,
+GCA_019927385.2,CTX-M-14,CTX-M,plasmid,JAGYBP020000002.1,82402.0,False,250.0,IS1380-like element ISEcp1 family transposase
+GCA_019927385.2,TEM-1,TEM,plasmid,JAGYBP020000003.1,5007.0,False,,
+GCA_019927385.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019927385.2,,porin,,,,False,,ompK36 id=0.946 full length
+GCA_019927325.2,SHV-207,SHV,chromosome,CM206510.1,2744185.0,False,,
+GCA_019927325.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019927325.2,,porin,,,,False,,ompK36 id=0.937 full length
+GCA_019927345.2,SHV-11,SHV,chromosome,CM206508.1,2955531.0,False,,
+GCA_019927345.2,OXA-48;OXA-48,OXA,chromosome,CM206508.1,3393061.0,False,219.0,IS1-like element IS1B family transposase
+GCA_019927345.2,CTX-M-15,CTX-M,plasmid,JAGYBN020000002.1,75056.0,False,304.0,IS6-like element IS26 family transposase
+GCA_019927345.2,OXA-1,OXA,plasmid,JAGYBN020000002.1,77571.0,False,,
+GCA_019927345.2,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_019927345.2,,porin,,,,False,,ompK36 id=0.94 full length
+GCA_019927305.2,SHV-26,SHV,chromosome,CM206507.1,2631397.0,False,,
+GCA_019927305.2,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_019927305.2,,porin,,,,False,,ompK36 id=0.94 full length
+GCA_019927315.2,SHV-1,SHV,chromosome,CM206506.1,2794349.0,False,,
+GCA_019927285.2,SHV-27,SHV,chromosome,CM206504.1,2681990.0,False,,
+GCA_020406995.2,SHV-11,SHV,chromosome,CM206503.1,2759844.0,False,,
+GCA_020406995.2,CTX-M-15,CTX-M,plasmid,JAGYBJ020000002.1,327309.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_020406995.2,TEM-1,TEM,plasmid,JAGYBJ020000004.1,32239.0,False,,
+GCA_020406995.2,OXA-9,OXA,plasmid,JAGYBJ020000004.1,33799.0,False,,
+GCA_020406995.2,CTX-M-15,CTX-M,plasmid,JAGYBJ020000005.1,15832.0,False,378.0,IS6-like element IS26 family transposase
+GCA_020406995.2,NDM-1,NDM,plasmid,JAGYBJ020000005.1,29094.0,False,215.0,IS630-like element ISSpu2 family transposase
+GCA_020406995.2,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_020406995.2,,porin,,,,False,,ompK36 id=0.946 full length
+GCA_019927265.2,KPC-2,KPC,plasmid,JAGYBI020000003.1,36420.0,False,288.0,istB IS21-like element ISKpn7 family helper ATPase IstB
+GCA_019927265.2,OXA-9,OXA,plasmid,JAGYBI020000003.1,46963.0,True,220.0,IS6-like element IS26 family transposase
+GCA_019927265.2,TEM-1,TEM,plasmid,JAGYBI020000003.1,48487.0,False,,
+GCA_019927265.2,SHV-12,SHV,plasmid,JAGYBI020000004.1,6373.0,False,137.0,IS6-like element IS26 family transposase
+GCA_018314145.1,SHV-11,SHV,chromosome,CP074116.1,2868328.0,False,,
+GCA_018314145.1,NDM-5,NDM,plasmid,CP074117.1,90324.0,False,101.0,IS30 family transposase
+GCA_018314145.1,KPC-2,KPC,plasmid,CP074118.1,61829.0,False,276.0,IS481-like element ISKpn27 family transposase
+GCA_018314145.1,CTX-M-65,CTX-M,plasmid,CP074118.1,116032.0,False,,
+GCA_020985225.1,ampC,ampC_chromosomal,chromosome,CP087578.1,476577.0,False,,
+GCA_020985225.1,NDM-5,NDM,plasmid,CP087579.1,99344.0,False,101.0,IS30 family transposase
+GCA_020985225.1,CMY-141,CMY,plasmid,CP087576.1,28514.0,False,324.0,transposase
+GCA_025782805.1,beta-lactamase family protein,,chromosome,CP093314.1,1636716.0,False,,
+GCA_025782805.1,SHV-28,SHV,chromosome,CP093314.1,2715440.0,False,,
+GCA_025782805.1,SCO-1,,plasmid,CP093315.1,74484.0,False,,
+GCA_025782805.1,TEM-1,TEM,plasmid,CP093315.1,88711.0,False,,
+GCA_025782805.1,CTX-M-15,CTX-M,plasmid,CP093315.1,92393.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_025782805.1,TEM-1,TEM,plasmid,CP093316.1,23851.0,False,,
+GCA_025200675.1,ampC,ampC_chromosomal,chromosome,CP104123.1,4283041.0,False,,
+GCA_025200675.1,PSE family carbenicillin-hydrolyzing class A beta-lactamase CARB-2,,plasmid,CP104124.1,2210.0,False,,
+GCA_025200675.1,CMY-2,CMY,plasmid,CP104125.1,5682.0,True,324.0,transposase
+GCA_025200635.1,ampC,ampC_chromosomal,chromosome,CP104117.1,4457988.0,False,,
+GCA_025200635.1,CTX-M-27,CTX-M,plasmid,CP104119.1,10513.0,False,250.0,IS1380 family transposase
+GCA_025200635.1,TEM-1,TEM,plasmid,CP104120.1,35794.0,False,,
+GCA_025200555.1,ampC,ampC_chromosomal,chromosome,CP104114.1,470886.0,False,,
+GCA_025200555.1,CMY-2,CMY,plasmid,CP104115.1,16495.0,False,324.0,IS1380-like element ISEcp1 family transposase
+GCA_025200555.1,CMY-2,CMY,plasmid,CP104115.1,20045.0,False,324.0,IS1380 family transposase
+GCA_025200615.1,ampC,ampC_chromosomal,chromosome,CP104112.1,451703.0,False,,
+GCA_025200615.1,CMY-2,CMY,plasmid,CP104113.1,87561.0,False,324.0,IS1380 family transposase
+GCA_025200615.1,CMY-2,CMY,plasmid,CP104113.1,91111.0,False,324.0,IS1380-like element ISEcp1 family transposase
+GCA_025200575.1,beta-lactamase family protein,,chromosome,CP104110.1,1621567.0,False,,
+GCA_025200575.1,SHV-11,SHV,chromosome,CP104110.1,2739409.0,False,,
+GCA_032463405.1,SHV-11,SHV,chromosome,CP135999.1,441357.0,False,,
+GCA_032463405.1,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_032463405.1,,porin,,,,False,,ompK36 id=0.937 full length
+GCA_032300135.1,CMY-2,CMY,chromosome,CP135244.1,2971855.0,False,324.0,IS1380-like element ISEcp1 family transposase
+GCA_032300135.1,ampC,ampC_chromosomal,plasmid,CP135245.1,236340.0,False,,
+GCA_051549765.1,SHV-11,SHV,chromosome,CP196154.1,2809834.0,False,,
+GCA_051549765.1,class A beta-lactamase,,plasmid,CP196155.1,185981.0,True,,
+GCA_051549765.1,NDM-1,NDM,plasmid,CP196155.1,197301.0,False,215.0,IS630-like element ISEc33 family transposase
+GCA_051549765.1,TEM-1,TEM,plasmid,CP196156.1,24319.0,False,,
+GCA_051549765.1,CTX-M-15,CTX-M,plasmid,CP196156.1,28001.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_051549765.1,TEM-1,TEM,plasmid,CP196157.1,46469.0,False,,
+GCA_051549765.1,CTX-M-15,CTX-M,plasmid,CP196157.1,50151.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_051549765.1,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_051549765.1,,porin,,,,False,,ompK36 id=0.946 full length
+GCA_051549735.1,SHV-11,SHV,chromosome,CP196144.1,2791411.0,False,,
+GCA_051549735.1,NDM-1,NDM,plasmid,CP196145.1,94287.0,False,101.0,IS30 family transposase
+GCA_051549725.1,SHV-1,SHV,chromosome,CP196139.1,2764780.0,False,,
+GCA_051549725.1,CTX-M-15,CTX-M,plasmid,CP196140.1,78232.0,False,244.0,IS6-like element IS26 family transposase
+GCA_051549725.1,TEM-1,TEM,plasmid,CP196140.1,85214.0,False,,
+GCA_051549725.1,NDM-1,NDM,plasmid,CP196141.1,88001.0,False,,
+GCA_051549725.1,OXA-48;OXA-48,OXA,plasmid,CP196142.1,10323.0,False,219.0,IS1-like element IS1B family transposase
+GCA_051549725.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_051549725.1,,porin,,,,False,,ompK36 id=0.937 full length
+GCA_051549705.1,SHV-1,SHV,chromosome,CP196132.1,2795782.0,False,,
+GCA_051549705.1,NDM-1,NDM,plasmid,CP196133.1,219727.0,False,215.0,IS630-like element ISSpu2 family transposase
+GCA_051549705.1,TEM-257,TEM,plasmid,CP196134.1,67713.0,False,,
+GCA_051549705.1,CTX-M-15,CTX-M,plasmid,CP196134.1,77313.0,False,304.0,IS6-like element IS26 family transposase
+GCA_051549705.1,OXA-1,OXA,plasmid,CP196134.1,82225.0,False,,
+GCA_051549705.1,OXA-48;OXA-48,OXA,plasmid,CP196135.1,10929.0,False,219.0,IS1-like element IS1B family transposase
+GCA_051549705.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_051549705.1,,porin,,,,False,,ompK36 id=0.938 full length
+GCA_051549695.1,SHV-11,SHV,chromosome,CP196128.1,2756649.0,False,,
+GCA_051549695.1,CTX-M-15,CTX-M,plasmid,CP196130.1,12061.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_051549695.1,OXA-1,OXA,plasmid,CP196130.1,16973.0,False,,
+GCA_051549695.1,NDM-1,NDM,plasmid,CP196130.1,41876.0,False,101.0,IS30 family transposase
+GCA_051549695.1,,porin,,,,True,,ompK35 id=None no full-length porin protein in the annotation
+GCA_051549695.1,,porin,,,,False,,ompK36 id=0.943 full length
+GCA_051549675.1,SHV-28,SHV,chromosome,CP196123.1,2749906.0,False,,
+GCA_051549675.1,NDM-1,NDM,plasmid,CP196124.1,148757.0,False,215.0,IS630-like element ISSpu2 family transposase
+GCA_051549675.1,TEM-1,TEM,plasmid,CP196126.1,107520.0,False,472.0,IS6-like element IS26 family transposase
+GCA_051549675.1,CTX-M-15,CTX-M,plasmid,CP196126.1,109800.0,False,244.0,IS6-like element IS26 family transposase
+GCA_051549685.1,TEM-1,TEM,chromosome,CP196120.1,799676.0,False,,
+GCA_051549685.1,NDM-5,NDM,chromosome,CP196120.1,803960.0,False,101.0,IS30 family transposase
+GCA_051549685.1,OXA-1,OXA,chromosome,CP196120.1,824889.0,False,,
+GCA_051549685.1,CTX-M-15,CTX-M,chromosome,CP196120.1,827992.0,False,256.0,IS1380-like element ISEcp1 family transposase
+GCA_051549685.1,ampC,ampC_chromosomal,chromosome,CP196120.1,4674889.0,False,,
+GCA_051549685.1,CMY-16,CMY,chromosome,CP196120.1,4773467.0,False,316.0,IS1 family transposase
+GCA_051549665.1,ampC,ampC_chromosomal,chromosome,CP196108.1,4474699.0,False,,
+GCA_051549665.1,NDM-5,NDM,plasmid,CP196109.1,40053.0,False,101.0,IS30 family transposase
+GCA_051549665.1,TEM-1,TEM,plasmid,CP196109.1,44289.0,False,,
+GCA_051549665.1,OXA-48;OXA-181,OXA,plasmid,CP196110.1,40939.0,False,,
+GCA_051549665.1,CMY-42,CMY,plasmid,CP196111.1,39213.0,False,453.0,IS1-like element IS1B family transposase
+GCA_051549655.1,ampC,ampC_chromosomal,chromosome,CP196099.1,2771931.0,False,,
+GCA_051549655.1,OXA-1,OXA,chromosome,CP196099.1,3998923.0,False,,
+GCA_051549655.1,CTX-M-55,CTX-M,plasmid,CP196100.1,7279.0,False,256.0,transposase
+GCA_051549655.1,TEM-1,TEM,plasmid,CP196101.1,15897.0,False,,
+GCA_051549655.1,NDM-5,NDM,plasmid,CP196101.1,20181.0,False,101.0,IS30 family transposase
+GCA_051549635.1,SHV-11,SHV,chromosome,CP196081.1,2739650.0,False,,
+GCA_051549635.1,TEM-1,TEM,plasmid,CP196082.1,15201.0,False,,
+GCA_051549635.1,NDM-5,NDM,plasmid,CP196082.1,19485.0,False,101.0,IS30 family transposase
+GCA_051549635.1,blaCTX-M,CTX-M,plasmid,CP196083.1,20792.0,True,304.0,IS6-like element IS26 family transposase
+GCA_051549635.1,OXA-48;OXA-232,OXA,plasmid,CP196084.1,4410.0,False,,
+GCA_051549635.1,,porin,,,,False,,ompK35 id=0.997 full length
+GCA_051549635.1,,porin,,,,False,,ompK36 id=0.94 full length
+GCA_051414835.1,SHV-36,SHV,chromosome,CP182608.1,2780341.0,False,,
+GCA_051414835.1,KPC-2,KPC,plasmid,CP182607.1,12174.0,False,288.0,istB IS21-like element ISKpn7 family helper ATPase IstB
+GCA_051414835.1,,porin,,,,False,,ompK35 id=0.994 full length
+GCA_051414835.1,,porin,,,,False,,ompK36 id=0.948 full length
+GCA_051414825.1,SHV-36,SHV,chromosome,CP182600.1,2707053.0,False,,
+GCA_051414825.1,KPC-157,KPC,plasmid,CP182601.1,32165.0,False,288.0,istB IS21-like element ISKpn7 family helper ATPase IstB
+GCA_051414825.1,,porin,,,,False,,ompK35 id=0.994 full length
+GCA_051414825.1,,porin,,,,False,,ompK36 id=0.93 full length
+GCA_051414815.1,SHV-36,SHV,chromosome,CP182592.1,2779579.0,False,,
+GCA_051414815.1,KPC-2,KPC,plasmid,CP182594.1,12174.0,False,288.0,istB IS21-like element ISKpn7 family helper ATPase IstB
+GCA_051414815.1,,porin,,,,False,,ompK35 id=0.994 full length
+GCA_051414815.1,,porin,,,,False,,ompK36 id=0.948 full length
+GCA_051200755.1,ampC,ampC_chromosomal,chromosome,CP195147.1,4028627.0,False,,
+GCA_051200755.1,TEM-1,TEM,plasmid,CP195148.1,74448.0,False,,
+GCA_051200755.1,TEM-1,TEM,plasmid,CP195148.1,105283.0,False,175.0,IS6-like element IS26 family transposase
+GCA_051175635.1,ampC,ampC_chromosomal,chromosome,CP195145.1,4028444.0,False,,

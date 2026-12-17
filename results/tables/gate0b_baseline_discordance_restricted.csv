@@ -1,0 +1,13 @@
+species,drug,n,TP,TN,FP,FN,very_major_error_FN_pct,major_error_FP_pct,discordance_pct,resistant_f1,meets_12pct
+Escherichia coli,AMC,13,9,0,4,0,0.0,100.0,30.8,0.818,True
+Escherichia coli,CAZ,5,2,2,0,1,33.3,0.0,20.0,0.8,True
+Escherichia coli,ETP,6,2,3,0,1,33.3,0.0,16.7,0.8,True
+Escherichia coli,FEP,3,2,0,0,1,33.3,0.0,33.3,0.8,True
+Escherichia coli,MEM,14,5,9,0,0,0.0,0.0,0.0,1.0,False
+Escherichia coli,TZP,6,2,2,1,1,33.3,33.3,33.3,0.667,True
+Klebsiella pneumoniae,AMC,7,6,0,1,0,0.0,100.0,14.3,0.923,True
+Klebsiella pneumoniae,CAZ,108,65,33,9,1,1.5,21.4,9.3,0.929,False
+Klebsiella pneumoniae,ETP,32,26,4,0,2,7.1,0.0,6.2,0.963,False
+Klebsiella pneumoniae,FEP,68,65,0,2,1,1.5,100.0,4.4,0.977,False
+Klebsiella pneumoniae,MEM,39,33,4,1,1,2.9,20.0,5.1,0.971,False
+Klebsiella pneumoniae,TZP,105,56,24,15,10,15.2,38.5,23.8,0.818,True

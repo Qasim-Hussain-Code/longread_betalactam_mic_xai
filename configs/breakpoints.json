@@ -1,0 +1,55 @@
+{
+  "_note": "Enterobacterales clinical breakpoints in mg/L. EUCAST v14.0 (2024) is primary; CLSI M100-Ed34 (2024) kept for a sensitivity pass. S = susceptible at or below s_max; R = resistant above r_min (EUCAST convention S<=x, R>x). Anything between is I/SDD. Drug keys are canonical hyphenated names; data_io.normalize_drug maps source spellings (BV-BRC uses slashes) onto them.",
+  "EUCAST": {
+    "piperacillin-tazobactam": {
+      "s_max": 8,
+      "r_min": 8
+    },
+    "amoxicillin-clavulanic acid": {
+      "s_max": 8,
+      "r_min": 8
+    },
+    "cefepime": {
+      "s_max": 1,
+      "r_min": 4
+    },
+    "ceftazidime": {
+      "s_max": 1,
+      "r_min": 4
+    },
+    "ertapenem": {
+      "s_max": 0.5,
+      "r_min": 0.5
+    },
+    "meropenem": {
+      "s_max": 2,
+      "r_min": 8
+    }
+  },
+  "CLSI": {
+    "piperacillin-tazobactam": {
+      "s_max": 8,
+      "r_min": 16
+    },
+    "amoxicillin-clavulanic acid": {
+      "s_max": 8,
+      "r_min": 16
+    },
+    "cefepime": {
+      "s_max": 2,
+      "r_min": 8
+    },
+    "ceftazidime": {
+      "s_max": 4,
+      "r_min": 8
+    },
+    "ertapenem": {
+      "s_max": 0.5,
+      "r_min": 1
+    },
+    "meropenem": {
+      "s_max": 1,
+      "r_min": 2
+    }
+  }
+}

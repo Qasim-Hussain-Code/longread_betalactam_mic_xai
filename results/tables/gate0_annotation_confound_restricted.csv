@@ -1,0 +1,16 @@
+species,drug,variable,n,rho,p
+Klebsiella pneumoniae,CAZ,frac_cds_named,108,-0.499,3.820170189457807e-08
+Klebsiella pneumoniae,CAZ,frac_essential_named,108,0.064,0.509553125832438
+Klebsiella pneumoniae,CAZ,year,108,-0.206,0.032136572046593044
+Klebsiella pneumoniae,ETP,frac_cds_named,32,0.412,0.019220981559677303
+Klebsiella pneumoniae,ETP,frac_essential_named,32,-0.723,2.9228969935661805e-06
+Klebsiella pneumoniae,ETP,year,32,0.858,3.5362270495308487e-10
+Klebsiella pneumoniae,FEP,frac_cds_named,68,-0.028,0.8202087071236699
+Klebsiella pneumoniae,FEP,frac_essential_named,68,-0.372,0.0017675757464529862
+Klebsiella pneumoniae,FEP,year,68,0.328,0.006242281475257556
+Klebsiella pneumoniae,MEM,frac_cds_named,39,-0.02,0.905177712112123
+Klebsiella pneumoniae,MEM,frac_essential_named,39,-0.554,0.0002549221117928856
+Klebsiella pneumoniae,MEM,year,39,-0.108,0.5134617985238981
+Klebsiella pneumoniae,TZP,frac_cds_named,105,-0.42,8.374203102708654e-06
+Klebsiella pneumoniae,TZP,frac_essential_named,105,0.009,0.9294268686937206
+Klebsiella pneumoniae,TZP,year,105,-0.072,0.4650842389575679

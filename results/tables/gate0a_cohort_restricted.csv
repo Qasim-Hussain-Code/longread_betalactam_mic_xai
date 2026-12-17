@@ -1,0 +1,13 @@
+species,drug,n,n_susceptible,n_nonsusceptible,pct_nonsusceptible,n_censored,meets_25_25
+Escherichia coli,AMC,13,4,9,69.2,7,False
+Escherichia coli,CAZ,5,2,3,60.0,3,False
+Escherichia coli,ETP,6,3,3,50.0,4,False
+Escherichia coli,FEP,3,0,3,100.0,3,False
+Escherichia coli,MEM,14,9,5,35.7,12,False
+Escherichia coli,TZP,6,3,3,50.0,5,False
+Klebsiella pneumoniae,AMC,7,1,6,85.7,5,False
+Klebsiella pneumoniae,CAZ,108,42,66,61.1,77,True
+Klebsiella pneumoniae,ETP,32,4,28,87.5,30,False
+Klebsiella pneumoniae,FEP,68,2,66,97.1,57,False
+Klebsiella pneumoniae,MEM,39,5,34,87.2,33,False
+Klebsiella pneumoniae,TZP,105,39,66,62.9,67,True

@@ -1,0 +1,13 @@
+species,drug_code,n,n_S,n_I,n_R,n_censored,pct_nonsusceptible
+Escherichia coli,AMC,47,9,0,38,31,80.9
+Escherichia coli,CAZ,47,7,2,38,29,85.1
+Escherichia coli,ETP,45,20,0,25,31,55.6
+Escherichia coli,FEP,44,8,3,33,35,81.8
+Escherichia coli,MEM,56,31,6,19,46,44.6
+Escherichia coli,TZP,44,13,0,31,30,70.5
+Klebsiella pneumoniae,AMC,52,2,0,50,48,96.2
+Klebsiella pneumoniae,CAZ,165,45,5,115,120,72.7
+Klebsiella pneumoniae,ETP,91,9,0,82,77,90.1
+Klebsiella pneumoniae,FEP,122,3,10,109,100,97.5
+Klebsiella pneumoniae,MEM,95,11,16,68,71,88.4
+Klebsiella pneumoniae,TZP,158,41,0,117,117,74.1

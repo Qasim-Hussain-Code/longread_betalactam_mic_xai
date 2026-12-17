@@ -1,0 +1,32 @@
+{
+  "_note": "Genes the feature extractor looks for, and why each is in the list.",
+  "betalactamase_families": {
+    "TEM": "penicillinase; copy-number amplification is a known route to TZP resistance without any ESBL",
+    "SHV": "chromosomal in K. pneumoniae (SHV-1/-11/-28); ESBL variants exist",
+    "OXA": "OXA-1 defeats tazobactam; OXA-48-like hydrolyse carbapenems but spare ceftazidime",
+    "CTX-M": "the dominant ESBL family; usually mobilised by ISEcp1",
+    "CMY": "plasmid AmpC, not inhibited by clavulanate",
+    "DHA": "plasmid AmpC, inducible",
+    "KPC": "class A carbapenemase",
+    "NDM": "metallo-carbapenemase",
+    "VIM": "metallo-carbapenemase",
+    "IMP": "metallo-carbapenemase",
+    "ampC_chromosomal": "E. coli chromosomal ampC; promoter mutations drive hyperexpression"
+  },
+  "porins": {
+    "Escherichia coli": ["ompF", "ompC"],
+    "Klebsiella pneumoniae": ["ompK35", "ompK36"]
+  },
+  "insertion_sequences_of_interest": {
+    "ISEcp1": "carries a -35/-10 promoter that drives blaCTX-M and blaCMY",
+    "IS26": "flanks amplifiable resistance units; tandem arrays raise gene dosage",
+    "ISKpn7": "provides the promoter for blaKPC in Tn4401",
+    "ISAba1": "promoter-supplying IS, included for completeness"
+  },
+  "negative_controls": {
+    "rpoB": "single-copy housekeeping gene; its copy count must carry no resistance signal",
+    "gyrB": "single-copy housekeeping gene",
+    "recA": "single-copy housekeeping gene"
+  },
+  "upstream_window_bp": 500
+}

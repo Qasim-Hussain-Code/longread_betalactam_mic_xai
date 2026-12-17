@@ -1,0 +1,73 @@
+resistant_phenotype,taxon_id,measurement_value,measurement,laboratory_typing_method,testing_standard,measurement_unit,genome_name,genome_id,measurement_sign,antibiotic,pmid,mic,censor,log2_mic,sir,label,species
+Resistant,562,32,>32,MIC,CLSI,mg/L,Escherichia coli AR_0014,562.114626,>,cefepime,,32.0,right,5.0,R,1.0,Escherichia coli
+Resistant,562,16,>16,MIC,CLSI,mg/L,Escherichia coli strain OSUCMP42NDM,562.88799,>,cefepime,,16.0,right,4.0,R,1.0,Escherichia coli
+Susceptible,562,0.5,<=0.5,MIC,CLSI,mg/L,Escherichia coli AR_0017,562.114633,<=,cefepime,,0.5,left,-1.0,S,0.0,Escherichia coli
+Resistant,562,32,>32,MIC,CLSI,mg/L,Escherichia coli AR_0006,562.114625,>,cefepime,,32.0,right,5.0,R,1.0,Escherichia coli
+Susceptible,562,0.5,<=0.5,MIC,CLSI,mg/L,Escherichia coli AR_0019,562.114632,<=,cefepime,,0.5,left,-1.0,S,0.0,Escherichia coli
+Resistant,562,32,>32,MIC,CLSI,mg/L,Escherichia coli AR_0011,562.114631,>,cefepime,,32.0,right,5.0,R,1.0,Escherichia coli
+Resistant,562,32,>32,MIC,CLSI,mg/L,Escherichia coli AR_0015,562.114630,>,cefepime,,32.0,right,5.0,R,1.0,Escherichia coli
+Susceptible,562,0.5,==0.5,MIC,CLSI,mg/L,Escherichia coli AR_0015,562.114630,=,ertapenem,,0.5,,-1.0,S,0.0,Escherichia coli
+Susceptible,562,0.25,==0.25,MIC,CLSI,mg/L,Escherichia coli AR_0011,562.114631,=,ertapenem,,0.25,,-2.0,S,0.0,Escherichia coli
+Susceptible,562,0.12,<=0.12,MIC,CLSI,mg/L,Escherichia coli AR_0019,562.114632,<=,ertapenem,,0.12,left,-3.0588936890535687,S,0.0,Escherichia coli
+Susceptible,562,0.12,<=0.12,MIC,CLSI,mg/L,Escherichia coli AR_0017,562.114633,<=,ertapenem,,0.12,left,-3.0588936890535687,S,0.0,Escherichia coli
+Susceptible,562,0.12,<=0.12,MIC,CLSI,mg/L,Escherichia coli AR_0014,562.114626,<=,ertapenem,,0.12,left,-3.0588936890535687,S,0.0,Escherichia coli
+Resistant,562,4,>4,MIC,CLSI,mg/L,Escherichia coli strain OSUCMP42NDM,562.88799,>,ertapenem,,4.0,right,2.0,R,1.0,Escherichia coli
+Resistant,562,8,>8,MIC,CLSI,mg/L,Escherichia coli AR_0006,562.114625,>,ertapenem,,8.0,right,3.0,R,1.0,Escherichia coli
+Susceptible,562,0.25,<=0.25,MIC,CLSI M100-33rd,mg/L,Escherichia coli C1,562.184502,<=,ertapenem,[41104134],0.25,left,-2.0,S,0.0,Escherichia coli
+Susceptible,562,0.25,<=0.25,MIC,CLSI M100-33rd,mg/L,Escherichia coli JB2,562.184211,<=,ertapenem,[41104134],0.25,left,-2.0,S,0.0,Escherichia coli
+Susceptible,562,0.25,<=0.25,MIC,CLSI M100-33rd,mg/L,Escherichia coli CD45,562.184212,<=,ertapenem,[41104134],0.25,left,-2.0,S,0.0,Escherichia coli
+Susceptible,562,0.25,<=0.25,MIC,CLSI M100-33rd,mg/L,Escherichia coli RX24,562.184209,<=,ertapenem,[41104134],0.25,left,-2.0,S,0.0,Escherichia coli
+Susceptible,562,1,<=1,MIC,CLSI,mg/L,Escherichia coli AR_0019,562.114632,<=,ceftazidime,,1.0,left,0.0,S,0.0,Escherichia coli
+Resistant,562,128,==128,MIC,CLSI,mg/L,Escherichia coli AR_0011,562.114631,=,ceftazidime,,128.0,,7.0,R,1.0,Escherichia coli
+Resistant,562,128,>128,MIC,CLSI,mg/L,Escherichia coli AR_0006,562.114625,>,ceftazidime,,128.0,right,7.0,R,1.0,Escherichia coli
+Resistant,562,64,==64,MIC,CLSI,mg/L,Escherichia coli AR_0015,562.114630,=,ceftazidime,,64.0,,6.0,R,1.0,Escherichia coli
+Susceptible,562,1,<=1,MIC,CLSI,mg/L,Escherichia coli AR_0017,562.114633,<=,ceftazidime,,1.0,left,0.0,S,0.0,Escherichia coli
+Resistant,562,32,==32,MIC,CLSI,mg/L,Escherichia coli AR_0014,562.114626,=,ceftazidime,,32.0,,5.0,R,1.0,Escherichia coli
+Intermediate,562,8,8,MIC,CLSI M100-33rd,mg/L,Escherichia coli C1,562.184502,,ceftazidime,[41104134],8.0,,3.0,R,1.0,Escherichia coli
+Susceptible,562,0.25,<=0.25,MIC,CLSI M100-33rd,mg/L,Escherichia coli JB2,562.184211,<=,ceftazidime,[41104134],0.25,left,-2.0,S,0.0,Escherichia coli
+Resistant,562,16,16,MIC,CLSI M100-33rd,mg/L,Escherichia coli CD45,562.184212,,ceftazidime,[41104134],16.0,,4.0,R,1.0,Escherichia coli
+Susceptible,562,0.25,<=0.25,MIC,CLSI M100-33rd,mg/L,Escherichia coli RX24,562.184209,<=,ceftazidime,[41104134],0.25,left,-2.0,S,0.0,Escherichia coli
+Resistant,562,8,>8,MIC,CLSI,mg/L,Escherichia coli strain OSUCMP42NDM,562.88799,>,meropenem,,8.0,right,3.0,R,1.0,Escherichia coli
+Susceptible,562,0.12,<=0.12,MIC,CLSI,mg/L,Escherichia coli AR_0017,562.114633,<=,meropenem,,0.12,left,-3.0588936890535687,S,0.0,Escherichia coli
+Resistant,562,8,==8,MIC,CLSI,mg/L,Escherichia coli AR_0006,562.114625,=,meropenem,,8.0,,3.0,I,1.0,Escherichia coli
+Susceptible,562,0.12,<=0.12,MIC,CLSI,mg/L,Escherichia coli AR_0014,562.114626,<=,meropenem,,0.12,left,-3.0588936890535687,S,0.0,Escherichia coli
+Susceptible,562,0.12,<=0.12,MIC,CLSI,mg/L,Escherichia coli AR_0019,562.114632,<=,meropenem,,0.12,left,-3.0588936890535687,S,0.0,Escherichia coli
+Susceptible,562,0.12,<=0.12,MIC,CLSI,mg/L,Escherichia coli AR_0015,562.114630,<=,meropenem,,0.12,left,-3.0588936890535687,S,0.0,Escherichia coli
+Susceptible,562,0.12,<=0.12,MIC,CLSI,mg/L,Escherichia coli AR_0011,562.114631,<=,meropenem,,0.12,left,-3.0588936890535687,S,0.0,Escherichia coli
+Resistant,562,32,>32,MIC,EUCAST,mg/L,Escherichia coli B19695,562.184589,>,meropenem,,32.0,right,5.0,R,1.0,Escherichia coli
+Resistant,562,32,>32,MIC,EUCAST,mg/L,Escherichia coli EC2202095,562.184588,>,meropenem,,32.0,right,5.0,R,1.0,Escherichia coli
+Resistant,562,32,>32,MIC,EUCAST,mg/L,Escherichia coli EC1908157,562.184587,>,meropenem,,32.0,right,5.0,R,1.0,Escherichia coli
+Susceptible,562,0.125,<=0.125,MIC,CLSI M100-33rd,mg/L,Escherichia coli C1,562.184502,<=,meropenem,[41104134],0.125,left,-3.0,S,0.0,Escherichia coli
+Susceptible,562,0.125,<=0.125,MIC,CLSI M100-33rd,mg/L,Escherichia coli JB2,562.184211,<=,meropenem,[41104134],0.125,left,-3.0,S,0.0,Escherichia coli
+Susceptible,562,0.125,<=0.125,MIC,CLSI M100-33rd,mg/L,Escherichia coli CD45,562.184212,<=,meropenem,[41104134],0.125,left,-3.0,S,0.0,Escherichia coli
+Susceptible,562,0.125,<=0.125,MIC,CLSI M100-33rd,mg/L,Escherichia coli RX24,562.184209,<=,meropenem,[41104134],0.125,left,-3.0,S,0.0,Escherichia coli
+Resistant,573,32,>32,MIC,CLSI,mg/L,Klebsiella pneumoniae 11,573.52166,>,cefepime,,32.0,right,5.0,R,1.0,Klebsiella pneumoniae
+Resistant,573,16,>16,MIC,CLSI,mg/L,Klebsiella pneumoniae HUM7199,573.51850,>,cefepime,,16.0,right,4.0,R,1.0,Klebsiella pneumoniae
+Resistant,573,32,>32,MIC,CLSI,mg/L,Klebsiella pneumoniae 23,573.52167,>,cefepime,,32.0,right,5.0,R,1.0,Klebsiella pneumoniae
+Intermediate,573,4,==4,MIC,EUCAST,mg/L,Klebsiella pneumoniae KpMVR1,573.93176,==,cefepime,,4.0,,2.0,I,1.0,Klebsiella pneumoniae
+Resistant,573,32,>32,MIC,EUCAST,mg/L,Klebsiella pneumoniae KpMVS1,573.93177,>,cefepime,,32.0,right,5.0,R,1.0,Klebsiella pneumoniae
+Resistant,573,32,>32,MIC,EUCAST,mg/L,Klebsiella pneumoniae KpMVS2,573.93175,>,cefepime,,32.0,right,5.0,R,1.0,Klebsiella pneumoniae
+Susceptible,573,0.5,<=0.5,MIC,CLSI,mg/L,Klebsiella pneumoniae HUM7199,573.51850,<=,ertapenem,,0.5,left,-1.0,S,0.0,Klebsiella pneumoniae
+Resistant,573,8,>8,MIC,CLSI,mg/L,Klebsiella pneumoniae 23,573.52167,>,ertapenem,,8.0,right,3.0,R,1.0,Klebsiella pneumoniae
+Resistant,573,8,>8,MIC,CLSI,mg/L,Klebsiella pneumoniae 11,573.52166,>,ertapenem,,8.0,right,3.0,R,1.0,Klebsiella pneumoniae
+Resistant,573,4,>4,MIC,EUCAST,mg/L,Klebsiella pneumoniae KpMVR1,573.93176,>,ertapenem,,4.0,right,2.0,R,1.0,Klebsiella pneumoniae
+Resistant,573,4,>4,MIC,EUCAST,mg/L,Klebsiella pneumoniae KpMVS1,573.93177,>,ertapenem,,4.0,right,2.0,R,1.0,Klebsiella pneumoniae
+Resistant,573,4,>4,MIC,EUCAST,mg/L,Klebsiella pneumoniae KpMVS2,573.93175,>,ertapenem,,4.0,right,2.0,R,1.0,Klebsiella pneumoniae
+,573,128,==128,MIC,CLSI,mg/L,Klebsiella pneumoniae 23,573.52167,=,ceftazidime,,128.0,,7.0,R,1.0,Klebsiella pneumoniae
+Resistant,573,16,>16,MIC,CLSI,mg/L,Klebsiella pneumoniae HUM7199,573.51850,>,ceftazidime,,16.0,right,4.0,R,1.0,Klebsiella pneumoniae
+,573,128,>128,MIC,CLSI,mg/L,Klebsiella pneumoniae 11,573.52166,>,ceftazidime,,128.0,right,7.0,R,1.0,Klebsiella pneumoniae
+Resistant,573,256,==256,MIC,EUCAST,mg/L,Klebsiella pneumoniae KpMVR1,573.93176,==,ceftazidime,,256.0,,8.0,R,1.0,Klebsiella pneumoniae
+Resistant,573,128,==128,MIC,EUCAST,mg/L,Klebsiella pneumoniae KpMVS1,573.93177,==,ceftazidime,,128.0,,7.0,R,1.0,Klebsiella pneumoniae
+Resistant,573,64,==64,MIC,EUCAST,mg/L,Klebsiella pneumoniae KpMVS2,573.93175,==,ceftazidime,,64.0,,6.0,R,1.0,Klebsiella pneumoniae
+Resistant,573,4,==4,MIC,CLSI,mg/L,Klebsiella pneumoniae 23,573.52167,=,meropenem,,4.0,,2.0,I,1.0,Klebsiella pneumoniae
+Resistant,573,8,>8,MIC,CLSI,mg/L,Klebsiella pneumoniae 11,573.52166,>,meropenem,,8.0,right,3.0,R,1.0,Klebsiella pneumoniae
+Resistant,573,32,>32,MIC,EUCAST,mg/L,Klebsiella pneumoniae KP220931,573.93250,>,meropenem,,32.0,right,5.0,R,1.0,Klebsiella pneumoniae
+Resistant,573,16,>16,MIC,EUCAST,mg/L,Klebsiella pneumoniae KpMVR1,573.93176,>,meropenem,,16.0,right,4.0,R,1.0,Klebsiella pneumoniae
+Resistant,573,16,>16,MIC,EUCAST,mg/L,Klebsiella pneumoniae KpMVS1,573.93177,>,meropenem,,16.0,right,4.0,R,1.0,Klebsiella pneumoniae
+Resistant,573,16,==16,MIC,EUCAST,mg/L,Klebsiella pneumoniae KpMVS2,573.93175,==,meropenem,,16.0,,4.0,R,1.0,Klebsiella pneumoniae
+Resistant,573,32,>32,MIC,EUCAST,mg/L,Klebsiella pneumoniae KP2208062,573.93247,>,meropenem,,32.0,right,5.0,R,1.0,Klebsiella pneumoniae
+Resistant,573,32,>32,MIC,EUCAST,mg/L,Klebsiella pneumoniae KP2303229,573.93248,>,meropenem,,32.0,right,5.0,R,1.0,Klebsiella pneumoniae
+Resistant,573,32,>32,MIC,EUCAST,mg/L,Klebsiella pneumoniae KP1908981,573.93252,>,meropenem,,32.0,right,5.0,R,1.0,Klebsiella pneumoniae
+Resistant,573,32,>32,MIC,EUCAST,mg/L,Klebsiella pneumoniae KP2208042,573.93249,>,meropenem,,32.0,right,5.0,R,1.0,Klebsiella pneumoniae
+Resistant,573,32,>32,MIC,EUCAST,mg/L,Klebsiella pneumoniae B20351,573.93253,>,meropenem,,32.0,right,5.0,R,1.0,Klebsiella pneumoniae
+Resistant,573,32,>32,MIC,EUCAST,mg/L,Klebsiella pneumoniae KP2006286,573.93251,>,meropenem,,32.0,right,5.0,R,1.0,Klebsiella pneumoniae

@@ -1,0 +1,27 @@
+{
+  "_note": "Rule-based genotype->phenotype calls, the logic ResFinder 4 applies: if an isolate carries an enzyme whose class is known to cover a drug, the isolate is called resistant to that drug, regardless of copy number, promoter context or porin state. Those omissions are exactly what this project tests. Classes follow the beta-lactamase literature and the AMRFinderPlus/ResFinder class assignments.",
+  "_drug_codes": {
+    "piperacillin-tazobactam": "TZP",
+    "amoxicillin-clavulanic acid": "AMC",
+    "cefepime": "FEP",
+    "ceftazidime": "CAZ",
+    "ertapenem": "ETP",
+    "meropenem": "MEM"
+  },
+  "class_confers": {
+    "narrow_spectrum": ["amoxicillin-clavulanic acid"],
+    "inhibitor_resistant": ["amoxicillin-clavulanic acid", "piperacillin-tazobactam"],
+    "esbl": ["ceftazidime", "cefepime", "amoxicillin-clavulanic acid", "piperacillin-tazobactam"],
+    "plasmid_ampc": ["ceftazidime", "cefepime", "amoxicillin-clavulanic acid", "piperacillin-tazobactam"],
+    "carbapenemase": ["ertapenem", "meropenem", "ceftazidime", "cefepime", "piperacillin-tazobactam", "amoxicillin-clavulanic acid"],
+    "oxa48_like": ["ertapenem", "meropenem", "piperacillin-tazobactam", "amoxicillin-clavulanic acid"]
+  },
+  "_class_note": {
+    "narrow_spectrum": "TEM-1/SHV-1 type penicillinases; inhibited by clavulanate, so cephalosporins are untouched",
+    "inhibitor_resistant": "IRT TEM variants and OXA-1; defeat the inhibitor but not the oxyimino cephalosporins",
+    "esbl": "CTX-M and ESBL SHV/TEM variants; hydrolyse oxyimino cephalosporins",
+    "plasmid_ampc": "CMY/DHA/FOX type; cephalosporinases not inhibited by clavulanate",
+    "carbapenemase": "KPC, NDM, VIM, IMP; hydrolyse carbapenems",
+    "oxa48_like": "OXA-48/181/232/244; strong carbapenem hydrolysis but weak against cephalosporins, so kept apart from the other carbapenemases"
+  }
+}

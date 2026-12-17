@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# fetched annotation, re-downloadable from NCBI by scripts/03
+data/gff/
+
+# large intermediate pulls kept out of version control
+data/raw/bvbrc_mic_raw.csv
+data/raw/bvbrc_genome_meta.csv
+data/raw/complete_assembly_inventory.csv
+
+# porin reference proteins, refetched by scripts/03 when absent
+data/raw/porin_references.fasta

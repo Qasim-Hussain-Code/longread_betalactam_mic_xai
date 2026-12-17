@@ -1,0 +1,51 @@
+species,drug,test,feature,label,n,stat,p,is_control,note
+Klebsiella pneumoniae,CAZ,spearman,max_family_copies,highest copy count of any bla family,108,0.296,0.0018981871882403055,False,
+Klebsiella pneumoniae,CAZ,spearman,n_bla_total,total beta-lactamase genes,108,0.654,1.5846169593702897e-14,False,
+Klebsiella pneumoniae,CAZ,spearman,n_bla_plasmid,plasmid-borne beta-lactamase genes,108,0.613,1.8298850223169488e-12,False,
+Klebsiella pneumoniae,CAZ,spearman,n_isecp1_upstream,bla genes with ISEcp1 within 500 bp,108,0.275,0.003929807270166447,False,
+Klebsiella pneumoniae,CAZ,spearman,n_bla_with_is_upstream,bla genes with any IS within 500 bp,108,0.725,7.124552758246615e-19,False,
+Klebsiella pneumoniae,CAZ,spearman,n_porins_lost,major porins not intact,108,0.092,0.3457127160698972,False,
+Klebsiella pneumoniae,CAZ,spearman,n_bla_truncated,truncated bla ORFs,108,0.246,0.010169431476409876,False,
+Klebsiella pneumoniae,CAZ,mannwhitney,n_porins_lost,porin loss (>=1 not intact),108,0.0,0.504243999153086,False,"median log2MIC diff, n_with=78"
+Klebsiella pneumoniae,CAZ,mannwhitney,n_isecp1_upstream,ISEcp1 upstream of a bla,108,4.0,0.008050753058334465,False,"median log2MIC diff, n_with=45"
+Klebsiella pneumoniae,CAZ,mannwhitney,n_bla_truncated,a truncated bla ORF,108,2.0,0.01104946218400457,False,"median log2MIC diff, n_with=6"
+Klebsiella pneumoniae,ETP,spearman,max_family_copies,highest copy count of any bla family,32,0.502,0.0034020892630164997,False,
+Klebsiella pneumoniae,ETP,spearman,n_bla_total,total beta-lactamase genes,32,0.617,0.00016904222178672055,False,
+Klebsiella pneumoniae,ETP,spearman,n_bla_plasmid,plasmid-borne beta-lactamase genes,32,0.591,0.00036398905362451206,False,
+Klebsiella pneumoniae,ETP,spearman,n_isecp1_upstream,bla genes with ISEcp1 within 500 bp,32,0.227,0.21186607046721692,False,
+Klebsiella pneumoniae,ETP,spearman,n_bla_with_is_upstream,bla genes with any IS within 500 bp,32,0.683,1.6341428775949203e-05,False,
+Klebsiella pneumoniae,ETP,spearman,n_porins_lost,major porins not intact,32,0.222,0.22126372839075345,False,
+Klebsiella pneumoniae,ETP,spearman,n_bla_truncated,truncated bla ORFs,32,0.126,0.4925281159832584,False,
+Klebsiella pneumoniae,ETP,mannwhitney,n_porins_lost,porin loss (>=1 not intact),32,0.0,0.8691340800329016,False,"median log2MIC diff, n_with=24"
+Klebsiella pneumoniae,ETP,mannwhitney,n_isecp1_upstream,ISEcp1 upstream of a bla,32,0.0,0.4609970760737159,False,"median log2MIC diff, n_with=16"
+Klebsiella pneumoniae,ETP,mannwhitney,n_bla_truncated,a truncated bla ORF,32,0.0,0.5027272378730328,False,"median log2MIC diff, n_with=6"
+Klebsiella pneumoniae,FEP,spearman,max_family_copies,highest copy count of any bla family,68,0.002,0.9866291864203391,False,
+Klebsiella pneumoniae,FEP,spearman,n_bla_total,total beta-lactamase genes,68,0.247,0.04221664772080942,False,
+Klebsiella pneumoniae,FEP,spearman,n_bla_plasmid,plasmid-borne beta-lactamase genes,68,0.255,0.03583471391861381,False,
+Klebsiella pneumoniae,FEP,spearman,n_isecp1_upstream,bla genes with ISEcp1 within 500 bp,68,0.14,0.25323153518333735,False,
+Klebsiella pneumoniae,FEP,spearman,n_bla_with_is_upstream,bla genes with any IS within 500 bp,68,0.118,0.33729185700559206,False,
+Klebsiella pneumoniae,FEP,spearman,n_porins_lost,major porins not intact,68,0.119,0.3337945631253495,False,
+Klebsiella pneumoniae,FEP,spearman,n_bla_truncated,truncated bla ORFs,68,0.15,0.22151012128086212,False,
+Klebsiella pneumoniae,FEP,mannwhitney,n_porins_lost,porin loss (>=1 not intact),68,0.0,0.7816839136361243,False,"median log2MIC diff, n_with=46"
+Klebsiella pneumoniae,FEP,mannwhitney,n_isecp1_upstream,ISEcp1 upstream of a bla,68,0.0,0.1676167289266054,False,"median log2MIC diff, n_with=42"
+Klebsiella pneumoniae,FEP,mannwhitney,n_bla_truncated,a truncated bla ORF,68,0.0,0.22488760455910628,False,"median log2MIC diff, n_with=6"
+Klebsiella pneumoniae,MEM,spearman,max_family_copies,highest copy count of any bla family,39,-0.009,0.956967267749592,False,
+Klebsiella pneumoniae,MEM,spearman,n_bla_total,total beta-lactamase genes,39,0.191,0.24367330311486404,False,
+Klebsiella pneumoniae,MEM,spearman,n_bla_plasmid,plasmid-borne beta-lactamase genes,39,0.219,0.17993651200075442,False,
+Klebsiella pneumoniae,MEM,spearman,n_isecp1_upstream,bla genes with ISEcp1 within 500 bp,39,-0.109,0.5095206747394505,False,
+Klebsiella pneumoniae,MEM,spearman,n_bla_with_is_upstream,bla genes with any IS within 500 bp,39,0.298,0.06565328682382837,False,
+Klebsiella pneumoniae,MEM,spearman,n_porins_lost,major porins not intact,39,0.313,0.052309793579899254,False,
+Klebsiella pneumoniae,MEM,spearman,n_bla_truncated,truncated bla ORFs,39,0.247,0.12903915831541182,False,
+Klebsiella pneumoniae,MEM,mannwhitney,n_porins_lost,porin loss (>=1 not intact),39,0.0,0.3460661956588851,False,"median log2MIC diff, n_with=33"
+Klebsiella pneumoniae,MEM,mannwhitney,n_isecp1_upstream,ISEcp1 upstream of a bla,39,0.0,0.3000388798032274,False,"median log2MIC diff, n_with=17"
+Klebsiella pneumoniae,MEM,mannwhitney,n_bla_truncated,a truncated bla ORF,39,0.0,0.13259927418056236,False,"median log2MIC diff, n_with=7"
+Klebsiella pneumoniae,TZP,spearman,max_family_copies,highest copy count of any bla family,105,0.535,4.1673301905584715e-09,False,
+Klebsiella pneumoniae,TZP,spearman,n_bla_total,total beta-lactamase genes,105,0.67,5.671089550056322e-15,False,
+Klebsiella pneumoniae,TZP,spearman,n_bla_plasmid,plasmid-borne beta-lactamase genes,105,0.624,1.117853975151719e-12,False,
+Klebsiella pneumoniae,TZP,spearman,n_isecp1_upstream,bla genes with ISEcp1 within 500 bp,105,0.248,0.010669572055430844,False,
+Klebsiella pneumoniae,TZP,spearman,n_bla_with_is_upstream,bla genes with any IS within 500 bp,105,0.677,2.22076052904584e-15,False,
+Klebsiella pneumoniae,TZP,spearman,n_porins_lost,major porins not intact,105,0.051,0.6066493370105988,False,
+Klebsiella pneumoniae,TZP,spearman,n_bla_truncated,truncated bla ORFs,105,0.28,0.0037593982831203247,False,
+Klebsiella pneumoniae,TZP,mannwhitney,n_porins_lost,porin loss (>=1 not intact),105,-1.0,0.1931453888143363,False,"median log2MIC diff, n_with=75"
+Klebsiella pneumoniae,TZP,mannwhitney,n_isecp1_upstream,ISEcp1 upstream of a bla,105,1.0,0.04252796744806134,False,"median log2MIC diff, n_with=43"
+Klebsiella pneumoniae,TZP,mannwhitney,n_bla_truncated,a truncated bla ORF,105,3.0,0.004332813165489846,False,"median log2MIC diff, n_with=6"

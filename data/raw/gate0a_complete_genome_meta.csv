@@ -1,0 +1,28 @@
+sequencing_platform,genome_id,genome_name,collection_year,chromosomes,sra_accession,taxon_id,biosample_accession,plasmids,genome_length,mlst,contigs,genome_status,isolation_country,bioproject_accession,assembly_method,assembly_accession
+PacBio RSII,562.114625,Escherichia coli AR_0006,,1.0,,562,SAMN04014847,3.0,5354275,MLST.ecoli_achtman_4.405,4,Complete,,PRJNA292901,canu v. 1.6,GCA_002787215.1
+PacBio RSII,562.114626,Escherichia coli AR_0014,,1.0,,562,SAMN04014855,2.0,5045701,MLST.ecoli_achtman_4.167,3,Complete,,PRJNA292901,HGAP v. 2.3,GCA_002787315.1
+PacBio RSII,562.114630,Escherichia coli AR_0015,,1.0,,562,SAMN04014856,3.0,5384212,MLST.ecoli_achtman_4.405,4,Complete,,PRJNA292901,HGAP v. 2.3,GCA_002788115.1
+PacBio RSII,562.114631,Escherichia coli AR_0011,,1.0,,562,SAMN04014852,3.0,5172880,MLST.ecoli_achtman_4.167,4,Complete,,PRJNA292901,canu v. 1.6,GCA_002788295.1
+PacBio RSII,562.114632,Escherichia coli AR_0019,,1.0,,562,SAMN04014860,1.0,4720657,MLST.ecoli_achtman_4.448,2,Complete,,PRJNA292901,canu v. 1.6,GCA_002796445.1
+PacBio RSII,562.114633,Escherichia coli AR_0017,,1.0,,562,SAMN04014858,1.0,5139469,MLST.ecoli_achtman_4.144,2,Complete,,PRJNA292901,HGAP v. 2.3,GCA_002796585.1
+Illumina NovaSeq,562.184209,Escherichia coli RX24,2024.0,1.0,,562,SAMN46815208,2.0,4883370,MLST.ecoli_achtman_4.-,3,Complete,China,PRJNA1223317,Canu v. v1.5,GCA_051122695.1
+Illumina NovaSeq,562.184211,Escherichia coli JB2,2024.0,1.0,,562,SAMN46814670,4.0,6081559,MLST.ecoli_achtman_4.20,5,Complete,China,PRJNA1223317,Canu v. v1.5,GCA_051122675.1
+Illumina NovaSeq,562.184212,Escherichia coli CD45,2024.0,1.0,,562,SAMN46815084,4.0,5915181,MLST.ecoli_achtman_4.328,5,Complete,China,PRJNA1223317,Canu v. v1.5,GCA_051122685.1
+Illumina NovaSeq,562.184502,Escherichia coli C1,2023.0,1.0,,562,SAMN46813835,2.0,4942188,MLST.ecoli_achtman_4.10,3,Complete,China,PRJNA1223317,Canu v. 2.2,GCA_049194305.1
+Illumina MiSeq; Oxford Nanopore MinION,562.184587,Escherichia coli EC1908157,2019.0,1.0,,562,SAMN46544987,4.0,5225776,MLST.ecoli_achtman_4.8346,5,Complete,Ireland,PRJNA1219142,Unicycler v. 0.5.0,
+Illumina MiSeq; Oxford Nanopore MinION,562.184588,Escherichia coli EC2202095,2022.0,1.0,,562,SAMN46544988,8.0,5569735,MLST.ecoli_achtman_4.405,9,Complete,Ireland,PRJNA1219142,Unicycler v. 0.5.0,
+Illumina MiSeq; Oxford Nanopore MinION,562.184589,Escherichia coli B19695,2019.0,1.0,,562,SAMN46544985,2.0,5471027,MLST.ecoli_achtman_4.38,3,Complete,Ireland,PRJNA1219142,Unicycler v. 0.5.0,
+PacBio Sequel,562.88799,Escherichia coli strain OSUCMP42NDM,2019.0,1.0,,562,SAMN23219802,6.0,5044621,MLST.ecoli_achtman_4.4450,7,Complete,USA,PRJNA741538,HGAP v. 4,GCA_020985225.1
+Oxford Nanopore MinION; Illumina MiSeq,573.51850,Klebsiella pneumoniae HUM7199,2012.0,1.0,,573,SAMN26232717,2.0,5431736,MLST.Klebsiella_pneumoniae.307,3,Complete,Botswana,PRJNA810075,Trycycler v. 0.4.1; Flye v. 2.8.1; Raven,GCA_025782805.1
+PacBio,573.52166,Klebsiella pneumoniae 11,2013.0,1.0,,573,SAMN04448229,4.0,5805603,MLST.klebsiella.14,5,Complete,USA,PRJNA296771,HGAP v. v. 3,GCA_001709275.1
+PacBio,573.52167,Klebsiella pneumoniae 23,2014.0,1.0,,573,SAMN04448241,3.0,5483848,MLST.klebsiella.14,4,Complete,USA,PRJNA296771,HGAP v. v. 3,GCA_001709295.1
+Oxford Nanopore MinION,573.93175,Klebsiella pneumoniae KpMVS2,2020.0,1.0,,573,SAMN46778011,7.0,5767637,MLST.klebsiella.-,8,Complete,United Kingdom,PRJNA1084250,hybracter v. v0.5.0,
+Oxford Nanopore MinION,573.93176,Klebsiella pneumoniae KpMVR1,2021.0,1.0,,573,SAMN46778010,6.0,5460266,MLST.klebsiella.-,7,Complete,United Kingdom,PRJNA1084250,hybracter v. v0.5.0,
+Oxford Nanopore MinION,573.93177,Klebsiella pneumoniae KpMVS1,2021.0,1.0,,573,SAMN46778009,6.0,5572202,MLST.klebsiella.-,7,Complete,United Kingdom,PRJNA1084250,Raven v. v1.8.3,
+Illumina MiSeq; Oxford Nanopore MinION,573.93247,Klebsiella pneumoniae KP2208062,2022.0,1.0,,573,SAMN46544991,9.0,5343272,MLST.klebsiella.437,10,Complete,Ireland,PRJNA1219142,Unicycler v. 0.5.0,
+Illumina MiSeq; Oxford Nanopore MinION,573.93248,Klebsiella pneumoniae KP2303229,2023.0,1.0,,573,SAMN46544984,4.0,5923154,MLST.klebsiella.307,5,Complete,Ireland,PRJNA1219142,Unicycler v. 0.5.0,
+Illumina MiSeq; Oxford Nanopore MinION,573.93249,Klebsiella pneumoniae KP2208042,2022.0,1.0,,573,SAMN46544982,4.0,6175718,MLST.klebsiella.395,5,Complete,Ireland,PRJNA1219142,Unicycler v. 0.5.0,
+Illumina MiSeq; Oxford Nanopore MinION,573.93250,Klebsiella pneumoniae KP220931,2022.0,1.0,,573,SAMN46544983,3.0,5534796,MLST.klebsiella.11,4,Complete,Ireland,PRJNA1219142,Unicycler v. 0.5.0,
+Illumina MiSeq; Oxford Nanopore MinION,573.93251,Klebsiella pneumoniae KP2006286,2020.0,1.0,,573,SAMN46544980,4.0,5738536,MLST.klebsiella.16,5,Complete,Ireland,PRJNA1219142,Unicycler v. 0.5.0,
+Illumina MiSeq; Oxford Nanopore MinION,573.93252,Klebsiella pneumoniae KP1908981,2019.0,1.0,,573,SAMN46544979,6.0,5668054,MLST.klebsiella.423,7,Complete,Ireland,PRJNA1219142,Unicycler v. 0.5.0,
+Illumina MiSeq; Oxford Nanopore MinION,573.93253,Klebsiella pneumoniae B20351,2020.0,1.0,,573,SAMN46544977,7.0,5935839,MLST.klebsiella.147,8,Complete,Ireland,PRJNA1219142,Unicycler v. 0.5.0,
