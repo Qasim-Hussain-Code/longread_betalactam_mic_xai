@@ -1,25 +1,6 @@
-"""Work Package 1: short-read vs closed-assembly distortion audit.
-
-NOT RUN in the current results. It needs an assembler and an aligner that are
-not installed in this environment, and installing them was out of scope, so
-nothing downstream depends on it and no figure reports it.
-
-What it would do, for isolates that have both a closed assembly and public
-Illumina reads for the same BioSample:
-  1. assemble the reads (SPAdes or Shovill)
-  2. run the same feature extraction on the draft and on the closed assembly
-  3. report the three failure modes separately
-       a. beta-lactamase copy-number collapse: closed count vs draft count
-       b. upstream context truncation: bla genes within 500 bp of a contig edge
-       c. porin ORF fragmentation: a porin split across two contigs
-
-Why it cannot be faked from what is already here: a draft assembly has to be
-built from the reads. Comparing a closed genome against some other isolate's
-draft, or against a contig set chopped up in software, would not measure what
-short-read assembly actually does to these loci.
-
-Run `python scripts/02b_paired_sr_lr_audit.py --check` to see what is missing.
-"""
+"""What short reads do to these loci, next to the closed genome."""
+# needs SPAdes, BLAST and sra-tools
+# usage: python scripts/02b_paired_sr_lr_audit.py --check
 import argparse
 import shutil
 import sys
@@ -46,10 +27,10 @@ def check():
     if missing:
         print(f"missing {len(missing)} of {len(REQUIRED)} tools, so this audit cannot run.")
         print("install them in a conda environment (see environment.yml, commented block)")
-        print("and re-run. Until then work package 1 is reported as not done, not as a")
+        print("and re-run. Until then this audit is reported as not done, not as a")
         print("null result.")
         return 1
-    print("all tools present; the audit can be implemented against them.")
+    print("all tools present, so the audit can be built against them.")
     return 0
 
 

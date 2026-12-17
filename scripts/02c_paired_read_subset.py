@@ -1,9 +1,6 @@
-"""How many cohort isolates also have public Illumina reads?
-
-This sizes the paired short-read / long-read audit (work package 1) without
-running it: the audit needs an assembler, but counting which isolates could
-feed it needs only the SRA index.
-"""
+#!/usr/bin/env python
+# isolates that have both read types
+# usage: python scripts/02c_paired_read_subset.py
 import sys
 import time
 import xml.etree.ElementTree as ET
@@ -38,13 +35,8 @@ def _item(doc, name):
 
 
 def runs_for(accessions):
-    """-> {biosample: [ {run, platform, layout}, ... ]}
-
-    One query per isolate. Batching several BioSamples into one esearch is
-    faster but the summaries come back without a BioSample field, so there is
-    no way to tell whose runs are whose; the per-isolate loop keeps the mapping
-    exact.
-    """
+    # -> {biosample: [{run, platform, layout}]}
+    # one query each, batching loses the biosample
     out = defaultdict(list)
     for n, acc in enumerate(accessions, 1):
         r = _req("GET", f"{EUTILS}/esearch.fcgi",
@@ -54,7 +46,7 @@ def runs_for(accessions):
             s = _req("POST", f"{EUTILS}/esummary.fcgi",
                      data={"db": "sra", "id": ",".join(uids), "retmode": "xml"})
             for doc in ET.fromstring(s.content).iter("DocSum"):
-                # both fields are xml escaped inside the summary
+                # both fields are xml escaped
                 try:
                     e = ET.fromstring(f"<root>{_item(doc, 'ExpXml')}</root>")
                 except ET.ParseError:

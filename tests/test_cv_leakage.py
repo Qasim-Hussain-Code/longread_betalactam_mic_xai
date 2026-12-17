@@ -23,8 +23,7 @@ def test_every_isolate_is_tested_once():
 
 
 def test_random_folds_do_leak_lineages():
-    # this is the point of the comparison, so assert the inflated split really
-    # is inflated rather than quietly identical
+    # check the random split really does leak
     y = np.array([0, 1] * 20)
     groups = np.repeat(np.arange(8), 5)
     leaked = any(

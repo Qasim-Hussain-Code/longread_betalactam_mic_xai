@@ -1,10 +1,6 @@
-"""Gate 0A: is there a real cohort of closed genomes with quantitative beta-lactam MICs?
-
-Pulls every MIC record BV-BRC holds for the six target drugs in E. coli and
-K. pneumoniae, keeps the ones whose genome is a complete assembly, and prints
-the counts that decide whether the rest of the project is worth building.
-Writes nothing but real API output.
-"""
+#!/usr/bin/env python
+# can BV-BRC alone supply the cohort
+# usage: python scripts/00_source_audit_bvbrc.py
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path

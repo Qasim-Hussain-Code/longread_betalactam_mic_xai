@@ -11,7 +11,7 @@ from longread_betalactam_mic_xai import phylo_splits as ps  # noqa: E402
 
 def test_essential_agreement_counts_one_dilution():
     truth = np.array([0.0, 1.0, 2.0, 3.0])
-    # errors of 0, 1, 1 and 2 doubling dilutions -> three of four agree
+    # errors of 0, 1, 1 and 2
     pred = np.array([0.0, 2.0, 1.0, 5.0])
     assert mx.essential_agreement(truth, pred) == 0.75
 
@@ -35,8 +35,7 @@ def test_ece_catches_confident_and_wrong():
 
 
 def test_no_leakage_imputer_is_fitted_per_fold():
-    # a feature whose test-fold values are wild must not shift the training
-    # fold's imputation; fit on train only, then transform test
+    # test values must not shift the fit
     rng = np.random.default_rng(0)
     X = rng.normal(size=(60, 4))
     X[:30, 0] = 1000.0
@@ -71,12 +70,10 @@ def test_bootstrap_ci_brackets_the_mean():
 
 
 def test_shap_names_stay_aligned_when_a_column_is_all_missing():
-    # the bug this guards: SimpleImputer drops all-NaN columns, so the fitted
-    # matrix is narrower than the name list and every attribution after the
-    # gap lands on the wrong feature
+    # dropped columns used to shift names
     rng = np.random.default_rng(0)
     X = rng.normal(size=(40, 6))
-    X[:, 2] = np.nan          # a porin column absent for this species
+    X[:, 2] = np.nan          # a porin absent in this species
     X[:, 5] = np.nan
     y = np.array([0, 1] * 20)
     X[y == 1, 0] += 2.0
@@ -85,8 +82,8 @@ def test_shap_names_stay_aligned_when_a_column_is_all_missing():
     rows = mx.cv_shap(X, y, folds, names)
     assert rows, "no SHAP values came back"
     got = {r["feature"] for r in rows}
-    # the dropped columns must not appear, and nothing may be misnamed
+    # dropped columns must not appear
     assert got <= set(names)
     assert "f2" not in got and "f5" not in got
-    # the informative feature must be among those explained
+    # the real feature must be there
     assert "f0" in got

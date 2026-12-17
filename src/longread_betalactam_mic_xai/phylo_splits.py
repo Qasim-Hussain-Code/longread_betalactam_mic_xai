@@ -1,22 +1,17 @@
-"""Cross-validation splits, both the honest kind and the inflated kind.
-
-Random CV on bacterial genomes leaks: near-clonal isolates land in train and
-test at once, so the model is partly scored on genomes it has already seen.
-Blocking by lineage removes that. Both are reported side by side, and the gap
-between them is the leakage estimate.
-"""
+# the two splits, random and blocked
+# the gap between them is the leakage
 import numpy as np
 from sklearn.model_selection import GroupKFold, StratifiedKFold
 
 
 def random_folds(y, n_splits=5, seed=0):
-    """Stratified random CV: the optimistic number, kept only for comparison."""
+    # the optimistic split, for comparison only
     skf = StratifiedKFold(n_splits=n_splits, shuffle=True, random_state=seed)
     return list(skf.split(np.zeros(len(y)), y))
 
 
 def blocked_folds(y, groups, n_splits=5):
-    """GroupKFold on lineage, so no lineage is ever split across the boundary."""
+    # no lineage crosses the fold boundary
     groups = np.asarray(groups)
     n_groups = len(set(groups))
     if n_groups < n_splits:
@@ -26,7 +21,7 @@ def blocked_folds(y, groups, n_splits=5):
 
 
 def usable_folds(folds, y, min_per_class=1):
-    """Drops folds whose test side has only one class, which makes AUROC undefined."""
+    # drop folds with one class in test
     y = np.asarray(y)
     out = []
     for tr, te in folds:
@@ -41,11 +36,8 @@ def usable_folds(folds, y, min_per_class=1):
 
 
 def singleton_fraction(groups):
-    """How much lineage blocking can actually bite.
-
-    If almost every isolate is its own lineage, blocked CV degenerates into
-    random CV and the comparison means nothing, so this gets reported.
-    """
+    # how much blocking can bite
+    # all singletons means no blocking
     groups = list(groups)
     counts = {}
     for g in groups:
@@ -55,12 +47,8 @@ def singleton_fraction(groups):
 
 
 def permute_within(y, groups=None, rng=None):
-    """Shuffles labels for the negative control.
-
-    Shuffling inside lineage blocks keeps the group structure intact, so the
-    control answers 'can the model do better than lineage alone?' rather than
-    the easier 'can it beat nothing at all?'.
-    """
+    # shuffle labels for the negative control
+    # shuffled inside the blocks
     rng = rng or np.random.default_rng()
     y = np.asarray(y)
     if groups is None:

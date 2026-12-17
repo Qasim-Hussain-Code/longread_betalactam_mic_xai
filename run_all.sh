@@ -1,9 +1,7 @@
 #!/usr/bin/env bash
-# Runs every stage in order and records what each one cost.
-#
-# Stages are skipped when their output is already there; --force runs them
-# again and --from NN starts part way through. Stage 03 downloads an annotation
-# per genome and is the slow one, so its cache in data/gff is worth keeping.
+# run every stage and time it
+# step 03 is slow, keep its cache
+# usage: bash run_all.sh [--force] [--from NN]
 set -uo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -18,24 +16,25 @@ usage() {
     cat <<'EOF'
 usage: bash run_all.sh [--force] [--from NN] [--help]
 
-  --force     run a stage even when its output exists
+  --force     run a stage even when its output is already there
   --from NN   start at this stage (01, 02, 02c, 03, qc, gate, 04, 05, 99)
   --help      this message
 
 stages:
-  00   audit BV-BRC as a cohort source (optional, writes no pipeline input)
-  01   fetch the cohort: closed genomes with a quantitative MIC
-  02   assign MLST lineage blocks for the phylogeny-blocked split
-  02c  size the subset that has both Illumina and long reads
-  03   extract the mechanism feature matrix from genome annotation
-  qc   measure the annotation-vintage confound
-  gate Gate 0 report, the pass or fail decision
-  04   ablation ladder, controls and SHAP (provisional, see results/README.md)
+  00   check whether BV-BRC alone can supply the cohort, not part of the run
+  01   the cohort, closed genomes with a quantitative MIC
+  02   lineage blocks for the blocked split
+  02c  how many isolates have both Illumina and long reads
+  03   the mechanism features, from the genome annotation
+  qc   how much of the signal is the annotation
+  gate the gate report, pass or fail
+  04   ablation ladder, controls and SHAP, see results/README.md first
   05   figures
   99   provenance record
 EOF
 }
 
+################## read the options ##################
 while [ $# -gt 0 ]; do
     case "$1" in
         --force) FORCE=1; shift ;;
@@ -48,7 +47,7 @@ done
 SUMMARY="logs/summary.tsv"
 [ -f "$SUMMARY" ] || printf "stage\tseconds\tstatus\tfinished\n" > "$SUMMARY"
 
-# with no --from, every stage is in play from the first one
+# no --from, start at the first
 started=1
 [ -n "$FROM" ] && started=0
 
@@ -75,6 +74,7 @@ run_stage() {
     echo "[$tag] done in $((t1 - t0)) s"
 }
 
+################## run the stages ##################
 run_stage 01  scripts/01_fetch_cohort.py        data/raw/cohort_mic_long.csv
 run_stage 02  scripts/02_lineage_groups.py      data/raw/lineage_groups.csv
 run_stage 02c scripts/02c_paired_read_subset.py results/tables/paired_read_subset.csv

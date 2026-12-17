@@ -1,17 +1,6 @@
-"""GATE 0: is this study feasible on real data, and is there any signal?
-
-Gate 0A  cohort counts per species and drug, from the fetched cohort table
-Gate 0B  baseline rule-caller discordance, and univariate association between
-         each mechanism feature and the measured MIC
-
-Pass criteria, checked and printed explicitly at the end:
-  (a) at least two target drugs with >= 25 non-susceptible and >= 25 susceptible
-  (b) baseline rule-caller discordance >= 12 per cent on those drugs
-  (c) a measurable univariate signal (p < 0.05, or a clear effect direction)
-      from dosage, IS/promoter context, or porin loss
-
-Nothing here is modelled or fitted; it is counting and rank statistics only.
-"""
+"""Is the study worth building: cohort counts, rule errors, mechanism signal."""
+# counting and rank tests, nothing fitted
+# usage: python scripts/gate0_feasibility.py [--min-frac-named F] [--min-year Y]
 import argparse
 import sys
 from pathlib import Path
@@ -51,14 +40,8 @@ BINARY = [
 
 
 def load(min_frac_named=None, min_year=None):
-    """Cohort joined to features, optionally restricted to comparable annotations.
-
-    The restriction exists because the deposited annotations are not comparable
-    across this cohort: the share of CDS carrying a gene name runs from 2 per
-    cent to 86 per cent, and that share tracks the MIC more strongly than any
-    mechanism does. Restricting to a homogeneous band is the only mitigation
-    available without re-annotating every genome from scratch.
-    """
+    # the cohort joined to its features
+    # the two filters keep only comparable annotations
     cohort = pd.read_csv(RAW / "cohort_mic_long.csv", low_memory=False)
     feats = pd.read_csv(RAW / "features_isolate.csv", low_memory=False)
 
@@ -223,12 +206,8 @@ def gate0b_signal(df):
 
 
 def confound_tests(df):
-    """Annotation richness and vintage against MIC, on whichever cohort is in play.
-
-    Recomputed here rather than read from a file, because a restricted cohort
-    has to be re-tested: carrying over the full cohort's confound numbers would
-    make a restriction look effective when it had not been checked.
-    """
+    # annotation richness and vintage against MIC
+    # recomputed, a restricted cohort needs testing again
     rows = []
     uniq = df.drop_duplicates(["biosample", "drug_code"]).copy()
     uniq["year"] = pd.to_numeric(
@@ -251,13 +230,8 @@ def confound_tests(df):
 
 
 def annotation_qc(feats):
-    """Is a porin 'absent' call driven by biology or by an old annotation?
-
-    Assemblies here span more than a decade of annotation vintages, and an
-    older run may simply never have called the gene. If absent-calls pile up in
-    the older annotations, porin loss is partly an artefact and has to be
-    reported that way.
-    """
+    # porin absence against annotation age
+    # an old run may miss the gene
     print("\n" + "=" * 78)
     print("QC  annotation vintage vs porin calls")
     print("=" * 78)
@@ -297,7 +271,7 @@ def annotation_qc(feats):
             gap = absent.median_annotation_year.median() - intact.median_annotation_year.median()
             print(f"\n  median annotation year, absent minus intact: {gap:+.0f} years")
             if abs(gap) >= 3:
-                print("  WARNING: absent-calls skew to a different annotation era; "
+                print("  WARNING: absent-calls skew to a different annotation era, "
                       "treat porin absence as partly an annotation artefact")
             else:
                 print("  no large vintage skew between absent and intact calls")
@@ -325,8 +299,7 @@ def verdict(cohort_tbl, pooled_tbl, disc_tbl, sig_tbl, confound_tbl=None):
     n_sig = 0 if sig_tbl.empty else int(((sig_tbl.p < 0.05) & (~sig_tbl.is_control)).sum())
     print(f"\n(c) univariate mechanism signals with p<0.05    : {n_sig}")
 
-    # (d) the controls have to be null, or (c) means nothing. A housekeeping
-    # copy count that predicts MIC is not biology; it is the annotation.
+    # the controls have to be null
     n_ctl = 0 if sig_tbl.empty else int(sig_tbl.is_control.sum())
     n_ctl_sig = 0 if sig_tbl.empty else int(
         ((sig_tbl.p < 0.05) & sig_tbl.is_control).sum()
@@ -350,8 +323,8 @@ def verdict(cohort_tbl, pooled_tbl, disc_tbl, sig_tbl, confound_tbl=None):
     if confound_tbl is not None and not confound_tbl.empty:
         n_conf_sig = int((confound_tbl.p < 0.05).sum())
     if n_ctl == 0:
-        # the housekeeping counts went constant, so they carry no information
-        # either way; the annotation-confound tests have to decide (d) instead
+        # constant counts tell us nothing
+        # so the confound tests decide
         crit_d = confound_tbl is not None and not confound_tbl.empty and n_conf_sig == 0
         print("    note: housekeeping controls were constant and could not be tested,"
               " so (d) rests on the annotation-confound tests")
@@ -371,7 +344,7 @@ def verdict(cohort_tbl, pooled_tbl, disc_tbl, sig_tbl, confound_tbl=None):
         print("  here is derived from each genome's deposited annotation, and those")
         print("  annotations are not comparable across the cohort. Uniform")
         print("  re-annotation of all genomes with one tool and one database")
-        print("  version is required before work package 3 is run.")
+        print("  version is required before any of this is modelled.")
     else:
         print("\n  GATE 0: DOES NOT PASS")
     return {"a": crit_a, "b": crit_b, "c": crit_c, "d": crit_d}

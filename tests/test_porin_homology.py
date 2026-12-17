@@ -1,9 +1,5 @@
-"""Homology-based porin assignment, with sequences injected rather than fetched.
-
-No network: fetch_references and fetch_proteins are the only parts that talk to
-NCBI, and they are not exercised here. What is tested is the decision logic that
-turns alignments into intact / truncated / absent.
-"""
+# porins by protein identity, sequences passed in
+# no network, just the calling logic
 import sys
 from pathlib import Path
 
@@ -12,7 +8,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from longread_betalactam_mic_xai import genome_features as gf  # noqa: E402
 from longread_betalactam_mic_xai import porin_homology as ph  # noqa: E402
 
-# two deliberately different 200-mers standing in for the two porins
+# two different 200-mers, one per porin
 REF_A = ("MKVKVLSLLVPALLVAGAANAAEIYNKDGNKLDLYGKVDGLHYFSDNKDVDGDQTYMRLGF" * 4)[:200]
 REF_B = ("MKRNILAVIVPALLVAGTANAAEVYNKDGNKLDLYGKIDGLHYFSQNKGVDGDQTYMRIGI" * 4)[:200]
 
@@ -48,7 +44,7 @@ def test_exact_match_is_called_intact():
 
 
 def test_a_paralogue_below_the_floor_is_not_claimed():
-    # REF_A against the ompK36 slot sits well under 0.90
+    # this one sits well under the floor
     cands = [feat(protein_id="P1")]
     calls, _ = ph.assign(cands, {"P1": REF_A}, REFS, "Klebsiella pneumoniae", gf.is_broken)
     assert calls["ompK36"] == "absent"
@@ -71,7 +67,7 @@ def test_annotation_note_marks_truncation_even_at_full_length():
 
 
 def test_missing_sequence_cannot_be_called_present():
-    # a pseudogene has no translation, so no protein comes back for it
+    # a pseudogene has no protein
     cands = [feat(protein_id="P1")]
     calls, _ = ph.assign(cands, {}, REFS, "Klebsiella pneumoniae", gf.is_broken)
     assert calls == {"ompK35": "absent", "ompK36": "absent"}

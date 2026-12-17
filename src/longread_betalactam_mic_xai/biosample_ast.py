@@ -1,4 +1,4 @@
-# pulls the quantitative antibiogram table out of NCBI BioSample xml
+# the antibiogram table out of BioSample xml
 import time
 import xml.etree.ElementTree as ET
 
@@ -6,7 +6,7 @@ import requests
 
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
 
-# BioSample antibiogram tables use these headings
+# the headings BioSample uses
 COL_ALIASES = {
     "antibiotic": "antibiotic",
     "resistance phenotype": "phenotype",
@@ -28,7 +28,7 @@ def _post_ids(ids):
 
 
 def fetch_biosample_xml(accessions, api_key=None, tries=4):
-    """esearch+efetch BioSample records for a batch of SAMN accessions."""
+    # esearch then efetch, one batch
     term = " OR ".join(f"{a}[Accession]" for a in accessions)
     params = {"db": "biosample", "term": term, "retmax": str(len(accessions) * 2)}
     if api_key:
@@ -55,7 +55,7 @@ def fetch_biosample_xml(accessions, api_key=None, tries=4):
 
 
 def parse_antibiograms(xml_bytes):
-    """-> {biosample_accession: [ {antibiotic, value, sign, unit, method, ...}, ... ]}"""
+    # one list of drug rows per biosample
     if not xml_bytes:
         return {}
     root = ET.fromstring(xml_bytes)

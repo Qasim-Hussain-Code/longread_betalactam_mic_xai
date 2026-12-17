@@ -1,16 +1,7 @@
-"""QC: how much of the apparent signal is annotation vintage rather than biology?
-
-The housekeeping negative control failed: rpoB copy number correlated with MIC
-at rho ~ -0.44. rpoB is essential and present in every one of these genomes, so
-a count of zero means the annotation never labelled it, not that the gene is
-missing. The control was therefore measuring annotation completeness, and
-annotation completeness tracks resistance here because the resistant Klebsiella
-clones in this cohort were deposited years earlier than the susceptible ones.
-
-This script measures that confound directly: for a panel of genes every
-Enterobacterales genome must carry, it counts how many the annotation actually
-names, then tests that score against MIC. Reads only cached GFFs; no network.
-"""
+#!/usr/bin/env python
+# is the signal just the annotation
+# count named genes, test against MIC
+# usage: python scripts/qc_annotation_confound.py
 import re
 import sys
 from pathlib import Path
@@ -28,8 +19,7 @@ RAW = ROOT / "data" / "raw"
 GFF = ROOT / "data" / "gff"
 TABLES = ROOT / "results" / "tables"
 
-# genes no viable Enterobacterales genome can be without. Any that the
-# annotation fails to name is a naming gap, not a biological absence.
+# every genome has these
 ESSENTIAL = ["rpoB", "rpoA", "rpoC", "gyrA", "gyrB", "recA", "dnaA", "ftsZ",
              "rpsL", "groL", "tuf", "atpD", "infB", "pgi", "mdh"]
 
@@ -77,8 +67,7 @@ def main():
           f"{100*qc.frac_cds_named.median():.1f}%, "
           f"range {100*qc.frac_cds_named.min():.1f}-{100*qc.frac_cds_named.max():.1f}%")
 
-    # mechanism counts split by annotation era: if these differ, the features
-    # are measuring the annotation as much as the genome
+    # counts by era, these should not differ
     feats2 = feats.copy()
     feats2["year"] = pd.to_numeric(
         feats2.annotation_date.astype(str).str.extract(r"(\d{4})")[0], errors="coerce"

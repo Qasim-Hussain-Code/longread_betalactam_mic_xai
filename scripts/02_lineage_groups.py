@@ -1,13 +1,7 @@
-"""Assigns each isolate a lineage block for phylogeny-blocked cross-validation.
-
-Blocking unit is the MLST sequence type, which is the usual lineage unit for
-these two species. STs come from BV-BRC's own typing of the same assemblies,
-matched by BioSample. Anything untyped becomes its own block, which is the
-conservative choice: it can only make blocked CV harder, never easier.
-
-Prints the singleton fraction, because if most isolates are their own block the
-blocked split collapses into the random one and the comparison says nothing.
-"""
+#!/usr/bin/env python
+# step 02: a lineage block per isolate
+# the block is the MLST type
+# usage: python scripts/02_lineage_groups.py
 import re
 import sys
 from collections import Counter
@@ -49,8 +43,8 @@ def main():
     )
     print(f"BV-BRC genome records matched: {len(rows)}")
 
-    # one BioSample can map to several BV-BRC records (chromosome, plasmids);
-    # keep the first that actually carries a sequence type
+    # one biosample, several BV-BRC rows
+    # keep the first with a sequence type
     best = {}
     for r in rows:
         bs = r.get("biosample_accession")

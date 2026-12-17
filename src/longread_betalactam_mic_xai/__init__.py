@@ -1,3 +1,3 @@
-"""Mechanism-aware MIC prediction for beta-lactams in E. coli and K. pneumoniae."""
+# beta-lactam MIC prediction from closed genomes
 
 __version__ = "0.1.0"

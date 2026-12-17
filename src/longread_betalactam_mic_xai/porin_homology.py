@@ -1,18 +1,5 @@
-"""Identifies the major porins by protein homology, not by gene name.
-
-Why this exists: PGAP labels OmpK35 and OmpK36 in most K. pneumoniae assemblies
-as a bare "porin" with no gene name at all. Calling porin state from the gene
-name therefore returns 'absent' for almost every Klebsiella isolate, which is a
-species artefact rather than biology.
-
-So each genome's porin-like proteins are aligned against reference OmpK35,
-OmpK36, OmpF and OmpC sequences fetched from RefSeq, and assigned by identity.
-Biopython's aligner does the work; no external aligner is needed.
-
-Truncation is called from two independent signals:
-  - the annotation's own broken-ORF note (frameshifted, internal stop, ...)
-  - the protein being materially shorter than its reference
-"""
+# find the porins by protein identity
+# most Klebsiella files just say "porin"
 import re
 import time
 import xml.etree.ElementTree as ET
@@ -34,13 +21,11 @@ SPECIES_PORINS = {
     "Escherichia coli": ["ompF", "ompC"],
 }
 
-# a candidate must look like an outer-membrane porin before it is aligned
+# only align things that look like porins
 CANDIDATE_RE = re.compile(r"\bporin\b|^omp[A-Z0-9]|outer membrane protein", re.I)
 
-# A true OmpK36 matches the OmpK36 reference at 0.997 and the OmpK35 reference
-# at 0.62, so the two are cleanly separable. The floor sits at 0.90 because the
-# nearest paralogues (OmpK37 and friends) reach only ~0.79 and were being
-# mistaken for the real thing at a looser cut.
+# real OmpK36 hits 0.997, OmpK35 0.62
+# paralogues stop at 0.79, cut at 0.90
 MIN_IDENTITY = 0.90
 MIN_LENGTH_FRACTION = 0.90   # below this the protein is treated as truncated
 
@@ -72,7 +57,7 @@ def _parse_fasta(text):
 
 
 def fetch_references(cache_dir=None):
-    """Reference porin proteins from RefSeq, cached to disk after the first call."""
+    # reference porins, cached after the first call
     cache = Path(cache_dir) / "porin_references.fasta" if cache_dir else None
     if cache and cache.exists():
         return _parse_fasta(cache.read_text(encoding="utf-8"))
@@ -89,9 +74,8 @@ def fetch_references(cache_dir=None):
                          "retmode": "text"})
         seqs = [s for s in _parse_fasta(f.text).values() if s]
         if seqs:
-            # the first hit can be a partial or an odd variant, and a porin that
-            # short would make every real copy look truncated. Take the modal
-            # length, then the longest sequence at that length.
+            # the first hit is often a partial
+            # take the usual length instead
             lengths = [len(s) for s in seqs]
             modal = max(set(lengths), key=lengths.count)
             refs[porin] = max((s for s in seqs if len(s) == modal), key=len)
@@ -106,7 +90,7 @@ def fetch_references(cache_dir=None):
 
 
 def fetch_proteins(accessions, batch=150, pause=0.4):
-    """Protein sequences for a list of accessions, as {accession: sequence}."""
+    # sequences for a list of accessions
     out = {}
     accs = [a for a in accessions if a]
     for i in range(0, len(accs), batch):
@@ -120,7 +104,7 @@ def fetch_proteins(accessions, batch=150, pause=0.4):
 
 
 def candidates(feats):
-    """Porin-like CDS with a protein accession, from a parsed GFF."""
+    # porin-like CDS that have a protein id
     out = []
     for f in feats:
         if f["type"] not in {"CDS", "pseudogene"}:
@@ -147,7 +131,7 @@ def _aligner():
 
 
 def identity(aligner, a, b):
-    """Fraction of the shorter protein that aligns as an exact match."""
+    # matched fraction of the shorter protein
     if not a or not b:
         return 0.0
     try:
@@ -163,11 +147,8 @@ def identity(aligner, a, b):
 
 
 def assign(cands, seqs, refs, species, is_broken):
-    """-> {porin: 'intact'|'truncated'|'absent'} plus the evidence behind each call.
-
-    For each reference porin the best-matching protein in the genome is taken,
-    provided it clears the identity floor.
-    """
+    # best match per porin
+    # with the evidence behind it
     wanted = SPECIES_PORINS.get(species, [])
     aligner = _aligner()
     result, evidence = {}, []

@@ -1,8 +1,6 @@
-"""Records exactly what produced the results: sources, versions, counts, dates.
-
-Run last. Everything here is read off the machine and the fetched files, not
-typed in, so the record cannot drift from what actually ran.
-"""
+#!/usr/bin/env python
+# sources, versions and dates behind the results
+# usage: python scripts/99_provenance.py
 import json
 import platform
 import re

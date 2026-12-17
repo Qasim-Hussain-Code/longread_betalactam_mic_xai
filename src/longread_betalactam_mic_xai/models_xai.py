@@ -1,9 +1,5 @@
-"""The ablation ladder, its metrics, and the leakage-free fold loop.
-
-Every transform that learns anything from the data (imputation, scaling) is
-fitted inside the training fold only. Nothing is fitted on the full matrix
-before splitting, which is the usual way results in this field end up optimistic.
-"""
+# the ablation ladder and its metrics
+# fitted inside the training fold only
 import numpy as np
 from sklearn.ensemble import (
     HistGradientBoostingRegressor,
@@ -20,7 +16,7 @@ from sklearn.metrics import (
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 
-# the ladder: each rung adds one mechanism family to the one before it
+# each rung adds one feature family
 LADDER = {
     "M1_genes": ["gene"],
     "M2_dosage": ["gene", "dosage"],
@@ -31,13 +27,8 @@ LADDER = {
 
 def make_classifier(kind="gb", seed=0):
     if kind == "gb":
-        # A random forest, not boosting, because these strata are 40-170
-        # isolates: gradient boosting spent most of its time on per-fit setup
-        # rather than on learning, and the 100-fold permutation control then
-        # took 20 minutes a drug. The forest is about three times faster here,
-        # copes better with the small resistant classes, and TreeExplainer
-        # reads it directly. n_jobs stays at 1: on data this small the thread
-        # handoff costs more than the trees do.
+        # a forest, these strata are small
+        # boosting cost 20 minutes a drug
         model = RandomForestClassifier(
             n_estimators=200,
             min_samples_leaf=2,
@@ -46,7 +37,7 @@ def make_classifier(kind="gb", seed=0):
             n_jobs=1,
             random_state=seed,
         )
-        # trees take the raw numbers; only imputation is needed
+        # trees take the raw numbers
         return Pipeline([("impute", SimpleImputer(strategy="median")), ("model", model)])
     model = LogisticRegression(max_iter=5000, C=1.0, class_weight="balanced")
     return Pipeline(
@@ -72,7 +63,7 @@ def make_regressor(seed=0):
 
 
 def expected_calibration_error(y, p, bins=10):
-    """Mean gap between confidence and accuracy, over equal-width probability bins."""
+    # gap between confidence and accuracy
     y, p = np.asarray(y, float), np.asarray(p, float)
     edges = np.linspace(0, 1, bins + 1)
     ece = 0.0
@@ -85,11 +76,8 @@ def expected_calibration_error(y, p, bins=10):
 
 
 def essential_agreement(y_true_log2, y_pred_log2):
-    """Share of predictions within one two-fold dilution of the measured MIC.
-
-    EA is the accepted yardstick for a quantitative MIC method: on a log2 scale
-    'within one doubling dilution' is simply an absolute error of 1 or less.
-    """
+    # within one doubling dilution
+    # on log2, an error of 1
     y_true = np.asarray(y_true_log2, float)
     y_pred = np.asarray(y_pred_log2, float)
     ok = np.isfinite(y_true) & np.isfinite(y_pred)
@@ -120,7 +108,7 @@ def classification_metrics(y, p, threshold=0.5):
 
 
 def cv_predict_proba(X, y, folds, kind="gb", seed=0):
-    """Out-of-fold probabilities. The estimator never sees the test fold."""
+    # out of fold predictions
     X = np.asarray(X, float)
     y = np.asarray(y, int)
     oof = np.full(len(y), np.nan)
@@ -146,12 +134,8 @@ def cv_predict_regression(X, y_log2, folds, seed=0):
 
 
 def cv_shap(X, y, folds, feature_names, kind="gb", seed=0):
-    """SHAP values for held-out isolates only.
-
-    Explaining a model on the rows it was fitted to overstates how clean the
-    signal is, so each fold explains only its own test rows and the pieces are
-    concatenated.
-    """
+    # SHAP on held out rows only
+    # explaining the training rows flatters the signal
     import shap
 
     X = np.asarray(X, float)
@@ -162,8 +146,8 @@ def cv_shap(X, y, folds, feature_names, kind="gb", seed=0):
         clf.fit(X[tr], y[tr])
         imp = clf.named_steps["impute"]
         Xte = imp.transform(X[te])
-        # the imputer drops any column it saw no value for in this fold, so
-        # the names have to follow it or the attributions shift along
+        # the imputer drops all-empty columns
+        # the names have to follow
         names = feature_names
         if Xte.shape[1] != len(feature_names):
             kept = ~np.isnan(getattr(imp, "statistics_", np.zeros(len(feature_names))))
@@ -193,7 +177,7 @@ def cv_shap(X, y, folds, feature_names, kind="gb", seed=0):
 
 
 def bootstrap_ci(values, stat=np.mean, n=1000, alpha=0.05, seed=0):
-    """Percentile CI, so the headline numbers carry an interval rather than a point."""
+    # percentile interval, not a bare point
     rng = np.random.default_rng(seed)
     values = np.asarray(values, float)
     values = values[np.isfinite(values)]
@@ -207,7 +191,7 @@ def bootstrap_ci(values, stat=np.mean, n=1000, alpha=0.05, seed=0):
 
 
 def paired_bootstrap_delta(y, p_a, p_b, metric="resistant_f1", n=1000, seed=0):
-    """CI on metric(B) - metric(A) over the same isolates, resampled together."""
+    # interval on B minus A, same isolates
     rng = np.random.default_rng(seed)
     y = np.asarray(y, int)
     p_a, p_b = np.asarray(p_a, float), np.asarray(p_b, float)

@@ -1,10 +1,10 @@
-# talks to the BV-BRC solr api
+# the BV-BRC api
 import time
 import requests
 
 API = "https://www.bv-brc.org/api"
 
-# BV-BRC spells these its own way
+# BV-BRC uses slashes here
 TARGET_DRUGS = {
     "piperacillin/tazobactam": "TZP",
     "amoxicillin/clavulanic acid": "AMC",
@@ -23,7 +23,7 @@ def _get(table, query, tries=4):
         r = requests.get(url, timeout=300)
         if r.status_code == 200:
             return r.json()
-        # solr throws 500s when it is busy
+        # solr returns 500s when busy
         if attempt == tries - 1:
             raise RuntimeError(f"{r.status_code} on {table}: {r.text[:300]}")
         time.sleep(3 * (attempt + 1))
@@ -37,7 +37,7 @@ def count(table, query):
 
 
 def fetch_all(table, query, select=None, page=5000, cap=None):
-    # pages through a result set, solr caps each page at 25k
+    # page through, solr caps at 25k
     out = []
     start = 0
     sel = f"&select({','.join(select)})" if select else ""
@@ -60,7 +60,7 @@ def in_clause(field, values):
 
 
 def fetch_by_ids(table, field, ids, select=None, chunk=150):
-    # long id lists blow the url length limit, so batch them
+    # long id lists break the url
     out = []
     ids = list(ids)
     for i in range(0, len(ids), chunk):

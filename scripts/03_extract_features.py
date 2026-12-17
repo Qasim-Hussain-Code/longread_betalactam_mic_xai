@@ -1,11 +1,7 @@
-"""Work Package 2: the interpretable mechanism matrix, one row per isolate.
-
-Reads each isolate's PGAP annotation and records, for every beta-lactamase it
-carries: which family, how many copies, which replicon, whether the ORF is
-intact, and how far upstream the nearest IS sits. Then the porin state, and a
-housekeeping copy count that acts as a negative control. No k-mers, nothing
-opaque: every column names a mechanism.
-"""
+#!/usr/bin/env python
+# step 03: mechanism features per isolate
+# copies, replicon, IS distance, porins
+# usage: python scripts/03_extract_features.py
 import json
 import re
 import sys
@@ -30,8 +26,8 @@ FAMILIES = ["TEM", "SHV", "OXA", "CTX-M", "CMY", "DHA", "KPC", "NDM", "VIM", "IM
 CLASSES = ["narrow_spectrum", "inhibitor_resistant", "esbl", "plasmid_ampc",
            "carbapenemase", "oxa48_like"]
 
-# negative control: single-copy housekeeping genes. If the pipeline is sound
-# these counts carry no resistance signal, and SHAP should ignore them.
+# negative control, single copy genes
+# these should carry no signal at all
 HOUSEKEEPING = {"rpoB": r"\brpoB\b", "gyrB": r"\bgyrB\b", "recA": r"\brecA\b"}
 
 PORIN_CODE = {"intact": 0, "truncated": 1, "absent": 2}
@@ -60,12 +56,8 @@ HEADER_RE = {
 
 
 def header_fields(text):
-    """Annotation provenance from the GFF header.
-
-    Worth carrying: the broken-ORF notes this pipeline relies on for porin and
-    bla truncation calls come from the annotation, and older annotation runs
-    flag them less consistently.
-    """
+    # annotation source and date from the header
+    # the truncation calls lean on it
     out = {"annotation_source": "", "annotation_date": ""}
     for line in text.split("\n", 40)[:40]:
         if not line.startswith("#"):
@@ -84,11 +76,8 @@ def allele_names(feat):
 
 
 def porin_calls(feats, species, refs):
-    """Porin state, from the gene name where PGAP gives one and homology otherwise.
-
-    Most K. pneumoniae assemblies label OmpK35 and OmpK36 as a bare "porin", so
-    the name alone would mark them absent in almost every Klebsiella isolate.
-    """
+    # gene name first, then protein identity
+    # most Klebsiella files just say "porin"
     by_name = gf.porin_status(feats, species)
     calls, methods, evidence = {}, {}, []
     need = [p for p, state in by_name.items() if state == "absent"]
@@ -125,9 +114,7 @@ def features_for(accession, species, refs=None):
            **header_fields(text)}
 
     # --- replicon architecture -------------------------------------------
-    # seqs holds each replicon under both its GenBank and RefSeq accession, so
-    # the lookup works whichever the GFF uses; count by object identity to
-    # avoid seeing every replicon twice
+    # count by identity, each is keyed twice
     plasmids = {k for k, v in seqs.items() if v["kind"] == "plasmid"}
     unique = {id(v): v for v in seqs.values()}.values()
     row["n_plasmids"] = sum(1 for v in unique if v["kind"] == "plasmid")

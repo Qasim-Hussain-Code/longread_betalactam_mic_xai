@@ -20,8 +20,7 @@ def test_allele_classes():
 
 
 def test_oxa48_is_not_lumped_with_the_other_carbapenemases():
-    # OXA-48 hydrolyses carbapenems but spares ceftazidime, so it gets its own
-    # class; calling it a plain carbapenemase would invent CAZ resistance
+    # OXA-48 hits carbapenems but spares ceftazidime
     assert rb.classify_allele("blaOXA-48") == "oxa48_like"
     assert rb.classify_allele("blaOXA-181") == "oxa48_like"
     assert rb.predict(["blaOXA-48"], "ertapenem", R) == 1
@@ -35,7 +34,7 @@ def test_pgap_product_strings_also_classify():
 
 
 def test_narrow_spectrum_does_not_confer_cephalosporin_resistance():
-    # TEM-1 alone must not predict cefepime or ceftazidime resistance
+    # TEM-1 alone is not a cephalosporinase
     assert rb.predict(["blaTEM-1"], "cefepime", R) == 0
     assert rb.predict(["blaTEM-1"], "ceftazidime", R) == 0
     assert rb.predict(["blaTEM-1"], "amoxicillin-clavulanic acid", R) == 1

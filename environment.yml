@@ -14,8 +14,8 @@ dependencies:
   - requests>=2.32
   - biopython>=1.84
   - pytest>=8.0
-  # external callers used only by the paired short-read audit (work package 1),
-  # which does not run without them:
+  # only the paired short-read audit needs these
+  # it does not run without them:
   # - spades>=3.15
   # - ncbi-amrfinderplus>=3.12
   # - blast>=2.15

@@ -1,6 +1,5 @@
-"""Publication figures. Every panel is drawn from a results table, never from
-numbers typed in by hand, so a figure cannot drift away from the data behind it.
-"""
+# figure helpers
+# every panel comes from a table
 from pathlib import Path
 
 import matplotlib
@@ -10,7 +9,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 
 DPI = 300
 
-# colourblind-safe, consistent across every figure
+# colourblind safe, same across figures
 PALETTE = {
     "M0_rules": "#6E7B8B",
     "M1_genes": "#4C72B0",
@@ -50,7 +49,7 @@ def style():
 
 
 def save(fig, outdir, name):
-    """Writes both raster and vector, as journals ask."""
+    # png and svg, journals want both
     outdir = Path(outdir)
     outdir.mkdir(parents=True, exist_ok=True)
     for ext in ("png", "svg"):

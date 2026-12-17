@@ -1,8 +1,6 @@
-"""Publication figures, drawn straight from the results tables.
-
-Each panel reads a CSV written by an earlier script. If a table is missing the
-figure is skipped with a note rather than drawn from nothing.
-"""
+#!/usr/bin/env python
+# step 05: figures from the tables
+# usage: python scripts/05_make_figures.py
 import sys
 from pathlib import Path
 
@@ -227,7 +225,7 @@ def fig_confound(cohort, feats, qc):
 
     fig, axes = plt.subplots(1, 3, figsize=(10.5, 3.3), layout="constrained")
 
-    # panel A: the confound itself, on the best powered stratum
+    # panel A: the confound, best powered drug
     sub = df[(df.species == "Klebsiella pneumoniae") & (df.drug_code == "CAZ")]
     sub = sub.drop_duplicates("biosample")
     ax = axes[0]
@@ -244,7 +242,7 @@ def fig_confound(cohort, feats, qc):
                 ha="right", va="bottom", fontsize=9)
     pl.annotate_n(ax, int(ok.sum()), where=(0.97, 0.97))
 
-    # panel B: how annotation richness changed over the years
+    # panel B: richness by year
     ax = axes[1]
     byyear = df.drop_duplicates("biosample").groupby("year").frac_cds_named.median()
     ax.bar(byyear.index.astype(int).astype(str), byyear.values, color="#4C72B0")
@@ -253,7 +251,7 @@ def fig_confound(cohort, feats, qc):
     ax.set_title("annotations are not comparable", fontsize=9)
     ax.tick_params(axis="x", rotation=60, labelsize=7)
 
-    # panel C: the mechanism counts follow the annotation, not the biology
+    # panel C: counts follow the annotation
     ax = axes[2]
     iso = feats.copy()
     iso["year"] = pd.to_numeric(
@@ -286,7 +284,7 @@ def main():
     if cohort_path.exists():
         made.append(fig_cohort(pd.read_csv(cohort_path, low_memory=False)))
     else:
-        print("  no cohort table; skipping figure 1")
+        print("  no cohort table, skipping figure 1")
 
     qc_path = RAW / "annotation_completeness.csv"
     feat_path = RAW / "features_isolate.csv"
@@ -297,7 +295,7 @@ def main():
             pd.read_csv(qc_path),
         ))
     else:
-        print("  no annotation QC table; skipping the confound figure")
+        print("  no annotation QC table, skipping the confound figure")
 
     met_path = TABLES / "ablation_metrics.csv"
     if met_path.exists():
@@ -305,13 +303,13 @@ def main():
         made.append(fig_ablation(metrics))
         made.append(fig_leakage(metrics))
     else:
-        print("  no ablation table; skipping figures 2 and 3")
+        print("  no ablation table, skipping figures 2 and 3")
 
     ctl_path = TABLES / "controlomics.csv"
     if ctl_path.exists():
         made.append(fig_controls(pd.read_csv(ctl_path)))
     else:
-        print("  no control table; skipping figure 4")
+        print("  no control table, skipping figure 4")
 
     shap_path = TABLES / "shap_values_oof.csv"
     if shap_path.exists():
@@ -322,7 +320,7 @@ def main():
             if resc_path.exists():
                 made += fig_rescued_cases(pd.read_csv(resc_path), shap_df)
     else:
-        print("  no SHAP table; skipping figures 5 and 6")
+        print("  no SHAP table, skipping figures 5 and 6")
 
     for m in made:
         if m:

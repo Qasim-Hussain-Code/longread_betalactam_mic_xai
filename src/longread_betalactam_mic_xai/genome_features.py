@@ -1,13 +1,5 @@
-"""Pulls PGAP annotation for a closed assembly and turns it into mechanism features.
-
-Everything here comes from the NCBI Datasets GFF3 plus the assembly report, so
-no local aligner is needed. What the GFF gives us, and why each matters:
-
-  GO:0008800 on a CDS        -> it is a beta-lactamase, named or not
-  one GFF seqid per replicon -> chromosome vs plasmid, and copy number per replicon
-  Note=frameshifted/internal stop/incomplete -> truncated ORF, i.e. a silent gene
-  transposase CDS coordinates -> distance from a bla gene to the nearest IS
-"""
+# read the GFF, count the mechanisms
+# copies, replicon, IS distance, porins
 import io
 import re
 import time
@@ -21,7 +13,7 @@ DATASETS = "https://api.ncbi.nlm.nih.gov/datasets/v2alpha"
 
 BETA_LACTAMASE_GO = "GO:0008800"
 
-# families we score separately, matched against the AMRFinder allele or gene name
+# families we count separately
 BLA_FAMILIES = {
     "TEM": r"^bla?TEM|^TEM-",
     "SHV": r"^bla?SHV|^SHV-",
@@ -36,7 +28,7 @@ BLA_FAMILIES = {
     "ampC_chromosomal": r"^ampC$|^blaEC|^blaAmpC",
 }
 
-# enzyme classes, for the ResFinder-style baseline indicators
+# enzyme classes for the rule baseline
 BLA_CLASS = {
     "narrow_spectrum": ["TEM-1", "TEM-2", "SHV-1", "SHV-11", "LEN", "OKP"],
     "inhibitor_resistant": ["TEM-30", "TEM-31", "TEM-32", "TEM-33", "TEM-34",
@@ -55,7 +47,7 @@ PORINS = {
                               "ompK36": r"\bompK36\b|\bompk36\b"},
 }
 
-# PGAP writes these when an ORF is broken
+# PGAP writes these on a broken frame
 BROKEN_NOTES = [
     "frameshifted",
     "internal stop",
@@ -88,7 +80,7 @@ def assembly_report(accession):
 
 
 def fetch_gff(accession):
-    """Returns the genomic.gff text for an assembly, or None."""
+    # the genomic.gff for one assembly
     r = _get(
         f"{DATASETS}/genome/accession/{accession}/download",
         params={"include_annotation_type": "GENOME_GFF"},
@@ -113,7 +105,7 @@ def _attrs(field):
 
 
 def parse_gff(text):
-    """-> list of CDS/pseudogene dicts with coordinates and decoded attributes."""
+    # coordinates and attributes per feature
     feats = []
     for line in text.split("\n"):
         if not line or line.startswith("#"):
@@ -160,8 +152,8 @@ def sequence_report(accession):
             "length": s.get("length"),
             "name": s.get("chr_name"),
         }
-        # a GenBank assembly's GFF names sequences CP024852.1 while a RefSeq one
-        # says NZ_CP024852.1; key both so the replicon lookup works either way
+        # GenBank says CP024852.1, RefSeq NZ_CP024852.1
+        # so key it under both
         for key in (s.get("refseq_accession"), s.get("genbank_accession")):
             if key:
                 out[key] = entry
@@ -175,13 +167,12 @@ def is_broken(feat):
     return any(b in note for b in BROKEN_NOTES)
 
 
-# ampC's neighbours regulate it, they do not hydrolyse anything
+# ampC neighbours regulate, they do not hydrolyse
 NOT_ENZYMES = r"^amp[DEGR]$|regulat|sensor|permease|transcription"
 
 
 def _dedupe(feats):
-    # PGAP emits a pseudogene row and a CDS row for the same locus, so a broken
-    # gene would otherwise be counted twice
+    # a broken gene appears twice, drop one
     seen, out = set(), []
     for f in feats:
         key = (f["seqid"], f["start"], f["end"])
@@ -193,7 +184,7 @@ def _dedupe(feats):
 
 
 def find_betalactamases(feats):
-    """CDS that are beta-lactamases, by GO term first and name second."""
+    # GO term first, then the name
     out = []
     for f in feats:
         if f["type"] not in {"CDS", "pseudogene"}:
@@ -222,11 +213,8 @@ def find_is_elements(feats):
 
 
 def nearest_is_upstream(bla, is_feats, window=500):
-    """bp from the start codon back to the closest IS on the same replicon.
-
-    Upstream is defined by strand, so a + strand gene looks left and a - strand
-    gene looks right. Returns (distance, gene_name) or (None, '').
-    """
+    # bp back to the nearest IS
+    # upstream follows the strand
     best, best_name = None, ""
     for f in is_feats:
         if f["seqid"] != bla["seqid"]:
@@ -238,9 +226,8 @@ def nearest_is_upstream(bla, is_feats, window=500):
         if dist < 0:
             continue
         if best is None or dist < best:
-            # keep gene and product together: the family name that matters
-            # (ISEcp1, IS26) usually sits in the product, while gene is a bare
-            # tnpA, so returning one or the other loses the identification
+            # the family name sits in the product
+            # gene is often a bare tnpA
             best, best_name = dist, " ".join(
                 p for p in (f["gene"], f["product"]) if p
             ) or "IS"
@@ -250,7 +237,7 @@ def nearest_is_upstream(bla, is_feats, window=500):
 
 
 def porin_status(feats, species):
-    """-> {porin: 'intact'|'truncated'|'absent'} using PGAP's own broken-ORF notes."""
+    # porin state from the broken frame notes
     wanted = PORINS.get(species, {})
     out = {}
     for porin, pat in wanted.items():
@@ -262,7 +249,7 @@ def porin_status(feats, species):
         if not hits:
             out[porin] = "absent"
             continue
-        # if any copy is intact, the isolate has a working porin
+        # one good copy is enough
         out[porin] = "truncated" if all(is_broken(h) for h in hits) else "intact"
     return out
 

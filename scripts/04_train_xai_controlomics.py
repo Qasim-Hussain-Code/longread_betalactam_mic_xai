@@ -1,16 +1,7 @@
-"""Work Package 3: the ablation ladder, both CV schemes, and the control checks.
-
-For each drug with enough isolates:
-  M0  the rule-based baseline (gene presence -> phenotype), no fitting at all
-  M1  carried enzyme classes only
-  M2  + copy number and replicon architecture
-  M3  + upstream IS context and ORF completeness
-  M4  + porin integrity
-
-Every rung is scored twice, under random CV and under lineage-blocked CV, and
-the gap between them is reported as the leakage estimate. Two negative controls
-run alongside: permuted labels, and a model given only housekeeping copy counts.
-"""
+#!/usr/bin/env python
+# step 04: ablation ladder and controls
+# M0 rules, then genes, dosage, promoter, porins
+# usage: python scripts/04_train_xai_controlomics.py
 import json
 import sys
 from pathlib import Path
@@ -53,15 +44,8 @@ CONTROL_BLOCK = lambda cols: [c for c in cols if c.startswith("control_copies_")
 
 
 def build_matrix(df, blocks, cols):
-    """Feature matrix and the names that go with it, column for column.
-
-    Columns that are entirely missing in this stratum are dropped here rather
-    than left to the imputer. SimpleImputer quietly removes all-NaN columns, so
-    leaving them in means the fitted matrix is narrower than the name list and
-    every SHAP value after the first gap is attributed to the wrong feature.
-    The porin columns do exactly this: ompK35 and ompK36 are all-NaN in every
-    E. coli stratum, and ompF and ompC in every K. pneumoniae one.
-    """
+    # drop the all-NaN columns here
+    # the imputer drops them and SHAP shifts
     use = []
     for b in blocks:
         use += FEATURE_BLOCKS[b](cols)
@@ -103,7 +87,7 @@ def main():
         print(f"\n{species} / {drug}: n={len(g)} R={y.sum()} lineages={len(set(lineage))} "
               f"singleton_frac={ps.singleton_fraction(lineage):.2f}")
 
-        # M0, the rule baseline, is deterministic: no folds needed
+        # the rule baseline needs no folds
         m0 = rule_predictions(g)
         m0_metrics = mx.classification_metrics(y, m0.astype(float))
         discordant = m0 != y
@@ -167,7 +151,7 @@ def main():
                     "empirical_p": float((np.sum(np.asarray(perm_f1) >= obs) + 1) / (len(perm_f1) + 1)),
                 })
 
-        # --- does the mechanism model actually beat the rules? --------------
+        # --- does it beat the rules? ---
         best = oof_store.get(("M4_porin", "blocked"))
         if best is not None:
             ok = np.isfinite(best)
@@ -175,9 +159,8 @@ def main():
                 y[ok], m0[ok].astype(float), best[ok], metric="resistant_f1"
             )
             ea = None
-            # a censored MIC ('>128') is stored at its boundary, so scoring a
-            # regression against it would reward predicting the boundary.
-            # Quantitative metrics are computed on exact values only.
+            # a censored MIC sits at its boundary
+            # so score the exact values only
             y_log2 = pd.to_numeric(g["log2_mic"], errors="coerce").to_numpy()
             exact = (g["censor"].fillna("") == "").to_numpy()
             y_exact = np.where(exact, y_log2, np.nan)
@@ -221,7 +204,7 @@ def main():
                     "feature_value": rec["feature_value"],
                 })
 
-        # --- which ResFinder-style errors did the mechanism model fix? ------
+        # --- which rule errors got fixed? ---
         if best is not None:
             fixed = discordant & (np.isfinite(best)) & ((best >= 0.5).astype(int) == y)
             for idx in np.where(fixed)[0]:

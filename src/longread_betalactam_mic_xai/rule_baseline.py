@@ -1,20 +1,12 @@
-"""The rule-based baseline: gene presence -> predicted phenotype, nothing else.
-
-This stands in for ResFinder 4, which was not installable in this environment.
-It reproduces ResFinder's decision procedure rather than its database: an
-acquired beta-lactamase of a given class is taken to confer resistance to every
-drug that class covers. Copy number, promoter context and porin state are
-deliberately ignored, because the point of the study is to measure what that
-omission costs.
-"""
+# the rule baseline, gene present means resistant
+# ResFinder logic, not its database
 import json
 import re
 from pathlib import Path
 
 RULES = Path(__file__).resolve().parents[2] / "configs" / "resistance_rules.json"
 
-# allele -> class. Order matters: the first pattern that matches wins, so the
-# specific OXA carbapenemases are tested before the OXA penicillinases.
+# first match wins, OXA-48 before OXA-1
 CLASS_PATTERNS = [
     ("oxa48_like", r"OXA-(48|162|163|181|204|232|244|245|247|181)\b"),
     ("carbapenemase", r"\b(KPC|NDM|VIM|IMP|SPM|GIM|SIM|BIC|AIM|DIM)-?\d*"),
@@ -36,14 +28,14 @@ def load_rules():
 
 
 def classify_allele(name):
-    """'blaCTX-M-15' or 'extended-spectrum class A beta-lactamase CTX-M-15' -> 'esbl'."""
+    # allele or product to a class
     if not name:
         return None
     text = name.replace("bla", " ").upper().replace("_", "-")
     for cls, pat in CLASS_PATTERNS:
         if re.search(pat, text, re.I):
             return cls
-    # fall back on the words PGAP uses when it cannot name the allele
+    # PGAP words when the allele is unnamed
     low = name.lower()
     if "carbapenem" in low:
         return "carbapenemase"
@@ -57,7 +49,7 @@ def classify_allele(name):
 
 
 def predict(alleles, drug, rules=None):
-    """1 if any carried enzyme class covers the drug, else 0."""
+    # 1 if any class covers this drug
     rules = rules or load_rules()
     confers = rules["class_confers"]
     for name in alleles:

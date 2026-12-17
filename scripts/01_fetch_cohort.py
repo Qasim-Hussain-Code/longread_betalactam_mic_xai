@@ -1,13 +1,7 @@
-"""Builds the cohort: closed assemblies that also carry a quantitative MIC panel.
-
-Three real queries, intersected:
-  1. NCBI Datasets  -> every complete-genome assembly for E. coli and K. pneumoniae
-  2. Entrez         -> every BioSample carrying an antibiogram table
-  3. Entrez efetch  -> the antibiogram itself, for the overlap only
-
-Step 3 is the expensive one, so the intersection is taken first. Nothing is
-simulated; isolates without a usable MIC are dropped and counted.
-"""
+#!/usr/bin/env python
+# step 01: closed genomes with MICs
+# assemblies from NCBI Datasets, MICs from BioSample
+# usage: python scripts/01_fetch_cohort.py
 import csv
 import json
 import sys
@@ -33,7 +27,7 @@ EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
 
 SPECIES = {562: "Escherichia coli", 573: "Klebsiella pneumoniae"}
 
-# the six target agents, as BioSample spells them
+# the six drugs, BioSample spelling
 TARGETS = {
     "piperacillin-tazobactam": "TZP",
     "amoxicillin-clavulanic acid": "AMC",
@@ -146,8 +140,8 @@ def main():
     grams = {}
 
     if raw_path.exists():
-        # the antibiograms are already on disk from an earlier run; re-reading
-        # them keeps breakpoint changes cheap to re-apply
+        # already on disk from an earlier run
+        # so breakpoint changes are cheap
         prev = pd.read_csv(raw_path, low_memory=False)
         for bs, g in prev.groupby("biosample"):
             grams[bs] = g.drop(columns=["biosample"]).to_dict("records")
@@ -231,7 +225,7 @@ def main():
     print(f"  dropped: {dict(drops)}")
     print(f"  dropped by drug: {dict(sorted(drop_detail.items()))}")
     if df.empty:
-        print("  nothing usable; stopping here")
+        print("  nothing usable, stopping here")
         return df
 
     print(f"  unique isolates: {df.biosample.nunique()}")

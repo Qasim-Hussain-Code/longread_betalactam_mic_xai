@@ -1,9 +1,5 @@
-"""Porin and beta-lactamase calling, against hand-written GFF fixtures.
-
-The fixtures below are not data: they are the smallest GFF3 snippets that
-exercise each branch, written in the exact format PGAP emits (including the
-duplicated pseudogene/CDS pair and the percent-encoded Note field).
-"""
+# porin and bla calling on hand-written GFF
+# the shortest snippets that reach each branch
 import sys
 from pathlib import Path
 
@@ -51,7 +47,7 @@ def test_missing_porin_is_called_absent():
 
 
 def test_one_intact_copy_outweighs_a_broken_one():
-    # a genome carrying a broken copy and a working copy still has the porin
+    # one working copy is enough
     gff = HEADER + (
         line("chr", "CDS", 100, 1100, "+", "ID=c1;gene=ompC;product=porin OmpC;Note=frameshifted")
         + line("chr", "CDS", 5000, 6100, "+", "ID=c2;gene=ompC;product=porin OmpC")
@@ -99,7 +95,7 @@ def test_two_copies_at_different_loci_count_twice():
 
 
 def test_upstream_is_distance_respects_strand():
-    # forward-strand bla: the IS must sit to its left to be upstream
+    # plus strand, so upstream is left
     gff = HEADER + (
         line("chr", "CDS", 2000, 3000, "+", "ID=b1;product=beta-lactamase CTX-M-15")
         + line("chr", "CDS", 1500, 1800, "+", "ID=i1;gene=tnpA;product=ISEcp1 family transposase")
