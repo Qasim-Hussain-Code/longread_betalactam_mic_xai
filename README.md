@@ -16,8 +16,6 @@ The pipeline:
 
 ## Result
 
-The gate is a conditional pass. The cohort and the rule caller's failures are real, the mechanism signal is not yet separable from an artefact.
-
 I ended up with 238 isolates and 966 quantitative MICs on closed genomes, 176 K. pneumoniae and 62 E. coli. The rule caller disagrees with the measured MIC in 3.8 to 25.6 per cent of isolates, and its dangerous errors sit in the carbapenems: it calls 24.0 per cent of ertapenem-resistant E. coli susceptible, 22.5 per cent for ertapenem in K. pneumoniae and 20.5 per cent for meropenem. Those are the isolates the mechanism features are supposed to rescue.
 
 The controls say I cannot credit that rescue yet. Copy number of rpoB, which every one of these genomes carries, predicts the MIC in 9 of the 12 strata, rho -0.31 to -0.60, because 40 genomes never had it named rather than lacking it. The share of coding sequences carrying a gene name runs from 2 to 86 per cent and predicts the ceftazidime MIC in K. pneumoniae at rho -0.70, which beats any mechanism in the matrix. Annotations from before 2025 carry 1.06 lost porins and 5.55 bla genes per isolate, those from 2025 onward 0.18 and 3.39, and the resistant isolates are the older ones. A model given only the housekeeping counts, which carry no biology at all, still reaches an AUROC of 0.77 for ertapenem in E. coli.
